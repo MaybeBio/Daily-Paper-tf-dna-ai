@@ -1,0 +1,241 @@
+{
+  "identity": {
+    "pmid": "43069251",
+    "doi": "10.1007/s00210-026-06066-2",
+    "title": "Integrative network toxicology, transcriptomic analysis, and experimental validation identify TOP2A-associated molecular alterations in NNK-related hepatocellular carcinoma."
+  },
+  "content": {
+    "abstract": "Accumulating evidence implicates nicotine-derived nitrosamine ketone (NNK) in the pathogenesis of various malignancies, yet the biological pathways underlying its effects on hepatocellular carcinoma (HCC) have not been fully elucidated. To characterize the signaling pathways involved in NNK-driven hepatocellular carcinoma, we jointly applied network toxicology, single-cell RNA sequencing, molecular docking, virtual knockout analysis, and in vitro validation. Database mining identified 502 putative NNK-related targets across ChEMBL, CTD, SEA, and SwissTarget, together with 2143 HCC-associated genes retrieved from GeneCards, OMIM, and TTD. Functional enrichment analyses implicated the candidate genes in xenobiotic responses, cell cycle regulation, transcription factor binding, and several cancer-related signaling pathways, particularly the PI3K-Akt, FoxO, and p53 pathways. Following transcriptomic validation in GSE121248 and machine learning prioritization, TOP2A emerged as the leading candidate associated with NNK-related molecular alterations in HCC. TOP2A showed satisfactory discriminatory performance in both GSE121248 and GSE14520, with AUC values exceeding 0.75. Immune cell deconvolution further revealed associations between TOP2A expression and multiple immune cell subsets. In silico gene perturbation analysis identified ORM1 as a candidate gene associated with predicted TOP2A perturbation, suggesting a potential molecular relationship between TOP2A and ORM1 rather than an experimentally established regulatory axis. Subsequent cellular experiments showed that NNK treatment increased growth-related cellular activity and migratory phenotypes in both HuH-7 and Hep 3B2.1-7 cells. NNK exposure was also accompanied by increased TOP2A and ORM1 protein abundance, with consistent western blot findings observed in both HCC cell lines. In summary, this study identifies TOP2A as a potential molecular candidate associated with NNK-related HCC progression and suggests a possible relationship between TOP2A and ORM1 that may contribute to NNK-associated molecular alterations in HCC.",
+    "keywords": [
+      "Hepatocellular carcinoma",
+      "Multiomics",
+      "Network toxicology",
+      "Nicotine-derived nitrosamine ketone",
+      "Virtual knockout"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Huang, Dejin",
+        "Shen, Xiaolong",
+        "Yu, Tongtong",
+        "Gao, Qingchen",
+        "Wang, Rongqi"
+      ],
+      "short_names": [
+        "Huang D",
+        "Shen X",
+        "Yu T",
+        "Gao Q",
+        "Wang R"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China.",
+        "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China.",
+        "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China.",
+        "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China.",
+        "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China. wangrongqi2026@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Huang, Dejin",
+        "short_name": "Huang D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Xiaolong",
+        "short_name": "Shen X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Tongtong",
+        "short_name": "Yu T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Qingchen",
+        "short_name": "Gao Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Rongqi",
+        "short_name": "Wang R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional and Western Medical Hepatology, Hebei Provincial Key Laboratory of Liver Fibrosis in Chronic Liver Diseases, The Third Hospital of Hebei Medical University, Shijiazhuang, 050051, China. wangrongqi2026@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Naunyn-Schmiedeberg's archives of pharmacology"
+    ],
+    "journal_abbrev": [
+      "Naunyn Schmiedebergs Arch Pharmacol"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069251",
+      "42486346",
+      "42263871",
+      "42971050",
+      "41371106",
+      "42533188",
+      "41895505",
+      "42419556",
+      "42032347",
+      "42450069",
+      "40317014",
+      "41764494",
+      "42145839",
+      "41956308",
+      "42580240",
+      "40615101",
+      "38310567",
+      "41763175",
+      "41288681",
+      "43017541",
+      "38017425",
+      "42949901",
+      "41293954",
+      "42233387",
+      "42435052",
+      "42227003",
+      "42775123",
+      "42471526",
+      "40543694",
+      "42721704",
+      "42428344",
+      "41949597",
+      "42169914",
+      "41699549",
+      "42759461",
+      "42488189",
+      "42520089",
+      "40887474",
+      "42244292",
+      "42065042",
+      "40271060",
+      "42741553",
+      "42993222",
+      "41504500",
+      "43048014",
+      "41485723",
+      "42100321",
+      "42123445",
+      "42421348",
+      "42364542",
+      "42319418",
+      "42642681",
+      "39346898",
+      "42905798",
+      "42811799",
+      "39780215",
+      "42903126",
+      "39814999",
+      "42326009",
+      "42265520",
+      "36464255",
+      "41378005",
+      "35394699",
+      "42577419",
+      "38008711",
+      "43058337",
+      "41357200",
+      "42631563",
+      "42197164",
+      "37453621",
+      "42136961",
+      "42118483",
+      "42219413",
+      "40764361",
+      "41794809",
+      "41553301",
+      "37900162",
+      "42471512",
+      "36193154",
+      "42113191",
+      "35090330",
+      "38816744",
+      "40057142",
+      "42592322",
+      "41542898",
+      "42689981",
+      "39544939",
+      "40242448",
+      "41442003",
+      "35317323",
+      "39023830",
+      "42863786",
+      "41847139",
+      "41395282",
+      "42981373",
+      "41572694",
+      "42649570",
+      "36744264",
+      "41153430",
+      "43057494"
+    ],
+    "review": [
+      "43069251"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s00210-026-06066-2",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

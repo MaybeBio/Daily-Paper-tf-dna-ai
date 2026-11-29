@@ -1,0 +1,240 @@
+{
+  "identity": {
+    "pmid": "43103668",
+    "doi": "10.1016/j.jbc.2026.113806",
+    "title": "An expanded structural and biochemical map of GLI-SUFU recognition identifies binding-defective disease variants."
+  },
+  "content": {
+    "abstract": "The tumor suppressor SUFU is a key negative regulator of oncogenic GLI transcription factors. SUFU mutations predispose to medulloblastoma and can cause Gorlin and Joubert syndromes. Limited structural information is available on the GLI-SUFU complex, contributing to the fact that the vast majority of SUFU missense variants sequenced from affected patients are of unknown clinical significance. Using AlphaFold3 and complementary computational analysis, we predicted structures of the three human GLI-SUFU complexes and the orthologous Drosophila Ci-Sufu complex, revealing previously unrecognized contact interfaces. By site-directed mutagenesis and GLI-SUFU binding assays, we validated the importance of key interface residues, many of which are mutated in familial medulloblastoma and Gorlin syndrome. These findings provide new structure-function insights into a signaling complex mutated in cancer and rare congenital diseases, and offer an expanded framework for interpreting clinically observed SUFU variants and mechanisms that tune SUFU repression.",
+    "keywords": [
+      "AlphaFold3",
+      "GLI transcription factors",
+      "Hedgehog pathway",
+      "SUFU tumor suppressor protein",
+      "Shh Medulloblastoma",
+      "Structure prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bardwell, A Jane",
+        "Arif, Umaima",
+        "Salgado, Alex",
+        "Muhammad, Fatima",
+        "Salinas Auris, Celeste N",
+        "Bardwell, Lee"
+      ],
+      "short_names": [
+        "Bardwell AJ",
+        "Arif U",
+        "Salgado A",
+        "Muhammad F",
+        "Salinas Auris CN",
+        "Bardwell L"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA.",
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA.",
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA.",
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA.",
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA.",
+        "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA; Dept. of Systems Biology, University of California, Irvine, CA, USA; Chao Family Comprehensive Cancer Center, University of California, Irvine, CA, USA. Electronic address: bardwell@uci.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bardwell, A Jane",
+        "short_name": "Bardwell AJ",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Arif, Umaima",
+        "short_name": "Arif U",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Salgado, Alex",
+        "short_name": "Salgado A",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Muhammad, Fatima",
+        "short_name": "Muhammad F",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Salinas Auris, Celeste N",
+        "short_name": "Salinas Auris CN",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Bardwell, Lee",
+        "short_name": "Bardwell L",
+        "identifiers": [],
+        "affiliations": [
+          "Dept. of Developmental and Cell Biology, University of California, Irvine, CA, USA; Dept. of Systems Biology, University of California, Irvine, CA, USA; Chao Family Comprehensive Cancer Center, University of California, Irvine, CA, USA. Electronic address: bardwell@uci.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of biological chemistry"
+    ],
+    "journal_abbrev": [
+      "J Biol Chem"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43103668",
+      "41542505",
+      "24217340",
+      "32911070",
+      "28965847",
+      "25941387",
+      "24311597",
+      "27234298",
+      "12426310",
+      "25403183",
+      "41797322",
+      "27849569",
+      "12068298",
+      "19684112",
+      "37477952",
+      "34298625",
+      "24886827",
+      "33893086",
+      "20956384",
+      "38282294",
+      "31932349",
+      "18997815",
+      "36313636",
+      "29515120",
+      "28894158",
+      "24413177",
+      "17452975",
+      "34888241",
+      "20643644",
+      "30554998",
+      "28035348",
+      "26261006",
+      "26271100",
+      "42475469",
+      "41234561",
+      "28030567",
+      "25403219",
+      "21795282",
+      "15087129",
+      "42990262",
+      "28716052",
+      "29186568",
+      "27633991",
+      "31036756",
+      "24018050",
+      "27297360",
+      "25512501",
+      "10564661",
+      "35831023",
+      "31244888",
+      "38358805",
+      "29725392",
+      "31279575",
+      "23166838",
+      "29356994",
+      "23551431",
+      "42298590",
+      "35154488",
+      "19055941",
+      "21188540",
+      "28688895",
+      "26691947",
+      "32576205",
+      "16740475",
+      "40208419",
+      "30790389",
+      "22666390",
+      "21209912",
+      "25581370",
+      "14611647",
+      "24049850",
+      "28777795",
+      "17182001",
+      "10920228",
+      "24854174",
+      "29274272",
+      "26710299",
+      "35925047",
+      "24058673",
+      "26891329",
+      "33024317",
+      "21543335",
+      "26176320",
+      "25485584",
+      "22958902",
+      "35535520",
+      "26385428",
+      "19371734",
+      "21317289",
+      "32268014",
+      "15759260",
+      "30782847",
+      "9118802",
+      "42445003",
+      "20360384",
+      "31352196",
+      "36091108",
+      "33608498",
+      "28596197",
+      "16459298"
+    ],
+    "review": [
+      "43103668",
+      "34298625",
+      "38282294",
+      "31036756",
+      "31244888",
+      "29725392",
+      "19055941",
+      "24049850",
+      "29274272",
+      "26891329"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

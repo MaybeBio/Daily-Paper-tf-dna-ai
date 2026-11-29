@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "pmid": "43089948",
+    "doi": "10.3390/biom16111558",
+    "title": "Receptor-Specific Molecular Recognition of Maresin 1 and Docosahexaenoic Acid by the Nuclear Receptors PPARalpha, PPARgamma, and RORalpha."
+  },
+  "content": {
+    "abstract": "Background/Objectives: Maresin 1 (MaR1), a pro-resolving mediator derived from docosahexaenoic acid (DHA), differs from DHA in its C7/C14 hydroxylation pattern and double-bond arrangement. We compared their recognition by peroxisome proliferator-activated receptor alpha (PPARalpha), peroxisome proliferator-activated receptor gamma (PPARgamma), and retinoic acid receptor-related orphan receptor alpha (RORalpha) in the context of metabolic dysfunction-associated steatotic liver disease (MASLD). Methods: We validated Glide docking by redocking reference ligands and performed four independent 250 ns molecular dynamics simulations per complex (24 trajectories; 6.0 mus). We evaluated structural stability, replica-resolved contacts, oxygen distance profiles, and conformational sampling; relative energetic estimates were obtained using molecular mechanics/generalized Born surface area (MM-GBSA) calculations. Results: Redocking RMSDs were </=1.5 A, and the replicated trajectories showed no ligand dissociation. In PPARalpha, MaR1 showed recurrent C7-OH-Lys358 proximity and reproducible carboxylate-associated contacts with Tyr314 and Ser280. In PPARgamma, the MaR1 carboxylate sampled Tyr473 in helix 12 and HIE323 with replica-dependent geometry, whereas DHA retained an Arg288-centered anchor. In RORalpha, MaR1 preferentially sampled an Arg370-centered arrangement, whereas DHA predominantly engaged Arg367; both ligands displayed replica-dependent alternative polar contacts. MaR1 showed more negative hydrogen-bonding, lipophilic, and van der Waals contributions and lower numerical total MM-GBSA scores than DHA across all three receptor pairs. Conclusions: MaR1 showed receptor-specific redistribution of polar contacts associated with alternative carboxylate positioning. Although the calculations do not establish binding affinity or receptor activation, these patterns, rather than a conserved direct C7-OH/C14-OH recognition motif, define testable interaction sites for matched-analog studies and functional assays.",
+    "keywords": [
+      "MASLD",
+      "conformational preferences",
+      "molecular dynamics simulation",
+      "nuclear receptor recognition",
+      "omega-3 fatty acid",
+      "specialized pro-resolving mediators"
+    ],
+    "mesh_terms": [
+      "*Docosahexaenoic Acids/chemistry/metabolism",
+      "*PPAR gamma/metabolism/chemistry",
+      "Molecular Dynamics Simulation",
+      "*PPAR alpha/metabolism/chemistry",
+      "*Nuclear Receptor Subfamily 1, Group F, Member 1/metabolism/chemistry",
+      "Humans",
+      "Specialized Pro-Resolving Mediators",
+      "Molecular Docking Simulation",
+      "Ligands",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Quinones San Martin, Matias",
+        "Olivera-Fuentes, Christian",
+        "Herrera-Vielma, Francisca",
+        "Norambuena-Gonzalez, Ramon",
+        "Solis-Cespedes, Eduardo",
+        "Gonzalez, Daniel R",
+        "Perera-Sardina, Yunier",
+        "Zuniga-Hernandez, Jessica"
+      ],
+      "short_names": [
+        "Quinones San Martin M",
+        "Olivera-Fuentes C",
+        "Herrera-Vielma F",
+        "Norambuena-Gonzalez R",
+        "Solis-Cespedes E",
+        "Gonzalez DR",
+        "Perera-Sardina Y",
+        "Zuniga-Hernandez J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6320-7450",
+        "ORCID: 0009-0001-4600-0511",
+        "ORCID: 0009-0002-9065-7294",
+        "ORCID: 0000-0002-7834-524X",
+        "ORCID: 0000-0002-3437-8998",
+        "ORCID: 0000-0001-8205-2565",
+        "ORCID: 0000-0003-2930-991X"
+      ],
+      "affiliations": [
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Doctorate in Science Program, Mention in Research and Development of Bioactive Products, Institute of Chemistry of Natural Resources, University of Talca, Talca 3460000, Chile.",
+        "Doctorate in Science Program, Mention in Research and Development of Bioactive Products, Institute of Chemistry of Natural Resources, University of Talca, Talca 3460000, Chile.",
+        "Laboratory of Molecular Physiology, Faculty of Medicine, University of Talca, Talca 3460000, Chile.",
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Doctorate in Biomedical Sciences Program, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Department of Preclinical Sciences, Faculty of Medicine, Catholic University of Maule, Talca 3460000, Chile.",
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+        "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Quiñones San Martín, Matías",
+        "short_name": "Quiñones San Martín M",
+        "identifiers": [
+          "0000-0002-6320-7450"
+        ],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+          "Doctorate in Science Program, Mention in Research and Development of Bioactive Products, Institute of Chemistry of Natural Resources, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Olivera-Fuentes, Christian",
+        "short_name": "Olivera-Fuentes C",
+        "identifiers": [
+          "0009-0001-4600-0511"
+        ],
+        "affiliations": [
+          "Doctorate in Science Program, Mention in Research and Development of Bioactive Products, Institute of Chemistry of Natural Resources, University of Talca, Talca 3460000, Chile.",
+          "Laboratory of Molecular Physiology, Faculty of Medicine, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Herrera-Vielma, Francisca",
+        "short_name": "Herrera-Vielma F",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Norambuena-González, Ramón",
+        "short_name": "Norambuena-González R",
+        "identifiers": [
+          "0009-0002-9065-7294"
+        ],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile.",
+          "Doctorate in Biomedical Sciences Program, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Solís-Céspedes, Eduardo",
+        "short_name": "Solís-Céspedes E",
+        "identifiers": [
+          "0000-0002-7834-524X"
+        ],
+        "affiliations": [
+          "Department of Preclinical Sciences, Faculty of Medicine, Catholic University of Maule, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "González, Daniel R",
+        "short_name": "González DR",
+        "identifiers": [
+          "0000-0002-3437-8998"
+        ],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Perera-Sardiña, Yunier",
+        "short_name": "Perera-Sardiña Y",
+        "identifiers": [
+          "0000-0001-8205-2565"
+        ],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+        ]
+      },
+      {
+        "full_name": "Zúñiga-Hernández, Jessica",
+        "short_name": "Zúñiga-Hernández J",
+        "identifiers": [
+          "0000-0003-2930-991X"
+        ],
+        "affiliations": [
+          "Laboratory of Pharmacology and Physiology, Department of Basic Biomedical Sciences, Faculty of Health Sciences, University of Talca, Talca 3460000, Chile."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomolecules"
+    ],
+    "journal_abbrev": [
+      "Biomolecules"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43089948",
+      "42676336",
+      "18355413",
+      "28109294",
+      "35809408",
+      "30855276",
+      "28566016",
+      "10766862",
+      "23119024",
+      "26185032",
+      "41962267",
+      "41554295",
+      "37837423",
+      "32360520",
+      "18547851",
+      "34038245",
+      "30611848",
+      "17335769",
+      "39495487",
+      "23707408",
+      "27937122",
+      "37997952",
+      "42587803",
+      "15935279",
+      "34182904",
+      "34471049",
+      "15888456",
+      "42639023",
+      "28853334",
+      "41895681",
+      "43066817",
+      "41459542",
+      "32151198",
+      "31025599",
+      "27602589",
+      "19200038",
+      "42159296",
+      "36437421",
+      "41465444",
+      "39311785",
+      "35752307",
+      "41362273",
+      "32892155",
+      "22606221",
+      "18554251",
+      "29971543",
+      "43056942",
+      "19667161",
+      "35773777",
+      "16540796",
+      "19528198",
+      "42793148",
+      "20444603",
+      "15825830",
+      "23504711",
+      "28499821",
+      "22646292",
+      "24713062",
+      "18208815",
+      "30575522",
+      "23707573",
+      "36144514",
+      "41498383",
+      "11587644",
+      "15790725",
+      "42246469",
+      "20025845",
+      "28716729",
+      "11981035",
+      "30582418",
+      "41671881",
+      "31437794",
+      "19053776",
+      "24587285",
+      "17929009",
+      "39210246",
+      "19847917",
+      "36115155",
+      "25445227",
+      "9774413",
+      "15774422",
+      "26184155",
+      "19378296",
+      "28558994",
+      "15661858",
+      "11550795",
+      "42124948",
+      "24844133",
+      "27337155",
+      "20081051",
+      "30767625",
+      "29567478",
+      "35563117",
+      "28025495",
+      "24075729",
+      "41929533",
+      "42814674",
+      "42943361",
+      "25616366",
+      "19324970"
+    ],
+    "review": [
+      "43089948",
+      "32360520",
+      "42587803",
+      "42246469"
+    ],
+    "pmc": [
+      "13801085"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biom16111558",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-2655",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

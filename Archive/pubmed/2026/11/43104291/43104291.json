@@ -1,0 +1,297 @@
+{
+  "identity": {
+    "pmid": "43104291",
+    "doi": "10.1096/fj.202602540RRR",
+    "title": "Single-Cell Sequencing and Transcriptomics Integrated With the CellPhenoX Algorithm Uncover the Molecular Mechanisms Underlying Alcohol-Induced Brain Dysfunction."
+  },
+  "content": {
+    "abstract": "Alcohol use disorder is recognized as an important risk factor for cognitive and brain dysfunction. However, the cellular and molecular mechanisms underlying alcohol-induced brain dysfunction (ABD) remain incompletely understood, particularly regarding specific neuronal subpopulations and their regulatory networks. This study aimed to investigate the association between drinking behaviors and cognitive function using NHANES data, and to elucidate the key cellular subpopulations, hub genes, and molecular mechanisms involved in ABD through integrative single-cell transcriptomic and bioinformatic analyses. We analyzed NHANES 2011-2014 follow-up data to assess the relationship between drinking behaviors and cognitive scores. Single-nucleus RNA sequencing data from mouse medial prefrontal cortex (mPFC) were subjected to quality control, cell annotation, and differential expression analysis. CellPhenoX scoring, CytoTRACE pseudotime analysis, and hdWGCNA were performed to identify key cellular subpopulations and module genes. Machine learning algorithms (LASSO, random forest, and support vector machine) were used to screen for hub genes, followed by immune infiltration analysis, GSEA/GSVA. Subsequently, the expression of these five hub genes was validated in the brain tissue of an ABD mouse model. Finally, transcription factor regulatory network analysis, drug prediction, molecular docking, and molecular dynamics simulations were performed to explore potential intervention and treatment strategies. NHANES analysis revealed significant associations between drinking patterns and cognitive scores (p < 0.001). Single-cell analysis identified Inhib_A as the most disease-relevant cellular subpopulation. Five hub genes-Nrxn3, Gabrb3, Cadps, Eml5, and Dlgap1, were identified and validated. These genes were enriched in signaling pathways such as PI3K/AKT/mTOR and AMPK. All five hub genes were significantly upregulated in the brain tissue of ABD mice (p < 0.05), consistent with the bioinformatic findings. Drug prediction identified 82 potential drugs targeting GABRB3, with CHEMBL1077391 showing a binding affinity (-5.8 kcal/mol) in molecular docking. The highest-ranked motif (NES: 6.05) was the BRACHYURY-binding motif, which was enriched in three of the five hub genes (Dlgap1, Eml5, and Nrxn3). This integrative study identifies Inhib_A as a key neuronal subpopulation in ABD and identifies five hub genes as potential biomarkers and therapeutic targets, among which GABRB3 may serve as an important intervention target, providing new insights into the molecular mechanisms and treatment of ABD.",
+    "keywords": [
+      "CellPhenoX algorithm analysis",
+      "alcohol-induced brain dysfunction",
+      "drug prediction",
+      "machine learning",
+      "single-cell sequencing"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Mice",
+      "Male",
+      "*Single-Cell Analysis/methods",
+      "*Algorithms",
+      "*Transcriptome",
+      "Gene Regulatory Networks",
+      "Prefrontal Cortex/metabolism",
+      "*Brain Diseases/chemically induced/genetics/metabolism",
+      "Computational Biology/methods",
+      "Single-Cell Gene Expression Analysis",
+      "Mice, Inbred C57BL",
+      "*Brain/metabolism",
+      "Gene Expression Profiling",
+      "*Ethanol/toxicity",
+      "*Alcoholism/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Yan",
+        "Wang, Zhenxing",
+        "Wang, Yujiao",
+        "Wang, Xie",
+        "Chen, Su-Hong",
+        "Lv, Gui-Yuan",
+        "Wang, Ping",
+        "Ma, Kuijun",
+        "Li, Baikun",
+        "Zhang, Jing"
+      ],
+      "short_names": [
+        "Wang Y",
+        "Wang Z",
+        "Wang Y",
+        "Wang X",
+        "Chen SH",
+        "Lv GY",
+        "Wang P",
+        "Ma K",
+        "Li B",
+        "Zhang J"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-9622-3278"
+      ],
+      "affiliations": [
+        "Collaborative Innovation Center of Yangtze River Delta Region Green Pharmaceuticals, Zhejiang University of Technology, Hangzhou, Zhejiang, China.",
+        "Bozhou Hospital of Traditional Chinese Medicine Affiliated to Anhui University of Traditional Chinese Medicine, Bozhou, Anhui, China.",
+        "Haikou Research Institute of Xiangya School of Medicine, Central South University, Haikou, China.",
+        "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China.",
+        "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China.",
+        "College of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China.",
+        "College of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China.",
+        "Collaborative Innovation Center of Yangtze River Delta Region Green Pharmaceuticals, Zhejiang University of Technology, Hangzhou, Zhejiang, China.",
+        "Bozhou Hospital of Traditional Chinese Medicine Affiliated to Anhui University of Traditional Chinese Medicine, Bozhou, Anhui, China.",
+        "School of Traditional Chinese Medicine, Anhui University of Chinese Medicine, Hefei, Anhui, China.",
+        "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Yan",
+        "short_name": "Wang Y",
+        "identifiers": [
+          "0009-0002-9622-3278"
+        ],
+        "affiliations": [
+          "Collaborative Innovation Center of Yangtze River Delta Region Green Pharmaceuticals, Zhejiang University of Technology, Hangzhou, Zhejiang, China.",
+          "Bozhou Hospital of Traditional Chinese Medicine Affiliated to Anhui University of Traditional Chinese Medicine, Bozhou, Anhui, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhenxing",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Haikou Research Institute of Xiangya School of Medicine, Central South University, Haikou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yujiao",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xie",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Su-Hong",
+        "short_name": "Chen SH",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Lv, Gui-Yuan",
+        "short_name": "Lv GY",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ping",
+        "short_name": "Wang P",
+        "identifiers": [],
+        "affiliations": [
+          "Collaborative Innovation Center of Yangtze River Delta Region Green Pharmaceuticals, Zhejiang University of Technology, Hangzhou, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Kuijun",
+        "short_name": "Ma K",
+        "identifiers": [],
+        "affiliations": [
+          "Bozhou Hospital of Traditional Chinese Medicine Affiliated to Anhui University of Traditional Chinese Medicine, Bozhou, Anhui, China."
+        ]
+      },
+      {
+        "full_name": "Li, Baikun",
+        "short_name": "Li B",
+        "identifiers": [],
+        "affiliations": [
+          "School of Traditional Chinese Medicine, Anhui University of Chinese Medicine, Hefei, Anhui, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jing",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, The First Affiliated Hospital of Anhui University of Traditional Chinese Medicine, Hefei, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
+    ],
+    "journal_abbrev": [
+      "FASEB J"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104291",
+      "42642681",
+      "40764361",
+      "40216809",
+      "41006377",
+      "40967560",
+      "40406126",
+      "42981373",
+      "42120472",
+      "42123445",
+      "41388523",
+      "42469985",
+      "41816342",
+      "42024670",
+      "37992784",
+      "42471730",
+      "42196413",
+      "42249649",
+      "42979147",
+      "42650150",
+      "42745923",
+      "41756296",
+      "39763654",
+      "41436831",
+      "41200172",
+      "41136974",
+      "40619072",
+      "43099228",
+      "42329412",
+      "41191606",
+      "42475469",
+      "41601671",
+      "41895505",
+      "40977739",
+      "41826854",
+      "42565562",
+      "41918402",
+      "41703488",
+      "42471019",
+      "42265520",
+      "40374866",
+      "42509823",
+      "42309401",
+      "42327749",
+      "41316541",
+      "40525338",
+      "41052072",
+      "41224720",
+      "42997265",
+      "41409278",
+      "42698445",
+      "41739808",
+      "39874886",
+      "42599654",
+      "42136961",
+      "41979832",
+      "42391245",
+      "41984330",
+      "41733593",
+      "39351221",
+      "42577419",
+      "41638276",
+      "41107929",
+      "41137290",
+      "41878449",
+      "42295138",
+      "39478056",
+      "43052049",
+      "43089466",
+      "40973872",
+      "42158856",
+      "40362669",
+      "39139563",
+      "42929463",
+      "42389891",
+      "42736768",
+      "42933630",
+      "41291841",
+      "38656728",
+      "42450069",
+      "39067546",
+      "41688827",
+      "41009970",
+      "42634206",
+      "42023244",
+      "40289127",
+      "38994368",
+      "41009952",
+      "40766309",
+      "42821729",
+      "43042022",
+      "42836580",
+      "40196107",
+      "41502501",
+      "41665764",
+      "41459671",
+      "41006883",
+      "41044520",
+      "42631563",
+      "42088521"
+    ],
+    "review": [
+      "43104291"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

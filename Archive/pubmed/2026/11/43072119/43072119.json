@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43072119",
+    "doi": "10.1016/j.bios.2026.119451",
+    "title": "Model-informed characterization and promoter tuning of a PP_2046-based biosensor responsive to 1,4-butanediol."
+  },
+  "content": {
+    "abstract": "Transcription factor (TF)-based biosensors can report metabolite concentrations, but interpreting the effects of regulatory mutations remains challenging. Here, we characterized PP_2046, a putative LysR-type transcriptional regulator from Pseudomonas putida KT2440, and two adaptive laboratory evolution-derived variants, M1I and E34G, as 1,4-butanediol (1,4-BDO)-responsive reporters in Escherichia coli. We combined flow-cytometric dose-response measurements, constrained nonlinear regression, Western blotting, AlphaFold 3 structural modeling, and promoter substitution to compare regulatory behavior and sensor output. At 700 mM 1,4-BDO, M1I and E34G exhibited 3.24- and 2.10-fold endpoint fluorescence responses, respectively. Model fitting associated M1I's higher fold-change with lower basal reporter output, and Western blot analysis supported reduced PP_2046 abundance. Structural modeling suggested that E34G may alter DNA-contact geometry, although this prediction was not experimentally verified. Promoter substitution in the M1I background yielded an observed 5.07-fold response at 700 mM 1,4-BDO, but the difference in endpoint fold-change from the original promoter construct was not statistically significant (p = 0.054). Ligand profiling revealed cross-reactivity with related short-chain diols and gamma-butyrolactone, while appreciable 1,4-BDO responses required concentrations of 300-700 mM. These findings establish a proof-of-concept PP_2046 reporter whose sensitivity and selectivity require further engineering.",
+    "keywords": [
+      "1,4-Butanediol",
+      "AlphaFold 3",
+      "LysR-type transcriptional regulator",
+      "Model-driven biosensor engineering",
+      "Quantitative regulatory modeling",
+      "Transcription factor biosensor"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kim, Da Neub",
+        "Lee, Geunyeong",
+        "Kim, Minsun",
+        "Park, Joon Young",
+        "Park, Si Jae",
+        "Baek, Seung-Ho",
+        "Kim, Sanguk",
+        "Noh, Myung Hyun",
+        "Jung, Gyoo Yeol"
+      ],
+      "short_names": [
+        "Kim DN",
+        "Lee G",
+        "Kim M",
+        "Park JY",
+        "Park SJ",
+        "Baek SH",
+        "Kim S",
+        "Noh MH",
+        "Jung GY"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea.",
+        "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea.",
+        "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea.",
+        "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea.",
+        "Department of Chemical Engineering and Materials Science, Ewha Womans University, 52, Ewhayeodae-gil, Seodaemun-gu, Seoul, 03760, South Korea.",
+        "Department of Biotechnology, Duksung Women's University, 33, Samyang-ro 144-gil, Dobong-gu, Seoul, 01369, South Korea. Electronic address: baeksh@duksung.ac.kr.",
+        "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Department of Life Sciences, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea. Electronic address: sukim@postech.ac.kr.",
+        "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea. Electronic address: mhnoh@kribb.re.kr.",
+        "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Department of Chemical Engineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea. Electronic address: gyjung@postech.ac.kr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kim, Da Neub",
+        "short_name": "Kim DN",
+        "identifiers": [],
+        "affiliations": [
+          "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Geunyeong",
+        "short_name": "Lee G",
+        "identifiers": [],
+        "affiliations": [
+          "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Minsun",
+        "short_name": "Kim M",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea."
+        ]
+      },
+      {
+        "full_name": "Park, Joon Young",
+        "short_name": "Park JY",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea."
+        ]
+      },
+      {
+        "full_name": "Park, Si Jae",
+        "short_name": "Park SJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical Engineering and Materials Science, Ewha Womans University, 52, Ewhayeodae-gil, Seodaemun-gu, Seoul, 03760, South Korea."
+        ]
+      },
+      {
+        "full_name": "Baek, Seung-Ho",
+        "short_name": "Baek SH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Duksung Women's University, 33, Samyang-ro 144-gil, Dobong-gu, Seoul, 01369, South Korea. Electronic address: baeksh@duksung.ac.kr."
+        ]
+      },
+      {
+        "full_name": "Kim, Sanguk",
+        "short_name": "Kim S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Department of Life Sciences, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea. Electronic address: sukim@postech.ac.kr."
+        ]
+      },
+      {
+        "full_name": "Noh, Myung Hyun",
+        "short_name": "Noh MH",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Bio-Based Chemistry, Korea Research Institute of Chemical Technology (KRICT), 406-30, Jongga-Ro, Jung-Gu, Ulsan, 44429, South Korea. Electronic address: mhnoh@kribb.re.kr."
+        ]
+      },
+      {
+        "full_name": "Jung, Gyoo Yeol",
+        "short_name": "Jung GY",
+        "identifiers": [],
+        "affiliations": [
+          "School of Interdisciplinary Bioscience and Bioengineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea; Department of Chemical Engineering, Pohang University of Science and Technology, 77 Cheongam-Ro, Nam-Gu, Pohang, Gyeongbuk, 37673, South Korea. Electronic address: gyjung@postech.ac.kr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biosensors & bioelectronics"
+    ],
+    "journal_abbrev": [
+      "Biosens Bioelectron"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 23:31",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43072119",
+      "42328986",
+      "42847685",
+      "41512477",
+      "42475469",
+      "38968698",
+      "37067433",
+      "42046433",
+      "29688705",
+      "20017413",
+      "36091463",
+      "40863014",
+      "22326628",
+      "32256468",
+      "36775859",
+      "29636821",
+      "41608477",
+      "38309959",
+      "41099839",
+      "24076264",
+      "42897585",
+      "42908637",
+      "21261917",
+      "40788657",
+      "43020146",
+      "43073013",
+      "35700119",
+      "27170323",
+      "34582907",
+      "42186857",
+      "30191150",
+      "27208139",
+      "32963959",
+      "20872219",
+      "41448801",
+      "29765865",
+      "34513815",
+      "22588473",
+      "35922625",
+      "41650555",
+      "30645690",
+      "37499217",
+      "28536573",
+      "34904892",
+      "32995501",
+      "31731966",
+      "30563319",
+      "40776718",
+      "39590006",
+      "32976557",
+      "41485247",
+      "42814674",
+      "30158283",
+      "29733444",
+      "31525958",
+      "32400021",
+      "29558428",
+      "10473420",
+      "35921946",
+      "33910388",
+      "27567672",
+      "34688814",
+      "36511656",
+      "30064218",
+      "38131671",
+      "29752265",
+      "28763198",
+      "28655819",
+      "31935067",
+      "42881146",
+      "14641576",
+      "41655136",
+      "35265600",
+      "38817964",
+      "34936841",
+      "31128776",
+      "27492654",
+      "36734676",
+      "35089702",
+      "31268296",
+      "15935571",
+      "25971977",
+      "20639326",
+      "36321557",
+      "41981749",
+      "30658983",
+      "22144365",
+      "39150724",
+      "23382903",
+      "40378340",
+      "42478686",
+      "42810034",
+      "28463494",
+      "1629155",
+      "26453945",
+      "2211503",
+      "29638114",
+      "39292503",
+      "33549838",
+      "16360643"
+    ],
+    "review": [
+      "43072119",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0956-5663(26)01084-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

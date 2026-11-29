@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43088414",
+    "doi": "10.3390/cimb48111112",
+    "title": "PCK2 Emerges as a Candidate Metabolic Node in Tuberous Sclerosis Complex: An Integrative Transcriptomic and Structural Study."
+  },
+  "content": {
+    "abstract": "Tuberous sclerosis complex (TSC) driven by TSC1/TSC2 mutations causes persistent mTORC1 activation and frequent epilepsy. How mTORC1 hyperactivity triggers neuronal hyperexcitability remains poorly understood. This work aimed to uncover hub genes and candidate therapeutics for TSC-related epilepsy. Multi-omics bioinformatic approaches, including gene set variation analysis, weighted gene co-expression network analysis, Random Forest and SHapley Additive exPlanations, were applied to TSC transcriptomic datasets. After cross-dataset validation, upstream transcription factors were predicted, and candidate drugs were assessed via molecular docking and molecular dynamics simulations. Endoplasmic Reticulum-stress pathways were enriched; PCK2 was recognized as a key hub gene with ATF4 as its upstream regulator. Carbamazepine was predicted to bind PCK2 at Gly254, Gly255 and Ser257, forming a relative stable complex with binding free energy of -37.61 kcal/mol. PCK2 may connect mTORC1 dysfunction, ER stress, mitochondrial metabolism and neuronal impairment in TSC epilepsy. Beyond sodium-channel actions, carbamazepine may target PCK2, which awaits experimental validation.",
+    "keywords": [
+      "PCK2",
+      "endoplasmic reticulum stress",
+      "epilepsy",
+      "mitochondrial metabolism",
+      "tuberous sclerosis complex"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xie, Yaxue",
+        "Luo, Yuan",
+        "Wan, Lin",
+        "Zhang, Ziyan",
+        "Wang, Yongan",
+        "Yang, Guang"
+      ],
+      "short_names": [
+        "Xie Y",
+        "Luo Y",
+        "Wan L",
+        "Zhang Z",
+        "Wang Y",
+        "Yang G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2409-3497",
+        "ORCID: 0000-0001-8622-2146"
+      ],
+      "affiliations": [
+        "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+        "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+        "Medical School of Chinese People's Liberation Army, Beijing 100853, China.",
+        "State Key Laboratory of Toxicology and Medical Countermeasures, Beijing Institute of Pharmacology and Toxicology, Beijing 100850, China.",
+        "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+        "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+        "Medical School of Chinese People's Liberation Army, Beijing 100853, China.",
+        "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+        "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+        "Medical School of Chinese People's Liberation Army, Beijing 100853, China.",
+        "State Key Laboratory of Toxicology and Medical Countermeasures, Beijing Institute of Pharmacology and Toxicology, Beijing 100850, China.",
+        "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+        "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+        "Medical School of Chinese People's Liberation Army, Beijing 100853, China.",
+        "The School of Medicine, Nankai University, Tianjin 300071, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xie, Yaxue",
+        "short_name": "Xie Y",
+        "identifiers": [],
+        "affiliations": [
+          "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+          "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+          "Medical School of Chinese People's Liberation Army, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Yuan",
+        "short_name": "Luo Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Toxicology and Medical Countermeasures, Beijing Institute of Pharmacology and Toxicology, Beijing 100850, China."
+        ]
+      },
+      {
+        "full_name": "Wan, Lin",
+        "short_name": "Wan L",
+        "identifiers": [
+          "0000-0002-2409-3497"
+        ],
+        "affiliations": [
+          "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+          "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+          "Medical School of Chinese People's Liberation Army, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Ziyan",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+          "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+          "Medical School of Chinese People's Liberation Army, Beijing 100853, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yongan",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Toxicology and Medical Countermeasures, Beijing Institute of Pharmacology and Toxicology, Beijing 100850, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Guang",
+        "short_name": "Yang G",
+        "identifiers": [
+          "0000-0001-8622-2146"
+        ],
+        "affiliations": [
+          "Senior Department of Pediatrics, Chinese PLA General Hospital, Beijing 100010, China.",
+          "Department of Pediatrics, First Medical Center, Chinese PLA General Hospital, Beijing 100853, China.",
+          "Medical School of Chinese People's Liberation Army, Beijing 100853, China.",
+          "The School of Medicine, Nankai University, Tianjin 300071, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current issues in molecular biology"
+    ],
+    "journal_abbrev": [
+      "Curr Issues Mol Biol"
+    ],
+    "pub_date": "2026 Oct 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43088414",
+      "19420259",
+      "21419848",
+      "20616807",
+      "23612979",
+      "42922941",
+      "34417327",
+      "23485365",
+      "30079598",
+      "42785137",
+      "41977261",
+      "27797139",
+      "40037376",
+      "37207814",
+      "41379617",
+      "33786950",
+      "31855466",
+      "33076974",
+      "32807195",
+      "21062901",
+      "39416123",
+      "39806027",
+      "30700531",
+      "31591157",
+      "30988224",
+      "41238564",
+      "23108404",
+      "19602587",
+      "27760312",
+      "36732866",
+      "27468872",
+      "28993242",
+      "31958214",
+      "30144504",
+      "41895505",
+      "42162382",
+      "41502066",
+      "42929836",
+      "24599401",
+      "35931213",
+      "31525612",
+      "27862655",
+      "26051878",
+      "35121635",
+      "20498439",
+      "39978075",
+      "30728291",
+      "38418708",
+      "28808237",
+      "33307091",
+      "12040899",
+      "39334956",
+      "34349839",
+      "28888969",
+      "30904097",
+      "31921404",
+      "42818054",
+      "27493206",
+      "23851496",
+      "40806374",
+      "38028758",
+      "32375878",
+      "42265520",
+      "34778262",
+      "37880800",
+      "36238691",
+      "31937054",
+      "42123445",
+      "32765227",
+      "38658236",
+      "43099228",
+      "36833359",
+      "26693177",
+      "42249814",
+      "42616073",
+      "29980790",
+      "42035520",
+      "42929463",
+      "25298408",
+      "35596872",
+      "22791333",
+      "28178598",
+      "29635516",
+      "42857104",
+      "32854808",
+      "27918305",
+      "33436626",
+      "30190613",
+      "27859028",
+      "33052225",
+      "42326009",
+      "39144436",
+      "37532517",
+      "16114042",
+      "25827976",
+      "30232410",
+      "36469115",
+      "26224859",
+      "21345208",
+      "42992195"
+    ],
+    "review": [
+      "43088414",
+      "23485365",
+      "27797139",
+      "27862655",
+      "26051878",
+      "39978075",
+      "12040899",
+      "39334956",
+      "34349839",
+      "30904097",
+      "38028758",
+      "34778262",
+      "32765227",
+      "36833359",
+      "25298408",
+      "37532517"
+    ],
+    "pmc": [
+      "13801384"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=cimb48111112",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

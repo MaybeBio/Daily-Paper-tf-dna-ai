@@ -1,0 +1,362 @@
+{
+  "identity": {
+    "pmid": "43086714",
+    "doi": "10.1186/s12885-026-16876-5",
+    "title": "PANoptosis-related HLTF promotes prostate cancer progression and serves as a potential therapeutic target."
+  },
+  "content": {
+    "abstract": "PURPOSE: Accumulating evidence indicates that pan-apoptosis plays a significant role in tumour progression, highlighting the importance of determining its relevance to tumour prognosis and treatment. This study aims to classify the molecular patterns of pan-apoptosis and explore the molecular and tumour microenvironment characteristics to predict the prognosis of prostate cancer. METHODS: Prostate cancer samples were clustered into two subtypes based on the expression matrix of pan-apoptosis-related genes. Pan-apoptosis-related genes were identified using differential gene expression analysis. A novel model was developed incorporating the four core genes. Validation of the model was conducted through EdU assays, quantitative real-time PCR, and Western blotting. RESULTS: The pan-apoptosis model was successfully developed, demonstrating robust performance in prognostic prediction. Notably, the low PANS group exhibited higher TIDE scores than the high PANS group, suggesting a potentially less favorable response to immune checkpoint blockade therapy in the low-PANS population. Furthermore, our study revealed that HLTF was highly expressed in PRAD cell. Meanwhile, the function of HLTF in PRAD has been explored and the results showed the proliferation capacity of PRAD cell diminished following the knockdown of HLTF. Furthermore, our study uncovered a potential mechanistic link, suggesting that HLTF may regulate PANoptosis through the modulation of ZBP1-PANoptosome assembly. Molecular docking analysis identified several compounds and drugs that target HLTF. Among them, the small-molecule compound EGCG was found to interact with the HLTF protein and effectively reverse the enhanced proliferative capacity of prostate adenocarcinoma (PRAD) induced by HLTF overexpression. CONCLUSION: Our study investigated the mechanism of action of PANoptosis and emphasised its potential clinical applications. The PANoptosis model could accurately predict the prognosis of patients with PRAD and guide the treatment. HLTF could regulate the assembly of ZBP1-PANoptosome, thereby influencing the proliferation of prostate cancer cells. Additionally, EGCG and other HLTF-binding compounds merit further preclinical evaluation as potential therapeutic leads.",
+    "keywords": [
+      "Molecular docking",
+      "PANoptosis",
+      "PRAD",
+      "TME"
+    ],
+    "mesh_terms": [
+      "Male",
+      "*Prostatic Neoplasms/pathology/genetics/metabolism/drug therapy",
+      "Humans",
+      "Disease Progression",
+      "Cell Proliferation/genetics",
+      "Apoptosis/genetics",
+      "Cell Line, Tumor",
+      "*Transcription Factors/metabolism/genetics",
+      "Gene Expression Regulation, Neoplastic",
+      "Prognosis",
+      "Catechin/analogs & derivatives/pharmacology",
+      "*DNA-Binding Proteins/metabolism/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xin, Shiyong",
+        "Li, Ruixin",
+        "Zhao, Le",
+        "Su, Junjie",
+        "Li, Guanyu",
+        "Qin, Wang",
+        "Zhang, Zheng",
+        "Wang, Chu",
+        "Zhu, Yingao",
+        "Feng, Liming",
+        "Sun, Xianchao",
+        "Jin, Liang",
+        "Zhai, Tingshuai",
+        "Mei, Wangli",
+        "Gao, Zhongwei"
+      ],
+      "short_names": [
+        "Xin S",
+        "Li R",
+        "Zhao L",
+        "Su J",
+        "Li G",
+        "Qin W",
+        "Zhang Z",
+        "Wang C",
+        "Zhu Y",
+        "Feng L",
+        "Sun X",
+        "Jin L",
+        "Zhai T",
+        "Mei W",
+        "Gao Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-2760-8580"
+      ],
+      "affiliations": [
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China. doctsyxin@163.com.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Clinical Medical Laboratory, The First Affiliated Hospital, College of Clinical Medicine of Henan, University of Science and Technology, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China.",
+        "Department of Urology, The Second Affiliated Hospital of Anhui Medical University, Hefei, 230601, China.",
+        "Department of Urology, The Second Affiliated Hospital of Zhejiang University, Hangzhou, 310009, China.",
+        "Department of Urology, the 6th Affiliated Hospital, Huazhong University of Science and Technology Union Shenzhen Hospital, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518052, China.",
+        "Department of Urology, Shanghai East Hospital, School of Medicine, Tongji University, Shanghai, 200120, China.",
+        "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xin, Shiyong",
+        "short_name": "Xin S",
+        "identifiers": [
+          "0009-0001-2760-8580"
+        ],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China. doctsyxin@163.com."
+        ]
+      },
+      {
+        "full_name": "Li, Ruixin",
+        "short_name": "Li R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Le",
+        "short_name": "Zhao L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Medical Laboratory, The First Affiliated Hospital, College of Clinical Medicine of Henan, University of Science and Technology, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Su, Junjie",
+        "short_name": "Su J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Li, Guanyu",
+        "short_name": "Li G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Wang",
+        "short_name": "Qin W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zheng",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Chu",
+        "short_name": "Wang C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Yingao",
+        "short_name": "Zhu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Feng, Liming",
+        "short_name": "Feng L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Xianchao",
+        "short_name": "Sun X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Second Affiliated Hospital of Anhui Medical University, Hefei, 230601, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Liang",
+        "short_name": "Jin L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Second Affiliated Hospital of Zhejiang University, Hangzhou, 310009, China."
+        ]
+      },
+      {
+        "full_name": "Zhai, Tingshuai",
+        "short_name": "Zhai T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, the 6th Affiliated Hospital, Huazhong University of Science and Technology Union Shenzhen Hospital, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518052, China."
+        ]
+      },
+      {
+        "full_name": "Mei, Wangli",
+        "short_name": "Mei W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Shanghai East Hospital, School of Medicine, Tongji University, Shanghai, 200120, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Zhongwei",
+        "short_name": "Gao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital, College of Clinical Medicine, Henan University of Science and Technology, No.636, Guan-lin Road, Luo-Long District, Luoyang, 471000, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC cancer"
+    ],
+    "journal_abbrev": [
+      "BMC Cancer"
+    ],
+    "pub_date": "2026 Sep 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086714",
+      "41622175",
+      "38347337",
+      "41398365",
+      "41436831",
+      "40548257",
+      "41914142",
+      "39747410",
+      "42309041",
+      "40568593",
+      "40211224",
+      "37600770",
+      "41409300",
+      "41339923",
+      "34128342",
+      "41798945",
+      "41658456",
+      "38221616",
+      "39530098",
+      "38163902",
+      "40877920",
+      "41438490",
+      "38817605",
+      "39414634",
+      "42087896",
+      "41015743",
+      "41346575",
+      "37011878",
+      "33754029",
+      "41766916",
+      "31608997",
+      "39267762",
+      "42119245",
+      "43058530",
+      "39248067",
+      "40898185",
+      "36770929",
+      "40463716",
+      "40962169",
+      "43077128",
+      "40721434",
+      "41716413",
+      "41490727",
+      "40460484",
+      "42128152",
+      "40308606",
+      "41760846",
+      "39780278",
+      "39737177",
+      "31640781",
+      "38780486",
+      "41339231",
+      "39722009",
+      "38947325",
+      "40914086",
+      "40777041",
+      "41794917",
+      "37547288",
+      "39566403",
+      "41877589",
+      "43001709",
+      "40628169",
+      "38401083",
+      "41006377",
+      "26080838",
+      "34051575",
+      "41006376",
+      "42001081",
+      "41281377",
+      "38742112",
+      "42424678",
+      "41630479",
+      "39780110",
+      "33280506",
+      "42244292",
+      "42322557",
+      "41601652",
+      "35836112",
+      "41419859",
+      "39379919",
+      "41431399",
+      "37192745",
+      "42903126",
+      "41029016",
+      "41351424",
+      "36890219",
+      "41733804",
+      "40413339",
+      "34795663",
+      "41202314",
+      "39174928",
+      "39082336",
+      "40746552",
+      "38925815",
+      "39351232",
+      "35707002",
+      "40111564",
+      "41559659",
+      "39780215",
+      "41614397"
+    ],
+    "review": [
+      "43086714"
+    ],
+    "pmc": [
+      "13810991"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmccancer.biomedcentral.com/articles/10.1186/s12885-026-16876-5",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/prostatecancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Prostate Cancer"
+      }
+    ],
+    "text_mined": []
+  }
+}

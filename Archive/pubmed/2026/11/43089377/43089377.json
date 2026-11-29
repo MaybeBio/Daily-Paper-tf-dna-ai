@@ -1,0 +1,322 @@
+{
+  "identity": {
+    "pmid": "43089377",
+    "doi": "10.3390/genes17111381",
+    "title": "Astaxanthin Alleviates H(2)O(2)-Induced Oxidative Damage in ARPE-19 Cells: APLN, GNA12, and SNAI1 as Candidate Mediators."
+  },
+  "content": {
+    "abstract": "OBJECTIVE: Age-related macular degeneration (AMD) is the leading cause of irreversible vision loss among middle-aged and elderly populations globally. Oxidative stress-mediated retinal pigment epithelium (RPE) cell injury represents the core initiating pathological mechanism. Astaxanthin, a potent natural antioxidant, can efficiently penetrate the blood-retinal barrier and specifically accumulate in ocular tissues, demonstrating substantial potential in AMD prevention and treatment. However, its specific antioxidative molecular mechanisms remain incompletely elucidated. This study aims to investigate whether APLN, GNA12, and SNAI1 serve as potential regulatory targets through which astaxanthin alleviates oxidative stress injury in RPE cells. METHODS: We established a H(2)O(2)-induced oxidative stress model in ARPE-19 cells, assessed cell viability and SOD activity, screened hub genes via transcriptome sequencing and WGCNA, validated gene expression by qRT-PCR, and characterized target binding interactions via molecular docking and dynamics simulations. RESULTS: Exposure to 1000 muM H(2)O(2), employed to induce oxidative stress injury, decreased cell viability to 55.5%. Treatment with 20 muM astaxanthin significantly reduced cell damage caused by H(2)O(2), improved cell viability to 82.69%, and greatly increased SOD activity. Bioinformatics identified 22 core hub genes, with APLN, GNA12, and SNAI1 as key dysregulated genes. qRT-PCR confirmed astaxanthin significantly upregulated APLN and GNA12 and downregulated SNAI1, while molecular docking and dynamics simulations suggested potential binding to APLNR, GNA12, and SNAI1. CONCLUSIONS: Astaxanthin can alleviate oxidative-stress-induced damage in RPE cells and exert antioxidant properties, potentially through candidate target genes APLN, GNA12, and SNAI1.",
+    "keywords": [
+      "astaxanthin",
+      "oxidative stress",
+      "retinal pigment epithelium",
+      "superoxide dismutase"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Hydrogen Peroxide/toxicity/pharmacology",
+      "Xanthophylls/pharmacology",
+      "*Oxidative Stress/drug effects",
+      "*Snail Family Transcription Factors/genetics/metabolism",
+      "*Retinal Pigment Epithelium/drug effects/metabolism/pathology",
+      "Cell Survival/drug effects",
+      "Cell Line",
+      "Antioxidants/pharmacology",
+      "*Macular Degeneration/drug therapy/genetics/metabolism/pathology",
+      "Molecular Docking Simulation",
+      "Gene Expression Regulation/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Shengnan",
+        "Tang, Jiazhi",
+        "Chen, Yutong",
+        "Liu, Yulin",
+        "Chen, Yanchen",
+        "Hu, Chenlin",
+        "Yu, Danting",
+        "Xie, Yutao",
+        "Liang, Nan",
+        "Zhang, Xiao"
+      ],
+      "short_names": [
+        "Li S",
+        "Tang J",
+        "Chen Y",
+        "Liu Y",
+        "Chen Y",
+        "Hu C",
+        "Yu D",
+        "Xie Y",
+        "Liang N",
+        "Zhang X"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0800-4930",
+        "ORCID: 0000-0002-8544-3323",
+        "ORCID: 0000-0002-1571-6883"
+      ],
+      "affiliations": [
+        "Aier Eye Hospital Group Sichuan Eye Hospital Co., Ltd., Chengdu 610047, China.",
+        "Complutense University of Madrid, 28040 Madrid, Spain.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "Aier Eye Hospital Group Sichuan Eye Hospital Co., Ltd., Chengdu 610047, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China.",
+        "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Shengnan",
+        "short_name": "Li S",
+        "identifiers": [
+          "0000-0003-0800-4930"
+        ],
+        "affiliations": [
+          "Aier Eye Hospital Group Sichuan Eye Hospital Co., Ltd., Chengdu 610047, China.",
+          "Complutense University of Madrid, 28040 Madrid, Spain."
+        ]
+      },
+      {
+        "full_name": "Tang, Jiazhi",
+        "short_name": "Tang J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yutong",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yulin",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yanchen",
+        "short_name": "Chen Y",
+        "identifiers": [
+          "0000-0002-8544-3323"
+        ],
+        "affiliations": [
+          "Aier Eye Hospital Group Sichuan Eye Hospital Co., Ltd., Chengdu 610047, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Chenlin",
+        "short_name": "Hu C",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Danting",
+        "short_name": "Yu D",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Yutao",
+        "short_name": "Xie Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Liang, Nan",
+        "short_name": "Liang N",
+        "identifiers": [
+          "0000-0002-1571-6883"
+        ],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xiao",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical, Chengdu Medical College, Chengdu 610500, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genes"
+    ],
+    "journal_abbrev": [
+      "Genes (Basel)"
+    ],
+    "pub_date": "2026 Oct 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43089377",
+      "31865348",
+      "39757650",
+      "38965086",
+      "40934544",
+      "33000859",
+      "42410910",
+      "39890008",
+      "37897411",
+      "40447166",
+      "30980814",
+      "30584457",
+      "33670685",
+      "42260001",
+      "42009803",
+      "34808498",
+      "35007563",
+      "38675608",
+      "25432585",
+      "31795454",
+      "29806490",
+      "27411920",
+      "23901249",
+      "36617838",
+      "30657580",
+      "33472699",
+      "31345961",
+      "33946898",
+      "32732457",
+      "41162502",
+      "33256538",
+      "21850179",
+      "38729254",
+      "41361469",
+      "36800952",
+      "26445530",
+      "29631677",
+      "28937872",
+      "33435366",
+      "19759330",
+      "41745467",
+      "32910941",
+      "42793059",
+      "38490292",
+      "31032752",
+      "37037364",
+      "35198094",
+      "31932580",
+      "41293996",
+      "31323999",
+      "21693609",
+      "41855010",
+      "24559018",
+      "26654980",
+      "40332323",
+      "33369607",
+      "29274434",
+      "39705870",
+      "39251914",
+      "33572787",
+      "27635633",
+      "40112947",
+      "38059999",
+      "23705001",
+      "24845634",
+      "40343605",
+      "27240523",
+      "20361964",
+      "41294847",
+      "24940030",
+      "28055012",
+      "25484094",
+      "34875217",
+      "25802279",
+      "39799131",
+      "30174783",
+      "40137287",
+      "26773873",
+      "25030185",
+      "33488939",
+      "29721976",
+      "21743006",
+      "31446056",
+      "40305267",
+      "21112485",
+      "21044678",
+      "30404999",
+      "26431480",
+      "30496729",
+      "33763175",
+      "41665215",
+      "23441106",
+      "26044821",
+      "29627466",
+      "43091957",
+      "40816649",
+      "27930977",
+      "42468166",
+      "27582624",
+      "28222108"
+    ],
+    "review": [
+      "43089377"
+    ],
+    "pmc": [
+      "13802820"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=genes17111381",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/maculardegeneration.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Macular Degeneration"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-SNAI1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

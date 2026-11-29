@@ -1,0 +1,318 @@
+{
+  "identity": {
+    "pmid": "43092050",
+    "doi": "10.3390/ijms272210430",
+    "title": "Multi-Target Anti-Inflammatory Mechanisms of Stachyurus praecox Leaf Extract Revealed by Metabolomics, Network Pharmacology, Molecular Docking, and Experimental Validation."
+  },
+  "content": {
+    "abstract": "Inflammation is a major pathological process underlying numerous chronic diseases, highlighting the need for anti-inflammatory inhibitors from nature. This study investigated the anti-inflammatory potential of S. praecox leaf extracts and elucidated molecular mechanisms through an integrated experimental and computational approach. As a result, the 75% methanol extract (75M) inhibited tumor necrosis factor-alpha (TNF-alpha) and interleukin-6 (IL-6) production in lipopolysaccharide (LPS)-stimulated RAW264.7. Untargeted metabolomic analysis led to the tentative identification of 96 metabolites, predominantly flavonoids, terpenoids, ellagitannins, fatty acids, and phenolic acids. Network pharmacology analysis of overlapping targets suggested TNF and IL6 emerging as crucial hub genes. Functional enrichment analyses further revealed significant involvement of inflammatory pathways. ADMET screening suggested potentially favorable predicted ADMET characteristics. Molecular docking predicted favorable binding energies between constituents and inflammatory targets. Experimental validation showed that the 75M extract significantly inhibited NF-kappaB activation by suppressing IkappaBalpha and p65 phosphorylation. Furthermore, the extract attenuated MAPK signaling by inhibiting ERK1/2 and p38 phosphorylation. These findings suggest that S. praecox exerts potent anti-inflammatory activity through a multi-component, multi-target mechanism involving the coordinated regulation of the NF-kappaB and MAPK signaling pathways, thereby providing a therapeutic basis for further investigation of S. praecox as a promising candidate for treating inflammation.",
+    "keywords": [
+      "NF-kappaB/MAPK",
+      "Stachyurus praecox",
+      "inflammation",
+      "inflammatory cytokines",
+      "molecular docking",
+      "network pharmacology"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Plant Extracts/pharmacology/chemistry",
+      "*Anti-Inflammatory Agents/pharmacology/chemistry",
+      "Molecular Docking Simulation",
+      "*Plant Leaves/chemistry",
+      "Network Pharmacology",
+      "Mice",
+      "*Metabolomics/methods",
+      "RAW 264.7 Cells",
+      "Lipopolysaccharides",
+      "NF-kappa B/metabolism",
+      "Inflammation/drug therapy/metabolism",
+      "Tumor Necrosis Factor-alpha/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Le, Ducdat",
+        "Dinh, Thientam",
+        "Dang, Thinhulinh",
+        "Jang, Seoyeong",
+        "Ton, Sonbach",
+        "Luu, Hainhi",
+        "Yu, Soojung",
+        "Lee, Mina"
+      ],
+      "short_names": [
+        "Le D",
+        "Dinh T",
+        "Dang T",
+        "Jang S",
+        "Ton S",
+        "Luu H",
+        "Yu S",
+        "Lee M"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-4960-7323",
+        "ORCID: 0009-0002-7041-0921",
+        "ORCID: 0000-0002-4187-3153"
+      ],
+      "affiliations": [
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+        "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Le, Ducdat",
+        "short_name": "Le D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Dinh, Thientam",
+        "short_name": "Dinh T",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Dang, Thinhulinh",
+        "short_name": "Dang T",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Jang, Seoyeong",
+        "short_name": "Jang S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Ton, Sonbach",
+        "short_name": "Ton S",
+        "identifiers": [
+          "0009-0006-4960-7323"
+        ],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Luu, Hainhi",
+        "short_name": "Luu H",
+        "identifiers": [
+          "0009-0002-7041-0921"
+        ],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Yu, Soojung",
+        "short_name": "Yu S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Mina",
+        "short_name": "Lee M",
+        "identifiers": [
+          "0000-0002-4187-3153"
+        ],
+        "affiliations": [
+          "College of Pharmacy and Research Institute of Life and Pharmaceutical Sciences, Sunchon National University, 255 Jungangno, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Department of Natural Cosmetics Science and AI Digital Bioscience Research Institute, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "AI Bio Autonomous Research Core Facility Center, Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea.",
+          "Honam Regional Future Drug Development Convergence Education & Research Division (BK21 FOUR), Sunchon National University, Suncheon, Jeonnam-Gwangju 57922, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092050",
+      "40683208",
+      "42176149",
+      "42570804",
+      "42477744",
+      "42302947",
+      "39171467",
+      "41687945",
+      "41795298",
+      "39374881",
+      "34808299",
+      "42421348",
+      "43092057",
+      "39971016",
+      "33338590",
+      "34883218",
+      "19162159",
+      "41802508",
+      "34939529",
+      "42424752",
+      "40074102",
+      "38380576",
+      "30477268",
+      "39596036",
+      "42019124",
+      "41129534",
+      "40483832",
+      "41309362",
+      "40345271",
+      "42107750",
+      "42737848",
+      "41824167",
+      "29401674",
+      "40752598",
+      "42361996",
+      "29751039",
+      "30045725",
+      "42957107",
+      "39490433",
+      "41785409",
+      "26560439",
+      "38030026",
+      "30395976",
+      "42419399",
+      "28192731",
+      "37586161",
+      "35970313",
+      "30834779",
+      "31790703",
+      "37331452",
+      "32590114",
+      "38579646",
+      "41139040",
+      "35956987",
+      "41432733",
+      "42811961",
+      "41921622",
+      "42197115",
+      "41814950",
+      "41126829",
+      "38904794",
+      "41831820",
+      "36152408",
+      "40553825",
+      "38396824",
+      "42594744",
+      "33441867",
+      "42631906",
+      "34771068",
+      "26571085",
+      "40220405",
+      "39505796",
+      "36796743",
+      "40955790",
+      "40368256",
+      "37610554",
+      "40274978",
+      "28659238",
+      "24070708",
+      "26806575",
+      "36587880",
+      "29758412",
+      "31114201",
+      "32079307",
+      "32013140",
+      "34648903",
+      "30681498",
+      "34649355",
+      "30668369",
+      "37992248",
+      "42280394",
+      "42838298",
+      "40772840",
+      "30668386",
+      "40175831",
+      "23542147",
+      "23810685",
+      "41417469",
+      "23686005",
+      "31684931"
+    ],
+    "review": [
+      "43092050"
+    ],
+    "pmc": [
+      "13804748"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210430",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-880",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

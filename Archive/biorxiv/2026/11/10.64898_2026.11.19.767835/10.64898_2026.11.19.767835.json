@@ -1,0 +1,176 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.19.767835",
+  "title": "The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development",
+  "doi": "10.64898/2026.11.19.767835",
+  "abstract": "The Apicomplexan AP2 (ApiAP2) family of transcription factors are key regulators of Plasmodium spp. parasite development. In addition to containing AP2 DNA-binding domains, nine ApiAP2 proteins also encode an apicomplexan-specific ACDC domain whose function remains largely unknown. Here, we dissect the biological role of the ACDC domain from two female-specific regulators, AP2-O3 and FD3, using the rodent malaria model Plasmodium yoelii and the human malaria parasite P. falciparum . In Plasmodium yoelii , deletion of the ACDC domain preserved AP2-O3 and FD3 protein presence and nuclear localization without significantly affecting asexual growth or gametocyte production. However, deletion of these domains impaired the gametocyte-to-ookinete transition, reducing ookinete conversion efficiency. Proteomic and biochemical studies indicate that the AP2-O3 ACDC domain interacts with FD3, while the FD3 ACDC domain preferentially associates with full-length FD3. Transcriptomic data showed that over 80% of transcripts that increased after FD3 ACDC deletion were also higher following AP2-O3 loss, with female gametocyte marker expression largely unchanged. In Plasmodium falciparum , removing the FD3 ACDC domain did not affect female lineage-specific expression of FD3, nuclear localization of FD3, or the asexual growth and gametocyte maturation of parasites. Leveraging the high sequence conservation of ACDC domains across the Plasmodium genus, we conducted structure-based virtual screening of 283 compounds targeting the predicted PfAP2-O3 and PfFD3 ACDC interaction interface. Seven compounds ranked among the top candidate inhibitors for both domains, and the highest-priority ligand for each domain was further evaluated by molecular dynamics simulations. Collectively, our findings support a role for ACDC domains in ApiAP2 protein interactions and identify candidate compounds for future experimental evaluation as potential transmission-blocking leads.",
+  "authors": [
+    "Tang J",
+    "Liu B",
+    "Verbrugge A",
+    "Xie Y",
+    "Prata IO",
+    "Llinás M",
+    "Li Z"
+  ],
+  "published_date": "2026-11-23",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767835",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767835.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1375515",
+    "raw_record": {
+      "id": "PPR1375515",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.19.767835",
+      "title": "The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development",
+      "authorString": "Tang J, Liu B, Verbrugge A, Xie Y, Prata IO, Llinás M, Li Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Tang J",
+            "lastName": "Tang",
+            "firstName": "Jingjing",
+            "initials": "J"
+          },
+          {
+            "fullName": "Liu B",
+            "lastName": "Liu",
+            "firstName": "Bing",
+            "initials": "B"
+          },
+          {
+            "fullName": "Verbrugge A",
+            "lastName": "Verbrugge",
+            "firstName": "Aniko",
+            "initials": "A"
+          },
+          {
+            "fullName": "Xie Y",
+            "lastName": "Xie",
+            "firstName": "Yangxin",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Prata IO",
+            "lastName": "Prata",
+            "firstName": "Isadora Oliveira",
+            "initials": "IO"
+          },
+          {
+            "fullName": "Llinás M",
+            "lastName": "Llinás",
+            "firstName": "Manuel",
+            "initials": "M"
+          },
+          {
+            "fullName": "Li Z",
+            "lastName": "Li",
+            "firstName": "Zhenkui",
+            "initials": "Z"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The Apicomplexan AP2 (ApiAP2) family of transcription factors are key regulators of  Plasmodium spp. parasite development. In addition to containing AP2 DNA-binding domains, nine ApiAP2 proteins also encode an apicomplexan-specific ACDC domain whose function remains largely unknown. Here, we dissect the biological role of the ACDC domain from two female-specific regulators, AP2-O3 and FD3, using the rodent malaria model  Plasmodium yoelii and the human malaria parasite  P. falciparum . In  Plasmodium yoelii , deletion of the ACDC domain preserved AP2-O3 and FD3 protein presence and nuclear localization without significantly affecting asexual growth or gametocyte production. However, deletion of these domains impaired the gametocyte-to-ookinete transition, reducing ookinete conversion efficiency. Proteomic and biochemical studies indicate that the AP2-O3 ACDC domain interacts with FD3, while the FD3 ACDC domain preferentially associates with full-length FD3. Transcriptomic data showed that over 80% of transcripts that increased after FD3 ACDC deletion were also higher following AP2-O3 loss, with female gametocyte marker expression largely unchanged. In  Plasmodium falciparum , removing the FD3 ACDC domain did not affect female lineage-specific expression of FD3, nuclear localization of FD3, or the asexual growth and gametocyte maturation of parasites. Leveraging the high sequence conservation of ACDC domains across the  Plasmodium genus, we conducted structure-based virtual screening of 283 compounds targeting the predicted PfAP2-O3 and PfFD3 ACDC interaction interface. Seven compounds ranked among the top candidate inhibitors for both domains, and the highest-priority ligand for each domain was further evaluated by molecular dynamics simulations. Collectively, our findings support a role for ACDC domains in ApiAP2 protein interactions and identify candidate compounds for future experimental evaluation as potential transmission-blocking leads.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Scientific Research Startup Foundation of University of South China",
+            "grantId": "210XQD012",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82502747",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH Eukaryotic Gene Regulation training grant",
+            "grantId": "T32 GM152354",
+            "orderIn": 0
+          },
+          {
+            "agency": "China Postdoctoral Science Foundation",
+            "grantId": "2026T190731",
+            "orderIn": 0
+          },
+          {
+            "agency": "Scientific Research Project of Hunan Provincial Education Department",
+            "grantId": "23B0403",
+            "orderIn": 0
+          },
+          {
+            "agency": "China Postdoctoral Science Foundation",
+            "grantId": "2025M772672",
+            "orderIn": 0
+          },
+          {
+            "agency": "Scientific Research Project of Hunan Provincial Education Department",
+            "grantId": "25A0343",
+            "orderIn": 0
+          },
+          {
+            "agency": "Postdoctoral fellowship from the American Heart Association",
+            "grantId": "AHA 25POST1378938",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Hunan Province",
+            "grantId": "2022JJ40368",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.19.767835"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-24",
+      "firstPublicationDate": "2026-11-23",
+      "firstIndexDate": "2026-11-24",
+      "hasEvaluations": "N"
+    }
+  }
+}

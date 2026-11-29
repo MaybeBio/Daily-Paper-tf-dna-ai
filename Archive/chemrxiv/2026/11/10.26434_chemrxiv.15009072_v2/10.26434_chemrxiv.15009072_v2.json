@@ -1,0 +1,203 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15009072/v2",
+  "title": "Accurate modeling of ion-protein binding in solution: molecular mechanics force field innovation and validation on Mg2+",
+  "doi": "10.26434/chemrxiv.15009072/v2",
+  "abstract": "Multivalent ions bind to proteins to control many biological processes. Molecular simulations can effectively supplement experiments to resolve underlying mechanisms, but reliability and feasibility remain as concerning issues when describing ion-protein binding thermodynamics in the condensed phase. Quantum mechanical (QM) based methods, and now even machine learned force fields, can achieve high accuracy in describing local ion-protein interactions, but either they are prohibitively expensive, or have not been shown to properly describe ion-protein binding in solution. Molecular mechanics (MM) force fields, which are orders-in-magnitude faster than these methods and are used routinely to simulate ion-protein complexes, have not yet been proven to accurately predict ion-protein binding free energies. Here we propose a generalizable approach for achieving high accuracy in MM force fields. Using the divalent Mg2+ as a model, we show that polarizable force fields can achieve QM-level accuracy in local Mg protein interaction energies, with a mean absolute error of 3.3 kcal/mol (0.5%). The Mg-protein binding geometries also match experiment. The Mg-protein binding free energies in solution are also within a couple of kcal/mol from experimental estimates, and the force field is able to thermodynamically distinguish between different chemical binding sites, reproducing the experimentally observed trend in relative binding affinity. Achieving this required improving the electric field responses of ion-coordinating protein chemical groups, including both energetic and structural targets in optimization functions, accounting for interaction energy errors outside the ion’s inner-shell, and accounting for biases in reference energies obtained from quantum mechanical density functional theory. Overall, our work demonstrates that MM force fields are capable of achieving the precision needed for quantitatively studying mechanisms involving ion-protein binding, and lays foundation for future development of MM force fields for other ions. Additionally, our new version of the polarizable AMOEBA-HFC force field opens the way to quantitatively study Mg-dependent mechanisms in hundreds of enzymes and proteins.",
+  "authors": [
+    "Giorgio Schillaci",
+    "Julian Mélendez Delgado",
+    "Péter R. Nagy",
+    "Sameer Varma"
+  ],
+  "published_date": "2026-11-24",
+  "updated_date": "2026-11-24T11:49:07Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15009072/v2",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15009072/v2",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "2",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2026-11-24T12:11:29Z",
+        "timestamp": 1795522289853,
+        "version": "4.11.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>Multivalent ions bind to proteins to control many biological processes. Molecular simulations can effectively supplement experiments to resolve underlying mechanisms, but reliability and feasibility remain as concerning issues when describing ion-protein binding thermodynamics in the condensed phase. Quantum mechanical (QM) based methods, and now even machine learned force fields, can achieve high accuracy in describing local ion-protein interactions, but either they are prohibitively expensive, or have not been shown to properly describe ion-protein binding in solution. Molecular mechanics (MM) force fields, which are orders-in-magnitude faster than these methods and are used routinely to simulate ion-protein complexes, have not yet been proven to accurately predict ion-protein binding free energies. Here we propose a generalizable approach for achieving high accuracy in MM force fields. Using the divalent Mg2+ as a model, we show that polarizable force fields can achieve QM-level accuracy in local Mg protein interaction energies, with a mean absolute error of 3.3 kcal/mol (0.5%). The Mg-protein binding geometries also match experiment. The Mg-protein binding free energies in solution are also within a couple of kcal/mol from experimental estimates, and the force field is able to thermodynamically distinguish between different chemical binding sites, reproducing the experimentally observed trend in relative binding affinity. Achieving this required improving the electric field responses of ion-coordinating protein chemical groups, including both energetic and structural targets in optimization functions, accounting for interaction energy errors outside the ion’s inner-shell, and accounting for biases in reference energies obtained from quantum mechanical density functional theory. Overall, our work demonstrates that MM force fields are capable of achieving the precision needed for quantitatively studying mechanisms involving ion-protein binding, and lays foundation for future development of MM force fields for other ions. Additionally, our new version of the polarizable AMOEBA-HFC force field opens the way to quantitatively study Mg-dependent mechanisms in hundreds of enzymes and proteins.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15009072/v2",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2026-11-24T11:49:07Z",
+        "timestamp": 1795520947000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Accurate modeling of ion-protein binding in solution: molecular mechanics force field innovation and validation on Mg2+"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0009-0068-4602",
+          "authenticated-orcid": true,
+          "given": "Giorgio",
+          "family": "Schillaci",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Biosciences, University of South Florida, 4202 E. Fowler Ave., Tampa, USA, FL-33620"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Julian Mélendez",
+          "family": "Delgado",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Biosciences, University of South Florida, 4202 E. Fowler Ave., Tampa, USA, FL-33620"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Péter R.",
+          "family": "Nagy",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Physical Chemistry and Materials Science, Faculty of Chemical Technology and Biotechnology, Budapest University of Technology and Economics, Műegyetem rkp. 3., Budapest, Hungary, H-1111"
+            },
+            {
+              "name": "HUN-REN-BME Quantum Chemistry Research Group, Műegyetem rkp. 3., Budapest, Hungary, H-1111"
+            },
+            {
+              "name": "MTA-BME Lendület Quantum Chemistry Research Group, Műegyetem rkp. 3., Budapest, Hungary, H-1111"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sameer",
+          "family": "Varma",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Biosciences, University of South Florida, 4202 E. Fowler Ave., Tampa, USA, FL-33620"
+            },
+            {
+              "name": "Department of physics, University of South Florida, 4202 E. Fowler Ave., Tampa, Florida, United States, 33620"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15009072/v2",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ],
+        "date-time": "2026-11-24T11:49:07Z",
+        "timestamp": 1795520947000
+      },
+      "score": 95.64498,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009072/v2"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15009072/v2",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

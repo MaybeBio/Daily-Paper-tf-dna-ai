@@ -1,0 +1,373 @@
+{
+  "identity": {
+    "pmid": "43096049",
+    "doi": "10.1002/jbt.71200",
+    "title": "Madecassic Acid Attenuates LPS-Induced Acute Lung Injury in Mice: An In Silico and In Vivo Study."
+  },
+  "content": {
+    "abstract": "Acute lung injury (ALI), a type of inflammatory lung disease. The lack of effective therapeutic interventions makes the search for new agents with antioxidant and anti-inflammatory properties essential. This study evaluated the prophylactic efficacy of madecassic acid (MSA), a pentacyclic triterpenoid, on experimental mouse model of ALI induced by lipopolysaccharide (LPS). The MSA binding affinity to important inflammatory mediators like TLR-4, NF-kappaB p65 and iNOS was evaluated using in silico docking. Subsequently, male Swiss albino mice administrated MSA (20 mg/kg body weight) as pretreatment for 7 days prior to intranasal LPS challenge (40 mg/kg body weight). Lung morphometry, bronchoalveolar lavage fluid (BALF) protein content, hematological parameters, oxidative stress, antioxidant enzyme activities, and inflammatory mediators were assessed using biochemical assays, ELISA, qPCR, immunohistochemistry and histopathological examination. Docking analysis demonstrated strong binding interactions between MSA and TLR-4, iNOS and NF-kappaB p65. The in vivo results showed that pretreatment with MSA significantly reduced pulmonary edema, decreased protein leakage in BALF, and preserved lung histoarchitecture. Furthermore, MSA significantly suppressed neutrophil infiltration, myeloperoxidase activity and decreased the expression of NF-kappaB p65 protein, iNOS and pro-inflammatory cytokines. In addition, MSA significantly suppressed lipid peroxidation, as indicated by the reduction in MDA level. Collectively, these results suggest that MSA may have the potential to attenuate LPS-induced acute lung injury and may be used as a preventive agent against ALI.",
+    "keywords": [
+      "acute lung injury",
+      "in silico docking",
+      "madecassic acid",
+      "mice"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Acute Lung Injury/chemically induced/metabolism/pathology/prevention & control/drug therapy",
+      "*Triterpenes/pharmacology/chemistry",
+      "Male",
+      "*Lipopolysaccharides/toxicity",
+      "Mice",
+      "Nitric Oxide Synthase Type II/metabolism/chemistry",
+      "*Molecular Docking Simulation",
+      "Toll-Like Receptor 4/metabolism/chemistry",
+      "Oxidative Stress/drug effects",
+      "Bronchoalveolar Lavage Fluid",
+      "Lung/pathology/metabolism",
+      "Transcription Factor RelA/metabolism/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Meena, Mamta",
+        "Sharma, Meemansha",
+        "Sagadevan, Ilavarasan",
+        "Manohar, Shreedhar",
+        "Mishra, Anand Mohan",
+        "Talariya, Riya",
+        "Singh, Shweta",
+        "Sharma, Anshuk",
+        "Appukuttan, Aneesha Vellakettu",
+        "Lingaraju, Madhu Cholenahalli",
+        "Mariappan, Asok Kumar",
+        "Parida, Subhashree",
+        "Kumar De, Ujjwal",
+        "Singh, Thakur Uttam"
+      ],
+      "short_names": [
+        "Meena M",
+        "Sharma M",
+        "Sagadevan I",
+        "Manohar S",
+        "Mishra AM",
+        "Talariya R",
+        "Singh S",
+        "Sharma A",
+        "Appukuttan AV",
+        "Lingaraju MC",
+        "Mariappan AK",
+        "Parida S",
+        "Kumar De U",
+        "Singh TU"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-8820-3090",
+        "ORCID: 0000-0001-9714-9423",
+        "ORCID: 0009-0008-0399-4086",
+        "ORCID: 0000-0002-7892-5279",
+        "ORCID: 0000-0002-3266-3701",
+        "ORCID: 0000-0001-6348-0724",
+        "ORCID: 0000-0002-8406-5260",
+        "ORCID: 0000-0001-6800-8437"
+      ],
+      "affiliations": [
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pathology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pathology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Medicine Division, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India.",
+        "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Meena, Mamta",
+        "short_name": "Meena M",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Sharma, Meemansha",
+        "short_name": "Sharma M",
+        "identifiers": [
+          "0009-0002-8820-3090"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Sagadevan, Ilavarasan",
+        "short_name": "Sagadevan I",
+        "identifiers": [
+          "0000-0001-9714-9423"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Manohar, Shreedhar",
+        "short_name": "Manohar S",
+        "identifiers": [
+          "0009-0008-0399-4086"
+        ],
+        "affiliations": [
+          "Division of Pathology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Mishra, Anand Mohan",
+        "short_name": "Mishra AM",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Talariya, Riya",
+        "short_name": "Talariya R",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Shweta",
+        "short_name": "Singh S",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Sharma, Anshuk",
+        "short_name": "Sharma A",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Appukuttan, Aneesha Vellakettu",
+        "short_name": "Appukuttan AV",
+        "identifiers": [
+          "0000-0002-7892-5279"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Lingaraju, Madhu Cholenahalli",
+        "short_name": "Lingaraju MC",
+        "identifiers": [
+          "0000-0002-3266-3701"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Mariappan, Asok Kumar",
+        "short_name": "Mariappan AK",
+        "identifiers": [
+          "0000-0001-6348-0724"
+        ],
+        "affiliations": [
+          "Division of Pathology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Parida, Subhashree",
+        "short_name": "Parida S",
+        "identifiers": [
+          "0000-0002-8406-5260"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Kumar De, Ujjwal",
+        "short_name": "Kumar De U",
+        "identifiers": [],
+        "affiliations": [
+          "Medicine Division, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Thakur Uttam",
+        "short_name": "Singh TU",
+        "identifiers": [
+          "0000-0001-6800-8437"
+        ],
+        "affiliations": [
+          "Division of Pharmacology and Toxicology, ICAR-Indian Veterinary Research Institute, Izatnagar, Bareilly, Uttar Pradesh, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of biochemical and molecular toxicology"
+    ],
+    "journal_abbrev": [
+      "J Biochem Mol Toxicol"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096049",
+      "41844019",
+      "41988197",
+      "41024651",
+      "38319388",
+      "38692075",
+      "41052684",
+      "36115602",
+      "42770616",
+      "31545263",
+      "27431288",
+      "39541844",
+      "26540118",
+      "27036629",
+      "21640201",
+      "42716195",
+      "39374881",
+      "38972239",
+      "23850708",
+      "40816582",
+      "26800098",
+      "42041133",
+      "33239093",
+      "37930390",
+      "25835778",
+      "41006814",
+      "39807748",
+      "39754679",
+      "41924773",
+      "28068646",
+      "23747643",
+      "41698296",
+      "33214095",
+      "24197825",
+      "33140555",
+      "42290103",
+      "42939770",
+      "30403294",
+      "26990441",
+      "42119472",
+      "38750983",
+      "26525359",
+      "40912485",
+      "31186277",
+      "42379536",
+      "40037266",
+      "25068825",
+      "23158409",
+      "28368327",
+      "24161915",
+      "38789899",
+      "35764933",
+      "40553825",
+      "31203114",
+      "33872850",
+      "39561489",
+      "34999086",
+      "34472624",
+      "39209261",
+      "36555773",
+      "41314044",
+      "22079591",
+      "24916807",
+      "39825692",
+      "21074783",
+      "41008539",
+      "24548765",
+      "25660288",
+      "30216506",
+      "33323555",
+      "22466397",
+      "31262458",
+      "29621734",
+      "25875290",
+      "36845637",
+      "38664244",
+      "28365871",
+      "32889238",
+      "42028593",
+      "33751359",
+      "39922147",
+      "38972530",
+      "35026506",
+      "34737012",
+      "39690363",
+      "29324628",
+      "22683864",
+      "42302947",
+      "27959396",
+      "28986747",
+      "38901789",
+      "26321117",
+      "34426780",
+      "27470389",
+      "38920065",
+      "33561444",
+      "42543266",
+      "25676436",
+      "20302656",
+      "33392621"
+    ],
+    "review": [
+      "43096049"
+    ],
+    "pmc": [
+      "13810495"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/jbt.71200",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-MPO-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

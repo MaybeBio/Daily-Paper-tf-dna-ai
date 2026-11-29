@@ -1,0 +1,232 @@
+{
+  "identity": {
+    "pmid": "43095751",
+    "doi": "10.36721/PJPS/2026.40.15936.1",
+    "title": "Integrated network pharmacology and experimental validation reveal the anti-inflammatory mechanisms of Wuwei Shaji Powder in hepatic ischemia-reperfusion injury."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Hepatic ischemia-reperfusion injury (HIRI) is primarily mediated by oxidative stress and inflammatory activation, yet effective pharmacological interventions remain limited. OBJECTIVES: This study aimed to elucidate the key active ingredients, hub targets and molecular pathways through which Wuwei Shaji Powder may exert anti-inflammatory effects in HIRI using integrated network pharmacology and experimental validation. METHODS: Active components of WSP and their predicted targets were obtained from TCMSP and HERB, while HIRI-related genes were obtained from GeneCards, OMIM and analysis of differential expression for the GEO dataset GSE228782. Differentially expressed genes were identified using the thresholds of |log2FC| >/= 1 and adjusted P-value, also known as false discovery rate (FDR), < 0.05. Common targets underwent GO and KEGG enrichment, PPI network construction and molecular docking. Subsequently, functional verification was performed using a hypoxia/reoxygenation (H/R) model in AML12 cells treated with low- or high-dose WSP. Cell viability, inflammatory cytokines, ROS levels and protein expression of TLR4, AKT1, p-AKT (Ser473) and p-NF-kappaB were evaluated. RESULTS: Network analysis highlighted inflammation- and immunity-related pathways, with AKT1, TNF, JUN, STAT3 and TP53 characterized as potential core regulatory targets. Docking results indicated favorable binding between selected WSP components and AKT1. Experimental data demonstrated that WSP significantly restored cell viability (P < 0.001), reduced IL-6, TNF-alpha and IL-1beta secretion (all P < 0.001), attenuated ROS accumulation (P < 0.001) and suppressed activation of the TLR4-AKT1-NF-kappaB axis, as indicated by reduced protein levels of TLR4, p-AKT (Ser473) and p-NF-kappaB (all P < 0.001). CONCLUSION: WSP mitigates HIRI-induced inflammatory injury mainly by suppressing TLR4-mediated activation of the AKT1/NF-kappaB signaling cascade, thereby attenuating ROS accumulation and pro-inflammatory cytokine secretion (IL-6, TNF-alpha and IL-1beta). The data furnish mechanistic evidence for its therapeutic potential against ischemia-reperfusion-triggered hepatic inflammation.",
+    "keywords": [
+      "Hepatic ischemia-reperfusion injury",
+      "Inflammation",
+      "Molecular docking",
+      "Network pharmacology",
+      "TLR4-AKT1-NF-kappaB pathway",
+      "Wuwei Shaji powder"
+    ],
+    "mesh_terms": [
+      "*Reperfusion Injury/drug therapy/metabolism/pathology",
+      "Network Pharmacology",
+      "*Drugs, Chinese Herbal/pharmacology",
+      "*Anti-Inflammatory Agents/pharmacology",
+      "Animals",
+      "Proto-Oncogene Proteins c-akt/metabolism",
+      "Molecular Docking Simulation",
+      "Toll-Like Receptor 4/metabolism",
+      "Cell Line",
+      "NF-kappa B/metabolism",
+      "Signal Transduction/drug effects",
+      "*Liver/drug effects/metabolism/pathology",
+      "Cytokines/metabolism",
+      "Mice",
+      "Reactive Oxygen Species/metabolism",
+      "Cell Survival/drug effects",
+      "Oxidative Stress/drug effects",
+      "Powders",
+      "*Liver Diseases/drug therapy/metabolism",
+      "Protein Interaction Maps/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Validation Study"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Huang, Jucun",
+        "Dai, Dan"
+      ],
+      "short_names": [
+        "Huang J",
+        "Dai D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Liver Disease Department, Integrated Traditional Chinese and Western Medicine, Hubei No. 3 People's Hospital of Jianghan University, Wuhan 430033, Hubei, China.",
+        "Liver Disease Department, Integrated Traditional Chinese and Western Medicine, Hubei No. 3 People's Hospital of Jianghan University, Wuhan 430033, Hubei, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Huang, Jucun",
+        "short_name": "Huang J",
+        "identifiers": [],
+        "affiliations": [
+          "Liver Disease Department, Integrated Traditional Chinese and Western Medicine, Hubei No. 3 People's Hospital of Jianghan University, Wuhan 430033, Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Dai, Dan",
+        "short_name": "Dai D",
+        "identifiers": [],
+        "affiliations": [
+          "Liver Disease Department, Integrated Traditional Chinese and Western Medicine, Hubei No. 3 People's Hospital of Jianghan University, Wuhan 430033, Hubei, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Pakistan journal of pharmaceutical sciences"
+    ],
+    "journal_abbrev": [
+      "Pak J Pharm Sci"
+    ],
+    "pub_date": "2027 Feb 1",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article",
+      "Validation Study"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095751",
+      "40316154",
+      "42004947",
+      "41265260",
+      "39004032",
+      "41814740",
+      "42333553",
+      "42570804",
+      "40553825",
+      "40013962",
+      "42205105",
+      "42680487",
+      "41031496",
+      "42431285",
+      "42957107",
+      "37454750",
+      "42421348",
+      "38484898",
+      "42276186",
+      "41482144",
+      "41814794",
+      "39488873",
+      "39354758",
+      "40858660",
+      "39730994",
+      "42477744",
+      "38588987",
+      "40613545",
+      "40330488",
+      "33444723",
+      "41316260",
+      "42294648",
+      "41593181",
+      "39066538",
+      "41389887",
+      "42172986",
+      "38696100",
+      "40676786",
+      "27064547",
+      "38697555",
+      "41534756",
+      "41564986",
+      "39577223",
+      "39374881",
+      "39219424",
+      "36403742",
+      "42543283",
+      "39278295",
+      "41795298",
+      "40684492",
+      "40570565",
+      "41724289",
+      "41489113",
+      "42398656",
+      "40133026",
+      "40517619",
+      "42734214",
+      "35926779",
+      "41709960",
+      "40850661",
+      "43067536",
+      "41655547",
+      "37201662",
+      "39075002",
+      "40614585",
+      "40033067",
+      "40427511",
+      "41418734",
+      "39810933",
+      "41454343",
+      "42372809",
+      "39447411",
+      "41508081",
+      "41314044",
+      "39844550",
+      "42013993",
+      "38621947",
+      "42462475",
+      "39917920",
+      "40484254",
+      "39041167",
+      "41864553",
+      "42083361",
+      "38964626",
+      "42607530",
+      "42335406",
+      "34560213",
+      "41814385",
+      "42725847",
+      "41311552",
+      "40957543",
+      "42023726",
+      "40020626",
+      "39617073",
+      "41976176",
+      "38981149",
+      "42197115",
+      "39280256",
+      "38972238",
+      "40579144"
+    ],
+    "review": [
+      "43095751"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/liverdiseases.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Liver Diseases"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

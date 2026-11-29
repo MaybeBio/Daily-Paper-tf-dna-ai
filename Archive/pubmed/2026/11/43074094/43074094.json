@@ -1,0 +1,371 @@
+{
+  "identity": {
+    "pmid": "43074094",
+    "doi": "10.1186/s40360-026-01215-y",
+    "title": "Cigarette smoke exposure upregulates peripheral blood mRNA levels of ITGA2B, TIMP1, JAK2, and STAT3 and increases platelet count in rats: implications for the thrombocytosis and ET-related molecular alterations."
+  },
+  "content": {
+    "abstract": "To investigate cigarette smoke exposure as an environmental risk factor in Essential Thrombocythemia(ET) and validate key regulated target genes, we integrated peripheral blood transcriptomic data from ET patients with the Comparative Toxicogenomics Database(CTD) to screen for Environmental pollutants(EPs) and target genes. Key genes were identified via protein-protein interaction(PPI) network analysis, and their binding affinities with Nicotine, a component of cigarette smoke, were simulated through molecular docking. An 8-week cigarette smoke exposure model was established in SD rats to monitor dynamic changes in target gene mRNA expression(qRT-PCR) and platelet counts. Bioinformatics analysis identified 558 differentially expressed genes and 17 EPs, highlighting Nicotine and reactive oxygen species(ROS) as crucial factors. Molecular docking revealed strong binding between Nicotine and ITGA2B(-6.7 kcal/mol) and TIMP1(-6.0 kcal/mol). In rats, cigarette smoke exposure significantly upregulated ITGA2B, TIMP1(from week 6, p < 0.05) and JAK2, STAT3(from week 4, p < 0.05), which correlated with increased platelet counts (p = 0.041). Our study demonstrated that cigarette smoke exposure induced platelet proliferation mediated by ITGA2B and TIMP1. Furthermore, the upregulation of JAK2 and STAT3 might be associated with excessive platelet production. These findings suggest that controlling cigarette smoke exposure might be useful in preventing thrombocytosis both in healthy and ET subjects.",
+    "keywords": [
+      "Cigarette smoke",
+      "Essential thrombocythemia",
+      "ITGA2B",
+      "Nicotine",
+      "TIMP1"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "STAT3 Transcription Factor/genetics",
+      "Janus Kinase 2/genetics",
+      "Up-Regulation",
+      "Rats, Sprague-Dawley",
+      "*Integrin alpha2/genetics",
+      "RNA, Messenger/blood",
+      "Male",
+      "*Tissue Inhibitor of Metalloproteinase-1/genetics",
+      "Platelet Count",
+      "Rats",
+      "*Thrombocythemia, Essential/genetics/blood",
+      "Humans",
+      "*Smoke/adverse effects",
+      "Thrombocytosis/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Niu, Jicong",
+        "Sun, Yan",
+        "Wang, Mingjing",
+        "Zou, Jixuan",
+        "Zheng, Maofeng",
+        "Luo, Fan",
+        "Chen, Yi",
+        "Sun, Jiansheng",
+        "Li, Ziqi",
+        "Liu, Weiyi",
+        "Lv, Yan",
+        "Yang, Erpeng",
+        "Hu, Xiaomei"
+      ],
+      "short_names": [
+        "Niu J",
+        "Sun Y",
+        "Wang M",
+        "Zou J",
+        "Zheng M",
+        "Luo F",
+        "Chen Y",
+        "Sun J",
+        "Li Z",
+        "Liu W",
+        "Lv Y",
+        "Yang E",
+        "Hu X"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Suzhou Hospital of Xiyuan Hospital of Chinese Academy of Chinese Medical Science, South District of Suzhou Traditional Chinese Medicine Hospital, Suzhou, Jiangsu, 215003, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Graduate School, China Academy of Chinese Medical Sciences, Beijing, 100700, China.",
+        "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+        "Department of Traditional Chinese Medicine, Beijing Tsinghua Changgung Hospital, No.168 Litang Rd, Changping District, Beijing, 102218, China. yepa04387@btch.edu.cn.",
+        "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China. huxiaomei_2@163.com.",
+        "Suzhou Hospital of Xiyuan Hospital of Chinese Academy of Chinese Medical Science, South District of Suzhou Traditional Chinese Medicine Hospital, Suzhou, Jiangsu, 215003, China. huxiaomei_2@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Niu, Jicong",
+        "short_name": "Niu J",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Yan",
+        "short_name": "Sun Y",
+        "identifiers": [],
+        "affiliations": [
+          "Suzhou Hospital of Xiyuan Hospital of Chinese Academy of Chinese Medical Science, South District of Suzhou Traditional Chinese Medicine Hospital, Suzhou, Jiangsu, 215003, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Mingjing",
+        "short_name": "Wang M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Zou, Jixuan",
+        "short_name": "Zou J",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Maofeng",
+        "short_name": "Zheng M",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Fan",
+        "short_name": "Luo F",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yi",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Jiansheng",
+        "short_name": "Sun J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
+          "Graduate School, China Academy of Chinese Medical Sciences, Beijing, 100700, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ziqi",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School, Beijing University of Chinese Medicine, Beijing, 100029, China.",
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Weiyi",
+        "short_name": "Liu W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Lv, Yan",
+        "short_name": "Lv Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Erpeng",
+        "short_name": "Yang E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Traditional Chinese Medicine, Beijing Tsinghua Changgung Hospital, No.168 Litang Rd, Changping District, Beijing, 102218, China. yepa04387@btch.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Hu, Xiaomei",
+        "short_name": "Hu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hematology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China. huxiaomei_2@163.com.",
+          "Suzhou Hospital of Xiyuan Hospital of Chinese Academy of Chinese Medical Science, South District of Suzhou Traditional Chinese Medicine Hospital, Suzhou, Jiangsu, 215003, China. huxiaomei_2@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC pharmacology & toxicology"
+    ],
+    "journal_abbrev": [
+      "BMC Pharmacol Toxicol"
+    ],
+    "pub_date": "2026 Aug 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074094",
+      "42011617",
+      "39743270",
+      "22412974",
+      "24802298",
+      "25198511",
+      "19118011",
+      "28260878",
+      "43051691",
+      "41482061",
+      "40695769",
+      "25842729",
+      "32744065",
+      "20568122",
+      "22952915",
+      "32950561",
+      "42864290",
+      "8849326",
+      "23158075",
+      "42530273",
+      "20104275",
+      "27212444",
+      "32430672",
+      "28115285",
+      "22300941",
+      "40951546",
+      "29130998",
+      "22614008",
+      "29521586",
+      "39694170",
+      "34153408",
+      "32047820",
+      "41184109",
+      "22476923",
+      "42743153",
+      "40316154",
+      "39041131",
+      "42488968",
+      "25537973",
+      "27919526",
+      "20716444",
+      "25595737",
+      "40274348",
+      "18094555",
+      "31428969",
+      "42302946",
+      "43062480",
+      "20406207",
+      "15569474",
+      "34914251",
+      "40010554",
+      "41270548",
+      "30326918",
+      "41607310",
+      "19105233",
+      "38696688",
+      "35126626",
+      "31054160",
+      "18203688",
+      "25652852",
+      "41508277",
+      "20008195",
+      "20154217",
+      "22561747",
+      "36266510",
+      "25876231",
+      "39330983",
+      "41812846",
+      "19436652",
+      "22800927",
+      "42565562",
+      "26309187",
+      "39244174",
+      "37730264",
+      "12700399",
+      "23711144",
+      "23639951",
+      "40033622",
+      "33664283",
+      "26514532",
+      "25731682",
+      "41071219",
+      "39750044",
+      "23158801",
+      "31868244",
+      "19358273",
+      "28415571",
+      "33465441",
+      "33705733",
+      "42392819",
+      "41191171",
+      "16717027",
+      "40126091",
+      "39045541",
+      "41833346",
+      "36130908",
+      "24442345",
+      "41863100",
+      "27301615",
+      "38696100"
+    ],
+    "review": [
+      "43074094",
+      "20008195"
+    ],
+    "pmc": [
+      "13794797"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcpharmacoltoxicol.biomedcentral.com/articles/10.1186/s40360-026-01215-y",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43074094/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TIMP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1275",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

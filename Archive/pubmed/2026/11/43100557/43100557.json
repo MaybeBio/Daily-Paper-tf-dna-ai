@@ -1,0 +1,235 @@
+{
+  "identity": {
+    "pmid": "43100557",
+    "doi": "10.64898/2026.11.17.767007",
+    "title": "Regulatory grammar design of tissue-specific enhancers across species."
+  },
+  "content": {
+    "abstract": "Enhancers encode tissue-specific gene expression through the combinatorial identity, number, and arrangement of transcription factor motifs, collectively known as regulatory grammar. However, existing deep-learning methods directly optimize nucleotide sequences, leaving enhancer regulatory grammar implicit. Here we introduce REgulatory Grammar Architecture via reinforcement Learning (REGAL), a framework that explicitly programs enhancer grammar under sequence-to-function oracles. REGAL generated tissue-specific enhancers across species using the same placement architecture with interchangeable oracles and motif vocabularies. Experimental validation and perturbation revealed that tissue specificity requires coordinated target-tissue activation and off-target repression, depends on both motif composition and spatial organization, and employs distinct regulatory strategies across tissues. REGAL-designed enhancers drove predicted lineage-specific expression in transgenic mouse embryos, outperformed a nucleotide-level optimizer in human cells, and matched or exceeded leading designs in zebrafish and Drosophila at notably shorter length. Together, these findings establish regulatory grammar as a programmable and experimentally testable substrate underlying enhancer design and specificity.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yao, Liwen",
+        "Tran, Mai Ngoc",
+        "Ruffus, Alexandra S",
+        "Xiong, Le",
+        "Jana, Aniket",
+        "Bhuleshkar, Sanaa",
+        "Conlon, Ronald A",
+        "Sakaguchi, Takuya F",
+        "Xie, Liangqi"
+      ],
+      "short_names": [
+        "Yao L",
+        "Tran MN",
+        "Ruffus AS",
+        "Xiong L",
+        "Jana A",
+        "Bhuleshkar S",
+        "Conlon RA",
+        "Sakaguchi TF",
+        "Xie L"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Yao, Liwen",
+        "short_name": "Yao L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Tran, Mai Ngoc",
+        "short_name": "Tran MN",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ruffus, Alexandra S",
+        "short_name": "Ruffus AS",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xiong, Le",
+        "short_name": "Xiong L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jana, Aniket",
+        "short_name": "Jana A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Bhuleshkar, Sanaa",
+        "short_name": "Bhuleshkar S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Conlon, Ronald A",
+        "short_name": "Conlon RA",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sakaguchi, Takuya F",
+        "short_name": "Sakaguchi TF",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xie, Liangqi",
+        "short_name": "Xie L",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100557",
+      "40472848",
+      "38915713",
+      "43079279",
+      "33137083",
+      "42475469",
+      "36043696",
+      "28716036",
+      "35410163",
+      "29187214",
+      "41285795",
+      "41256364",
+      "22534400",
+      "33749795",
+      "39420601",
+      "26377945",
+      "38086419",
+      "21821017",
+      "39819837",
+      "39367524",
+      "27155014",
+      "21151964",
+      "42642514",
+      "41497587",
+      "42339731",
+      "41862973",
+      "41927920",
+      "37539835",
+      "22412381",
+      "22011226",
+      "22759862",
+      "24714811",
+      "36729834",
+      "36520922",
+      "41279603",
+      "34486522",
+      "38485768",
+      "33044128",
+      "30286077",
+      "36167150",
+      "17559649",
+      "28985297",
+      "25956793",
+      "42234579",
+      "32065070",
+      "39976127",
+      "31299961",
+      "36941077",
+      "35551305",
+      "23512712",
+      "39354714",
+      "32043966",
+      "41030057",
+      "26131856",
+      "29335803",
+      "31887344",
+      "41478195",
+      "32732264",
+      "18673565",
+      "41576119",
+      "27325706",
+      "23972280",
+      "39131276",
+      "33154111",
+      "23922708",
+      "23070853",
+      "42487124",
+      "17426814",
+      "41877008",
+      "42792973",
+      "32443951",
+      "23867016",
+      "41639451",
+      "29871881",
+      "26912062",
+      "37855660",
+      "30892142",
+      "29363433",
+      "29378629",
+      "31307522",
+      "41146606",
+      "18455719",
+      "19651877",
+      "23852450",
+      "30578915",
+      "38559211",
+      "27256877",
+      "35680026",
+      "24967590",
+      "9449677",
+      "27152947",
+      "42981195",
+      "39695228",
+      "40501920",
+      "20363979",
+      "41229401",
+      "22313678",
+      "39095348",
+      "24218637",
+      "42867989"
+    ],
+    "review": [
+      "43100557",
+      "41862973",
+      "27325706"
+    ],
+    "pmc": [
+      "13803322"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

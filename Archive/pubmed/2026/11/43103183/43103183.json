@@ -1,0 +1,278 @@
+{
+  "identity": {
+    "pmid": "43103183",
+    "doi": "10.1016/j.neo.2026.101408",
+    "title": "The FOXA1-MAOA axis drives prostate cancer progression and comorbid depression via a tumor-immunity-enteric neural network."
+  },
+  "content": {
+    "abstract": "Patients with castration-resistant prostate cancer (CRPC) are more susceptible to depression; however, the molecular link between tumor progression and this psychiatric comorbidity remains poorly understood. In this study, we found that Monoamine oxidase A (MAOA) is highly expressed in CRPC patients and correlates with tumor malignancy. Mechanistically, the transcription factor FOXA1 binds to the MAOA promoter to repress its transcription; FOXA1 is downregulated in CRPC, thereby derepressing MAOA and leading to its aberrant upregulation in tumor cells. Elevated MAOA generates excessive ROS, which induce mitochondrial oxidative stress, drive metabolic reprogramming in tumors and promote their proliferation. Concurrently, increased MAOA expression reduces serotonin (5-HT) secretion by tumor cells and impairs CD8(+) T cell function. Furthermore, high MAOA expression in tumor cells trans-organically decreases gut 5-HT production, which is consistent with diminished gut‑brain vagal‑afferent‑related neuronal activation and may contributes to anhedonia‑like behaviors. In a CRPC mouse model with low FOXA1 expression, the MAOA inhibitor clorgyline suppresses tumor growth and restores CD8(+) T cell function. Together, these findings suggest that the FOXA1-MAOA axis plays a critical role in mediating the tumor-immunity-enteric neural axis and provide insights into the upstream molecular mechanism underlying the comorbidity between prostate cancer progression and depression.",
+    "keywords": [
+      "Cancer-associated depression",
+      "Castration-resistant prostate cancer (CRPC)",
+      "FOXA1",
+      "MAOA",
+      "Serotonin",
+      "Tumor-immunity-enteric neural axis"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Yuanyuan",
+        "Wang, Xiaohai",
+        "Jin, Wenyan",
+        "Zhao, Yueli",
+        "Yang, Xin",
+        "Liao, Kaihao",
+        "Wu, Jiangwan",
+        "Bai, Pengchao",
+        "Shao, Tian",
+        "Song, Bing"
+      ],
+      "short_names": [
+        "Chen Y",
+        "Wang X",
+        "Jin W",
+        "Zhao Y",
+        "Yang X",
+        "Liao K",
+        "Wu J",
+        "Bai P",
+        "Shao T",
+        "Song B"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "Department of Urology, Shanghai General Hospital, Shanghai Jiaotong University School of Medicine, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China; Henan Key Laboratory of Bioactive Macromolecules, Zhengzhou University, Zhengzhou, Henan, China. Electronic address: shao_tian@zzu.edu.cn.",
+        "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China; Henan Key Laboratory of Bioactive Macromolecules, Zhengzhou University, Zhengzhou, Henan, China; Aging Decoding and Regeneration Institute, School of Life Sciences, Zhengzhou University, Zhengzhou, China. Electronic address: bingsong@zzu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Yuanyuan",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xiaohai",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Shanghai General Hospital, Shanghai Jiaotong University School of Medicine, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Wenyan",
+        "short_name": "Jin W",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yueli",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Xin",
+        "short_name": "Yang X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Liao, Kaihao",
+        "short_name": "Liao K",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Jiangwan",
+        "short_name": "Wu J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Bai, Pengchao",
+        "short_name": "Bai P",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China."
+        ]
+      },
+      {
+        "full_name": "Shao, Tian",
+        "short_name": "Shao T",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China; Henan Key Laboratory of Bioactive Macromolecules, Zhengzhou University, Zhengzhou, Henan, China. Electronic address: shao_tian@zzu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Song, Bing",
+        "short_name": "Song B",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Zhengzhou University, Zhengzhou, Henan, China; Henan Key Laboratory of Bioactive Macromolecules, Zhengzhou University, Zhengzhou, Henan, China; Aging Decoding and Regeneration Institute, School of Life Sciences, Zhengzhou University, Zhengzhou, China. Electronic address: bingsong@zzu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Neoplasia (New York, N.Y.)"
+    ],
+    "journal_abbrev": [
+      "Neoplasia"
+    ],
+    "pub_date": "2026 Nov 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43103183",
+      "30693539",
+      "43091823",
+      "34167949",
+      "33513133",
+      "29844571",
+      "37549269",
+      "35349822",
+      "41217712",
+      "38736108",
+      "33245296",
+      "39449086",
+      "39068217",
+      "37076041",
+      "25585152",
+      "32066880",
+      "37403079",
+      "40121032",
+      "30511964",
+      "35931888",
+      "20204405",
+      "28319070",
+      "43035786",
+      "21900400",
+      "40033417",
+      "41738032",
+      "39948708",
+      "41530744",
+      "41247636",
+      "41352489",
+      "24865426",
+      "35256940",
+      "24292680",
+      "22138582",
+      "36860320",
+      "35918733",
+      "35003355",
+      "25810277",
+      "39821099",
+      "42420589",
+      "41981278",
+      "35226379",
+      "42158813",
+      "39388307",
+      "40735647",
+      "43069162",
+      "35860905",
+      "36877164",
+      "34258652",
+      "42884065",
+      "42112334",
+      "33391515",
+      "40643528",
+      "41806659",
+      "33643926",
+      "41765276",
+      "42947259",
+      "28722111",
+      "26336819",
+      "39542656",
+      "42218299",
+      "42251192",
+      "35558260",
+      "29555975",
+      "28487115",
+      "41379538",
+      "40923331",
+      "38528115",
+      "37244445",
+      "40899986",
+      "37155905",
+      "29435065",
+      "32226548",
+      "42546543",
+      "41395253",
+      "26743006",
+      "40102900",
+      "22879989",
+      "40930747",
+      "35526071",
+      "31796514",
+      "32648618",
+      "32568179",
+      "40680813",
+      "32875729",
+      "41877198",
+      "38369471",
+      "23539448",
+      "39579799",
+      "35058087",
+      "40307786",
+      "27689328",
+      "31499120",
+      "37249744",
+      "31221168",
+      "35096586",
+      "38759889",
+      "39904854",
+      "38536119",
+      "39910035"
+    ],
+    "review": [
+      "43103183",
+      "37076041",
+      "41738032",
+      "41352489"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "identity": {
+    "pmid": "43096119",
+    "doi": "10.31083/JIN54986",
+    "title": "HSV-1 Peptide Sharing With Drebrin and EGR1: Analysis of Sequence Context, Immune-Epitope Outcomes, and Structural Accessibility for Potential Cross-Reactivity in Alzheimer's Disease."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Alzheimer's disease (AD) is characterized by neuropathological hallmarks including amyloid plaques and neurofibrillary tangles and neuronal and synaptic loss. Loss of drebrin, a postsynaptic actin-binding protein is specifically associated with synaptic loss in AD. Epidemiological observations concerning herpes simplex virus type 1 (HSV-1) and AD are heterogeneous, and strong HSV-1-specific humoral immunity has also been associated with reduced progression from mild cognitive impairment to AD. METHODS: We evaluated exact hexapeptide sharing between the HSV-1 reference proteome and human drebrin A or early growth response protein 1 (EGR1), while explicitly testing the effects of local sequence composition, database outcome structure, and predicted accessibility. Sequence enrichment was assessed using ordinary residue shuffling and an exact overlapping-tripeptide-preserving null model. Shared motifs were further evaluated in the Immune Epitope Database using positive and negative-only structures with exact-length and study adjustment, outcome-aware positional mapping, and AlphaFold-based structural-accessibility analysis. RESULTS: Drebrin A shared eight distinct sixmers with HSV-1 (19 occurrence matches), whereas EGR1 shared five (11 occurrences). Under ordinary residue shuffling, drebrin showed enrichment of distinct motifs and occurrences; under the exact overlapping-tripeptide-preserving null, distinct-motif enrichment disappeared (p = 0.220), while the drebrin occurrence count persisted (p = 0.0215; Holm-adjusted p = 0.0430). EGR1 was non-significant under the constrained null. In the Immune Epitope Database, crude differences between positive and negative-only structures were largely explained by epitope length for B-cell assays, with exact-length-adjusted odds ratios of 0.93-0.94 for the drebrin, EGR1, and combined motif sets. Study- and length-adjusted motif analyses found no robust positive enrichment; the strongest reproducible result was depletion of SSSSSS among positive T-cell structures. Outcome-aware positional maps showed that positive epitopes frequently contained flanking sixmers with stronger positive representation than the shared sixmer itself. AlphaFold-based analysis supported solvent accessibility or disorder for several human motifs, with SESEVE confidently surface-exposed in drebrin; viral structural evidence remained incomplete. CONCLUSIONS: These findings establish exact sequence sharing and identify structurally plausible candidate regions for possible HSV-1-drebrin cross-reactivity, while indicating that sequence identity alone is insufficient to demonstrate motif immunogenicity or immune cross-recognition. Direct binding and cross-competition experiments are warranted.",
+    "keywords": [
+      "Alzheimer's disease",
+      "EGR1",
+      "HSV-1",
+      "IEDB",
+      "drebrin",
+      "molecular mimicry",
+      "peptide sharing",
+      "predicted structural accessibility"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Alzheimer Disease/immunology/metabolism",
+      "*Neuropeptides/immunology/chemistry",
+      "*Early Growth Response Protein 1/immunology/chemistry",
+      "*Herpesvirus 1, Human/immunology",
+      "*Epitopes/immunology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Stufano, Angela",
+        "Vogelgesang, Antje",
+        "Plantone, Domenico",
+        "Floel, Agnes",
+        "Lucchese, Guglielmo"
+      ],
+      "short_names": [
+        "Stufano A",
+        "Vogelgesang A",
+        "Plantone D",
+        "Floel A",
+        "Lucchese G"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Medical and Surgical Sciences, University of Foggia, 71122 Foggia, Italy.",
+        "Department of Neurology, University Medicine Greifswald, 17475 Greifswald, Germany.",
+        "Department of Medicine, University of Siena, 53100 Siena, Italy.",
+        "Department of Neurology, University Medicine Greifswald, 17475 Greifswald, Germany.",
+        "German Centre for Neurodegenerative Diseases (DZNE) Standort Greifswald, 17489 Greifswald, Germany.",
+        "Department of Experimental Medicine, University of Salento, 73100 Lecce, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Stufano, Angela",
+        "short_name": "Stufano A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical and Surgical Sciences, University of Foggia, 71122 Foggia, Italy."
+        ]
+      },
+      {
+        "full_name": "Vogelgesang, Antje",
+        "short_name": "Vogelgesang A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, University Medicine Greifswald, 17475 Greifswald, Germany."
+        ]
+      },
+      {
+        "full_name": "Plantone, Domenico",
+        "short_name": "Plantone D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, University of Siena, 53100 Siena, Italy."
+        ]
+      },
+      {
+        "full_name": "Flöel, Agnes",
+        "short_name": "Flöel A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, University Medicine Greifswald, 17475 Greifswald, Germany.",
+          "German Centre for Neurodegenerative Diseases (DZNE) Standort Greifswald, 17489 Greifswald, Germany."
+        ]
+      },
+      {
+        "full_name": "Lucchese, Guglielmo",
+        "short_name": "Lucchese G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Experimental Medicine, University of Salento, 73100 Lecce, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of integrative neuroscience"
+    ],
+    "journal_abbrev": [
+      "J Integr Neurosci"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096119",
+      "21167244",
+      "42475469",
+      "28865022",
+      "27847359",
+      "32075924",
+      "36321557",
+      "28865018",
+      "32859213",
+      "27470229",
+      "39958333",
+      "31297637",
+      "42791531",
+      "23827971",
+      "41823023",
+      "12915561",
+      "42146852",
+      "26937035",
+      "28984602",
+      "24623134",
+      "28597477",
+      "25376108",
+      "20931340",
+      "20124097",
+      "41481493",
+      "42125999",
+      "28238255",
+      "41721402",
+      "41405855",
+      "38916996",
+      "36396609",
+      "35723876",
+      "7529328",
+      "29899087",
+      "8838578",
+      "42696893",
+      "26810224",
+      "36898995",
+      "27365229",
+      "30511454",
+      "34913212",
+      "39150724",
+      "10725430",
+      "32804091",
+      "21575169",
+      "29094307",
+      "31915285",
+      "36999203",
+      "41938524",
+      "18941251",
+      "25360113",
+      "41596294",
+      "29578484",
+      "40057939",
+      "9661836",
+      "7512152",
+      "21123390",
+      "25878105",
+      "42278322",
+      "31826989",
+      "16322661",
+      "19660650",
+      "37458595",
+      "33687205",
+      "18003852",
+      "25617474",
+      "16817765",
+      "39648189",
+      "38376048",
+      "35754275",
+      "41661194",
+      "26792551",
+      "40534865",
+      "42215997",
+      "28490594",
+      "28369888",
+      "41486724",
+      "31455413",
+      "26836158",
+      "11062606",
+      "40484150",
+      "33583381",
+      "7504857",
+      "11991985",
+      "37308917",
+      "25925093",
+      "41174651",
+      "23261465",
+      "42727071",
+      "38824738",
+      "42759151",
+      "30992040",
+      "12009525",
+      "29206240",
+      "9603337",
+      "14558103",
+      "38570885",
+      "40207928",
+      "29524615",
+      "28614387"
+    ],
+    "review": [
+      "43096119",
+      "28865022",
+      "36321557",
+      "28865018",
+      "23827971",
+      "36898995",
+      "39150724",
+      "32804091",
+      "19660650",
+      "39648189"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/alzheimersdisease.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Alzheimer's Disease"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-OTUB1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://www.imrpress.com/journal/JIN/25/11/10.31083/JIN54986",
+        "provider": "IMR Press",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

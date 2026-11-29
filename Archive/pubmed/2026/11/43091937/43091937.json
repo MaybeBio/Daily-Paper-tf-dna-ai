@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "pmid": "43091937",
+    "doi": "10.3390/ijms272210312",
+    "title": "Exploring Potential Links Among Gut Microbiota, Butyrate, and JUN in Lung Adenocarcinoma: A Bioinformatics-Based Integrative Multi-Omics Analysis."
+  },
+  "content": {
+    "abstract": "Lung adenocarcinoma (LUAD) is highly heterogeneous, and the mechanisms linking gut microbiota-derived metabolites to tumor-associated transcriptional regulation remain unclear. We integrated two paired LUAD transcriptomic datasets, GSE40419 and GSE32863, to perform differential expression, functional enrichment, protein-protein interaction, and transcription factor activity analyses. Candidate microbial metabolites and targets were obtained from gutMGene, Similarity Ensemble Approach, and SwissTargetPrediction, while Mendelian randomization (MR) was used to evaluate associations between genetically predicted gut microbial abundance and LUAD risk. Molecular docking and a 100 ns molecular dynamics simulation were conducted to assess interactions between candidate metabolites and Jun Proto-Oncogene (JUN)-containing DNA-bound complexes. We identified 1271 and 2519 differentially expressed genes in GSE40419 and GSE32863, respectively, including 912 overlapping genes. These genes were enriched mainly in cell cycle, immune and inflammatory, angiogenic, and tumor microenvironment-related pathways. Fifteen robust transcription factors were identified, with consistent suppression of the JUN-regulated transcriptional program. MR analysis revealed 10 microbial taxa associated with LUAD after false discovery rate correction. A genetically predicted higher abundance of Roseburia inulinivorans was associated with a lower LUAD risk (OR = 0.843, 95% CI: 0.756-0.940). Database integration linked R. inulinivorans to butyrate and JUN. Butyrate showed the most favorable docking score with the c-Jun-DNA complex (-4.5 kcal/mol), and molecular dynamics simulation indicated a relatively stable interaction. Collectively, these findings support a putative R. inulinivorans-butyrate-JUN regulatory axis that links gut microbial metabolism to transcriptional dysregulation in LUAD.",
+    "keywords": [
+      "Jun Proto-Oncogene (JUN)",
+      "Mendelian randomization",
+      "butyrate",
+      "gut microbiota",
+      "lung adenocarcinoma",
+      "transcription factor activity"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Proto-Oncogene Mas",
+      "*Computational Biology/methods",
+      "Multiomics",
+      "*Proto-Oncogene Proteins c-jun/metabolism/genetics",
+      "*Butyrates/metabolism",
+      "*Lung Neoplasms/metabolism/genetics/microbiology",
+      "*Gastrointestinal Microbiome",
+      "*Adenocarcinoma of Lung/metabolism/genetics/microbiology",
+      "Gene Expression Regulation, Neoplastic",
+      "Molecular Docking Simulation",
+      "Molecular Dynamics Simulation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qiu, Boxuan",
+        "Cai, Yupeng",
+        "Cai, Yikuan",
+        "Li, Huajie",
+        "Zhang, Jingjing",
+        "Huang, Xiaohe",
+        "Wang, Zhizhi",
+        "Wang, Haofei",
+        "Chen, Zhiming"
+      ],
+      "short_names": [
+        "Qiu B",
+        "Cai Y",
+        "Cai Y",
+        "Li H",
+        "Zhang J",
+        "Huang X",
+        "Wang Z",
+        "Wang H",
+        "Chen Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-9317-4297",
+        "ORCID: 0009-0008-0414-7145",
+        "ORCID: 0000-0002-1213-479X"
+      ],
+      "affiliations": [
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "The First School of Clinical Medicine, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qiu, Boxuan",
+        "short_name": "Qiu B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Yupeng",
+        "short_name": "Cai Y",
+        "identifiers": [
+          "0009-0006-9317-4297"
+        ],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Yikuan",
+        "short_name": "Cai Y",
+        "identifiers": [
+          "0009-0008-0414-7145"
+        ],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Li, Huajie",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jingjing",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Xiaohe",
+        "short_name": "Huang X",
+        "identifiers": [],
+        "affiliations": [
+          "The First School of Clinical Medicine, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhizhi",
+        "short_name": "Wang Z",
+        "identifiers": [
+          "0000-0002-1213-479X"
+        ],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Haofei",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhiming",
+        "short_name": "Chen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091937",
+      "43092090",
+      "42955547",
+      "42133662",
+      "42819377",
+      "41671296",
+      "42641424",
+      "43056340",
+      "41868793",
+      "42675738",
+      "41422660",
+      "34397869",
+      "42947944",
+      "43076194",
+      "41935997",
+      "42640410",
+      "41361311",
+      "39641239",
+      "42698445",
+      "42888438",
+      "39806313",
+      "39794414",
+      "41164190",
+      "41431007",
+      "41535879",
+      "41491011",
+      "42530242",
+      "42079738",
+      "40826767",
+      "42811976",
+      "42792990",
+      "39993547",
+      "42756821",
+      "42001433",
+      "43089423",
+      "41699663",
+      "43037386",
+      "41191606",
+      "41634895",
+      "40703513",
+      "40946875",
+      "41500779",
+      "42980215",
+      "41769099",
+      "42599654",
+      "41442003",
+      "42530713",
+      "42903126",
+      "41938520",
+      "41371106",
+      "37170220",
+      "39257908",
+      "41339815",
+      "42406869",
+      "43092005",
+      "41792674",
+      "42689992",
+      "40860289",
+      "39148731",
+      "42241172",
+      "40916281",
+      "42900335",
+      "39312319",
+      "39334033",
+      "41556698",
+      "42790200",
+      "42771980",
+      "40672941",
+      "42332755",
+      "41312363",
+      "38783288",
+      "40320470",
+      "42473438",
+      "42983362",
+      "40510335",
+      "40547013",
+      "41624864",
+      "42495647",
+      "40308576",
+      "41186509",
+      "40313958",
+      "42107350",
+      "40474570",
+      "42351035",
+      "41341805",
+      "41103242",
+      "42594087",
+      "40610695",
+      "39735553",
+      "40610605",
+      "42240917",
+      "33130972",
+      "41162544",
+      "42672059",
+      "41491956",
+      "38997719",
+      "38142454",
+      "33029085",
+      "37586202",
+      "41169155"
+    ],
+    "review": [
+      "43091937",
+      "37170220"
+    ],
+    "pmc": [
+      "13802221"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210312",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Lung Cancer"
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-807",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

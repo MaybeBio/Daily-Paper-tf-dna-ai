@@ -1,0 +1,190 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15012821/v1",
+  "title": "<b>MDwizard:</b> GUI software for interactive binding site analysis, MD simulation and physics-based residue mapping.",
+  "doi": "10.26434/chemrxiv.15012821/v1",
+  "abstract": "Post-docking analysis, molecular dynamics (MD) simulation and pharmacophore classification are commonly used methods in computational hit discovery. Although several open-source and commercial tools exist for each process, there is no single graphical user interface (GUI) which helps researchers navigate from post-docking analysis to classification of residues with MD. Moreover, MD simulation in Windows is usually implemented through docker which is impractical for novice users. To address this issue, we present MDwizard, a GUI with easy one-click installation for Windows and Linux. MDwizard includes interactive 3D and 2D protein-ligand (PL) interaction maps, surface/van der Waals visualisation along with sketching and docking. MD simulation setup is interactive, while trajectory/analysis plots are automated. Furthermore, MDwizard assists in classifying residues with dynamic interaction occupancy and per residue SMINA AD4 score contribution. Four case studies (EGFR, MAO-B, ABL1 and ERα) showcase the effectiveness of the platform. MDwizard can be downloaded from https://sourceforge.net/projects/mdwizard/ .",
+  "authors": [
+    "Muzammil Kabier",
+    "Anthony Chubb",
+    "Darren Fayne"
+  ],
+  "published_date": "2026-11-26",
+  "updated_date": "2026-11-26T10:11:50Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15012821/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012821/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T11:09:48Z",
+        "timestamp": 1795691388076,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>\n                  Post-docking analysis, molecular dynamics (MD) simulation and pharmacophore classification are commonly used methods in computational hit discovery. Although several open-source and commercial tools exist for each process, there is no single graphical user interface (GUI) which helps researchers navigate from post-docking analysis to classification of residues with MD. Moreover, MD simulation in Windows is usually implemented through docker which is impractical for novice users. To address this issue, we present MDwizard, a GUI with easy one-click installation for Windows and Linux.  MDwizard includes interactive 3D and 2D protein-ligand (PL) interaction maps, surface/van der Waals visualisation along with sketching and docking. MD simulation setup is interactive, while trajectory/analysis plots are automated. Furthermore, MDwizard assists in classifying residues with dynamic interaction occupancy and per residue SMINA AD4 score contribution. Four case studies (EGFR, MAO-B, ABL1 and ERα) showcase the effectiveness of the platform. MDwizard can be downloaded from\n                  <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://sourceforge.net/projects/mdwizard/\">https://sourceforge.net/projects/mdwizard/</jats:ext-link>\n                  .\n                </jats:p>",
+      "DOI": "10.26434/chemrxiv.15012821/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T10:11:50Z",
+        "timestamp": 1795687910000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "<b>MDwizard:</b>\n                  GUI software for interactive binding site analysis, MD simulation and physics-based residue mapping."
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0008-5509-9083",
+          "authenticated-orcid": false,
+          "given": "Muzammil",
+          "family": "Kabier",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Molecular Design Group, School of Chemical Sciences, Dublin City University, D09 V209 Dublin, Ireland"
+            },
+            {
+              "name": "DCU Life Sciences Institute, Dublin City University, D09 V209 Dublin, Ireland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1875-7100",
+          "authenticated-orcid": false,
+          "given": "Anthony",
+          "family": "Chubb",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Molecular Design Group, School of Chemical Sciences, Dublin City University, D09 V209 Dublin, Ireland"
+            },
+            {
+              "name": "DCU Life Sciences Institute, Dublin City University, D09 V209 Dublin, Ireland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2417-5406",
+          "authenticated-orcid": false,
+          "given": "Darren",
+          "family": "Fayne",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Molecular Design Group, School of Chemical Sciences, Dublin City University, D09 V209 Dublin, Ireland"
+            },
+            {
+              "name": "DCU Life Sciences Institute, Dublin City University, D09 V209 Dublin, Ireland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012821/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T10:11:50Z",
+        "timestamp": 1795687910000
+      },
+      "score": 107.86505,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012821/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15012821/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

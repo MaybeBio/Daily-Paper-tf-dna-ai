@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43086609",
+    "doi": "10.1186/s12864-026-13314-5",
+    "title": "Hoxc13 polyglycine repeat gain-of-function contributes to mammalian integument evolution by altering targeted genes and interactions."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Hoxc13 is a critical transcription factor that regulates the expression of hair keratin genes. Our previous study showed that during mammalian evolution, the Hoxc13 protein acquired a characteristic polyglycine repeat (polyG) insertion. This insertion distinguishes Hoxc13 from its non-mammalian homologs and may contribute to hair production. METHODS: To investigate the effect of the polyG fragment on the DNA-binding profile of Hoxc13, the normal Hoxc13-W protein and a polyG-deleted Hoxc13-S protein from cashmere goats were synthesized using an in vitro expression system. Their genomic binding profiles were compared using DNA affinity purification sequencing (DAP-seq), genome alignment, pathway enrichment, motif analysis, and molecular docking. RESULTS: Hoxc13-W and Hoxc13-S exhibited markedly different genome-wide DNA-binding capacities. Hoxc13-W identified 12,679 binding peaks, whereas Hoxc13-S identified only 3,634, with only 243 peaks shared between the two proteins. Functional enrichment analysis showed that Hoxc13-W specifically bound genes involved in key pathways regulating hair follicle morphogenesis and cycling. In contrast, Hoxc13-S targets were enriched primarily in the axon guidance pathway. Within the Wnt signaling pathway, Hoxc13-W bound 30 genes, whereas Hoxc13-S bound only 5. Motif analysis further demonstrated that the polyG fragment substantially influenced cis-regulatory motifs beyond the core Hoxc13-binding motif (5'-ATAAA-3'). Molecular docking analysis indicated that the polyG fragment altered the N-terminal structure of Hoxc13, thereby affecting its protein-protein interaction capacity. CONCLUSIONS: Collectively, these findings suggest that the polyG fragment enhances the Hoxc13-mediated gene regulatory network during the evolutionary transition from non-mammalian to mammalian vertebrates and may have contributed to the evolution of mammalian hair-related phenotypic traits.",
+    "keywords": [
+      "DAP-seq",
+      "Hoxc13",
+      "Integument evolution",
+      "Polyglycine repeat",
+      "Transcriptional regulation"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Homeodomain Proteins/genetics/metabolism/chemistry",
+      "Goats/genetics",
+      "*Evolution, Molecular",
+      "Hair Follicle/metabolism/growth & development",
+      "Molecular Docking Simulation",
+      "Protein Binding",
+      "Binding Sites"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Guanghao",
+        "Huang, Chaoyong",
+        "Yu, Miao",
+        "Li, Wei",
+        "Wu, Dubala",
+        "Li, Chun",
+        "Hu, Sile",
+        "Wu, Jianghong"
+      ],
+      "short_names": [
+        "Yang G",
+        "Huang C",
+        "Yu M",
+        "Li W",
+        "Wu D",
+        "Li C",
+        "Hu S",
+        "Wu J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China.",
+        "College of Life Science and Food, Inner Mongolia Minzu University, Tongliao, 028000, China. huslee@163.com.",
+        "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China. wujianghonglong@126.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Guanghao",
+        "short_name": "Yang G",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Chaoyong",
+        "short_name": "Huang C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Miao",
+        "short_name": "Yu M",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Li, Wei",
+        "short_name": "Li W",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Dubala",
+        "short_name": "Wu D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Li, Chun",
+        "short_name": "Li C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Sile",
+        "short_name": "Hu S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Science and Food, Inner Mongolia Minzu University, Tongliao, 028000, China. huslee@163.com."
+        ]
+      },
+      {
+        "full_name": "Wu, Jianghong",
+        "short_name": "Wu J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Animal Science and Technology, Inner Mongolia Minzu University, Tongliao, 028000, China. wujianghonglong@126.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC genomics"
+    ],
+    "journal_abbrev": [
+      "BMC Genomics"
+    ],
+    "pub_date": "2026 Sep 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086609",
+      "24908288",
+      "30139327",
+      "11714694",
+      "32295263",
+      "38381512",
+      "16835220",
+      "20650845",
+      "16292560",
+      "15385554",
+      "21191399",
+      "25961277",
+      "12743702",
+      "29149771",
+      "41257584",
+      "16382673",
+      "39125915",
+      "42511034",
+      "26321246",
+      "40225922",
+      "32269277",
+      "36342464",
+      "26959817",
+      "42323399",
+      "26097036",
+      "42475469",
+      "26553656",
+      "42771602",
+      "30779940",
+      "35172715",
+      "11290294",
+      "42421348",
+      "34503498",
+      "37777862",
+      "29895193",
+      "32708395",
+      "39546929",
+      "31186438",
+      "41928116",
+      "23638136",
+      "32503427",
+      "38057852",
+      "43079235",
+      "38608737",
+      "27706691",
+      "40375123",
+      "39715333",
+      "29587631",
+      "35488101",
+      "41010042",
+      "28846493",
+      "18076876",
+      "31221080",
+      "42619558",
+      "28403827",
+      "28584099",
+      "29396371",
+      "33513983",
+      "41761236",
+      "28011715",
+      "41518494",
+      "32586272",
+      "36833400",
+      "38338874",
+      "34448158",
+      "32890394",
+      "43076194",
+      "36834812",
+      "22511886",
+      "34657330",
+      "42107703",
+      "40016679",
+      "21788518",
+      "32998696",
+      "35456485",
+      "18684741",
+      "29044192",
+      "39863835",
+      "30153818",
+      "39596654",
+      "19956545",
+      "33351808",
+      "40234836",
+      "30530707",
+      "40775776",
+      "31053165",
+      "27695037",
+      "33469142",
+      "25424044",
+      "18021261",
+      "23063621",
+      "39747964",
+      "34178035",
+      "41492010",
+      "42478686",
+      "38499530",
+      "27406581",
+      "40141352",
+      "26782436",
+      "23702391"
+    ],
+    "review": [
+      "43086609",
+      "20650845"
+    ],
+    "pmc": [
+      "13810754"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-026-13314-5",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

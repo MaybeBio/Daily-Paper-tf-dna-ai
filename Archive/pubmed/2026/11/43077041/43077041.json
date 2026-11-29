@@ -1,0 +1,286 @@
+{
+  "identity": {
+    "pmid": "43077041",
+    "doi": "10.1007/s12032-026-03533-x",
+    "title": "Cinnamaldehyde induces NRF2-dependent ferroptosis to sensitize hepatocellular carcinoma to sorafenib."
+  },
+  "content": {
+    "abstract": "The efficacy of systemic therapy in hepatocellular carcinoma (HCC) is severely limited by strong antioxidant defense systems. This study aimed to investigate the mechanism by which cinnamaldehyde (CA) induces cytotoxicity in HCC cells and explore its potential to enhance the therapeutic index of sorafenib. Network pharmacology, molecular docking and surface plasmon resonance (SPR) were used to identify and validate drug-protein targets. Cell viability, migration, lipid ROS and mitochondrial ultrastructure were assessed alongside ferroptotic markers, including iron, glutathione (GSH), and lipid peroxidation. The NRF2 pathway and xCT transport function were analyzed via Western blotting, immunofluorescence, nuclear fractionation, luciferase reporter, and glutamate release assays. CA functioned as a specific inducer of ferroptosis- reversible by ferrostatin-1 and liproxstatin-1 -characterized by iron overload and GSH depletion. Mechanistically, high-dose CA triggered a lethal reactive oxygen species (ROS) burst driven by the impairment of NRF2 nuclear translocation, preventing downstream antioxidant activation. Consequently, cellular defense collapsed despite a futile compensatory upregulation of xCT (SLC7A11). CA also synergized with sorafenib in HCC cells. By effectively blocking NRF2 nuclear entry, CA dismantles genomic redox defenses, creating a vulnerability that significantly potentiates the efficacy of sorafenib. This reveals a novel mechanism wherein CA drives ferroptosis via \"nuclear blockade\", offering a dual-hit therapeutic strategy.",
+    "keywords": [
+      "Cinnamaldehyde",
+      "Ferroptosis",
+      "Hepatocellular carcinoma",
+      "NRF2 nuclear translocation",
+      "Synergistic therapy"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Ferroptosis/drug effects",
+      "*Sorafenib/pharmacology",
+      "*Carcinoma, Hepatocellular/drug therapy/metabolism/pathology",
+      "*NF-E2-Related Factor 2/metabolism",
+      "*Liver Neoplasms/drug therapy/metabolism/pathology",
+      "*Acrolein/analogs & derivatives/pharmacology",
+      "Reactive Oxygen Species/metabolism",
+      "Cell Line, Tumor",
+      "Cell Survival/drug effects",
+      "Antineoplastic Agents/pharmacology",
+      "Drug Synergism",
+      "Amino Acid Transport System y+"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Jia-Qi",
+        "Yin, Jia-Fei",
+        "Gao, Zhi-Yuan",
+        "Xie, Jia-Ming",
+        "Liu, Hao-Fu",
+        "Yang, Yan-Qi",
+        "Ge, Pan",
+        "Sun, Ying"
+      ],
+      "short_names": [
+        "Yang JQ",
+        "Yin JF",
+        "Gao ZY",
+        "Xie JM",
+        "Liu HF",
+        "Yang YQ",
+        "Ge P",
+        "Sun Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-5951-0228"
+      ],
+      "affiliations": [
+        "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China.",
+        "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China.",
+        "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China.",
+        "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China.",
+        "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China.",
+        "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China.",
+        "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China. gepan@xjtu.edu.cn.",
+        "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China. sunying@mail.xjtu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Jia-Qi",
+        "short_name": "Yang JQ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Yin, Jia-Fei",
+        "short_name": "Yin JF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Zhi-Yuan",
+        "short_name": "Gao ZY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Jia-Ming",
+        "short_name": "Xie JM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Hao-Fu",
+        "short_name": "Liu HF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Xi'an Jiaotong University, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Yan-Qi",
+        "short_name": "Yang YQ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China."
+        ]
+      },
+      {
+        "full_name": "Ge, Pan",
+        "short_name": "Ge P",
+        "identifiers": [
+          "0009-0009-5951-0228"
+        ],
+        "affiliations": [
+          "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China. gepan@xjtu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Sun, Ying",
+        "short_name": "Sun Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, School of Basic Medical Sciences, Xi'an Jiaotong University Health Science Center, Xi'an, 710061, Shaanxi, China. sunying@mail.xjtu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Medical oncology (Northwood, London, England)"
+    ],
+    "journal_abbrev": [
+      "Med Oncol"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 17:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43077041",
+      "40412057",
+      "39276458",
+      "41763496",
+      "40402956",
+      "37856990",
+      "33162029",
+      "40274347",
+      "39353360",
+      "40405713",
+      "33931597",
+      "41316098",
+      "42828851",
+      "39127118",
+      "42902458",
+      "38102096",
+      "37171695",
+      "36657316",
+      "41082996",
+      "39652303",
+      "42927511",
+      "40806353",
+      "40109469",
+      "41933872",
+      "31507082",
+      "41496356",
+      "36635256",
+      "36107387",
+      "39214275",
+      "42178012",
+      "38426342",
+      "39871338",
+      "39629121",
+      "38701867",
+      "42251352",
+      "40543691",
+      "38918793",
+      "40634958",
+      "38418695",
+      "42492799",
+      "39674355",
+      "33843664",
+      "39159723",
+      "38811968",
+      "32699265",
+      "39431335",
+      "39122708",
+      "41016296",
+      "38652216",
+      "42407434",
+      "41175589",
+      "40959275",
+      "40594119",
+      "40921831",
+      "42242436",
+      "35592903",
+      "41843361",
+      "41564609",
+      "42364863",
+      "35466502",
+      "34768109",
+      "42685609",
+      "42822277",
+      "38745179",
+      "40838989",
+      "40382941",
+      "42450202",
+      "42263898",
+      "31678528",
+      "36030651",
+      "42275883",
+      "39502633",
+      "40439491",
+      "30081711",
+      "39595583",
+      "39894307",
+      "39529192",
+      "38570172",
+      "41692399",
+      "40680452",
+      "40902399",
+      "42068105",
+      "39657434",
+      "37337470",
+      "34482117",
+      "42119178",
+      "41486844",
+      "41689036",
+      "42000005",
+      "40339903",
+      "39510148",
+      "39923427",
+      "42543668",
+      "31367013",
+      "41121022",
+      "34345202",
+      "36232407",
+      "41832339",
+      "40262414",
+      "41586895"
+    ],
+    "review": [
+      "43077041",
+      "41763496"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/livercancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Liver Cancer"
+      },
+      {
+        "url": "https://dx.doi.org/10.1007/s12032-026-03533-x",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

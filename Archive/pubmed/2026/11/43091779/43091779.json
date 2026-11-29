@@ -1,0 +1,273 @@
+{
+  "identity": {
+    "pmid": "43091779",
+    "doi": "10.3390/ijms272210153",
+    "title": "Genome-Wide Identification and Characterization of the Bromodomain Gene Family in Olive (Olea europaea) and Its Association with Salt Stress Responses."
+  },
+  "content": {
+    "abstract": "Bromodomain (BRD) proteins are evolutionarily conserved epigenetic readers that bind acetylated lysine residues on histone tails, linking chromatin remodeling to transcriptional regulation and abiotic stress adaptation. Although salinity is among the most economically damaging abiotic stresses worldwide, the bromodomain-level epigenetic mechanisms underlying salt tolerance in the perennial crop olive (Olea europaea L.) remain unstudied. This study aimed to identify and characterize the complete Olea europaea bromodomain (OeBRD) gene family in olive, resolve its evolutionary relationships with Arabidopsis thaliana, and identify candidate genes potentially associated with salt-stress responses. Genome-wide identification, physicochemical characterization, promoter cis-regulatory element analysis, phylogenetic reconstruction, orthogroup clustering, conserved-motif and gene-structure analysis, AlphaFold3 structural modeling, RNA sequencing (RNA-seq) data (BioProject PRJNA841838) from control, primed (75 --> 150 mM NaCl) and non-primed (150 mM NaCl) plants, and Search Tool for the Retrieval of Interacting Genes/Proteins (STRING)-based protein-protein interaction (PPI) and Gene Ontology (GO) enrichment analyses were performed. Twenty-one non-redundant OeBRD genes were identified in the O. europaea genome (GCF_002742605.1), with molecular weights of 43,076-242,620 Da, isoelectric points of 5.05-9.67, and universally negative grand average of hydropathicity (GRAVY) values. Phylogenetic analysis resolved four clades, including olive-specific paralog groups, and orthogroup clustering against A. thaliana identified 16 orthogroups, eight of which are strict 1:1 orthologs, five show copy-number differences between the two species (more copies in olive in three groups, including OeBRD6a/6b/6c, and more copies in Arabidopsis in two), one is a balanced 2:2 group and two contain only Arabidopsis genes. Multiple Em for Motif Elicitation (MEME) analysis identified 10 conserved motifs. Promoter analysis revealed abundant abscisic acid (ABA)-, myeloblastosis (MYB)/myelocytomatosis (MYC)- and jasmonate-responsive cis-elements. DESeq2 differential expression analysis of primed (75-->150 mM NaCl) and non-primed (150 mM NaCl) plants relative to untreated controls identified four of the 21 OeBRD genes as significantly differentially expressed (adjusted p < 0.05): OeBRD6b, OeBRD6c, OeBRD10 and OeBRD26 were up-regulated in primed roots, OeBRD26 was also up-regulated in non-primed roots and non-primed leaves, and no gene was significant in primed leaves; STRING PPI analysis identified OeBRD24 and OeBRD13 as the most connected nodes in a network inferred from Arabidopsis orthologues, with chromatin, chromatin remodeling and histone acetyltransferase activity among the most significantly enriched GO terms. Ten proteins-OeBRD26, OeBRD6c, OeBRD6b, OeBRD10, OeBRD13, OeBRD24, OeBRD11, OeBRD16, OeBRD28 and OeBRD29-were prioritized as candidates for future experimental validation of a possible role in salt-stress responses in olive.",
+    "keywords": [
+      "Olea europaea",
+      "SWI/SNF complex",
+      "bromodomain",
+      "epigenetic regulation",
+      "orthogroup analysis",
+      "salt stress",
+      "transcriptome profiling"
+    ],
+    "mesh_terms": [
+      "*Olea/genetics/metabolism/physiology",
+      "Phylogeny",
+      "Gene Expression Regulation, Plant",
+      "*Plant Proteins/genetics/metabolism/chemistry",
+      "*Salt Stress/genetics",
+      "*Multigene Family",
+      "Genome, Plant",
+      "Salt Tolerance/genetics",
+      "Promoter Regions, Genetic",
+      "Bromodomain Containing Proteins",
+      "Arabidopsis/genetics",
+      "Stress, Physiological"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Alotaibi, Hidayah",
+        "Alsaadi, Najwa Ismail",
+        "Siraj, Hafiz Muhammad Shahzaib",
+        "Almalki, Shahad Abdullah",
+        "Alsaieb, Shahad Faisal",
+        "Albishi, Saja Obaid",
+        "Alrasheed, Mona"
+      ],
+      "short_names": [
+        "Alotaibi H",
+        "Alsaadi NI",
+        "Siraj HMS",
+        "Almalki SA",
+        "Alsaieb SF",
+        "Albishi SO",
+        "Alrasheed M"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7774-038X",
+        "ORCID: 0000-0001-7451-749X"
+      ],
+      "affiliations": [
+        "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia.",
+        "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia.",
+        "Department of Bioinformatics and Biotechnology, Government College University Faisalabad, Faisalabad 38000, Pakistan.",
+        "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia.",
+        "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia.",
+        "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia.",
+        "Department of Biological Sciences, Faculty of Science and Humanities, Shaqra University, P.O. Box 1040, Ad-Dawadimi 11911, Saudi Arabia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Alotaibi, Hidayah",
+        "short_name": "Alotaibi H",
+        "identifiers": [
+          "0000-0001-7774-038X"
+        ],
+        "affiliations": [
+          "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alsaadi, Najwa Ismail",
+        "short_name": "Alsaadi NI",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Siraj, Hafiz Muhammad Shahzaib",
+        "short_name": "Siraj HMS",
+        "identifiers": [
+          "0000-0001-7451-749X"
+        ],
+        "affiliations": [
+          "Department of Bioinformatics and Biotechnology, Government College University Faisalabad, Faisalabad 38000, Pakistan."
+        ]
+      },
+      {
+        "full_name": "Almalki, Shahad Abdullah",
+        "short_name": "Almalki SA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alsaieb, Shahad Faisal",
+        "short_name": "Alsaieb SF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Albishi, Saja Obaid",
+        "short_name": "Albishi SO",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, College of Science, Princess Nourah bint Abdulrahman University, P.O. Box 84428, Riyadh 11671, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alrasheed, Mona",
+        "short_name": "Alrasheed M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science and Humanities, Shaqra University, P.O. Box 1040, Ad-Dawadimi 11911, Saudi Arabia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091779",
+      "41828480",
+      "39404907",
+      "41898798",
+      "43027812",
+      "42792988",
+      "41361798",
+      "42074544",
+      "42650161",
+      "41596710",
+      "42336006",
+      "42074512",
+      "32545387",
+      "41596727",
+      "42737707",
+      "39216584",
+      "42353229",
+      "41595439",
+      "25362847",
+      "40375071",
+      "32527214",
+      "41199156",
+      "42650096",
+      "42829702",
+      "42938409",
+      "42118379",
+      "41254446",
+      "34914734",
+      "36968369",
+      "39604476",
+      "42892334",
+      "40021992",
+      "42271010",
+      "41016480",
+      "42518108",
+      "40870021",
+      "33158201",
+      "42079717",
+      "29596349",
+      "41455314",
+      "42278530",
+      "42192498",
+      "42151799",
+      "32949696",
+      "41898387",
+      "42473451",
+      "40624271",
+      "35151253",
+      "41987104",
+      "42510832",
+      "41349803",
+      "42977910",
+      "34238224",
+      "43028254",
+      "42278485",
+      "41781855",
+      "41465126",
+      "39858617",
+      "41665792",
+      "39769225",
+      "39716096",
+      "34795369",
+      "40629278",
+      "32380769",
+      "40676507",
+      "41010017",
+      "40141228",
+      "34299014",
+      "39928632",
+      "22952621",
+      "42883995",
+      "38507444",
+      "42374249",
+      "39695388",
+      "42045993",
+      "40729909",
+      "41495648",
+      "41465400",
+      "36613571",
+      "42400331",
+      "40076509",
+      "42409585",
+      "36652493",
+      "43089451",
+      "31979344",
+      "38865016",
+      "38892039",
+      "39187766",
+      "42595976",
+      "41261436",
+      "37927789",
+      "40898064",
+      "35008702",
+      "40869902",
+      "41692755",
+      "40399794",
+      "35705909",
+      "40245556",
+      "39099650",
+      "25249073"
+    ],
+    "review": [
+      "43091779"
+    ],
+    "pmc": [
+      "13802434"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210153",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

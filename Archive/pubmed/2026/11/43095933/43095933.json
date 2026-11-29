@@ -1,0 +1,303 @@
+{
+  "identity": {
+    "pmid": "43095933",
+    "doi": "10.1021/acs.jmedchem.6c01573",
+    "title": "Pocket-Conditioned Autoregressive Molecular Generative Algorithm-Driven Discovery of a Potent STAT3 Inhibitor for Colorectal Cancer Treatment."
+  },
+  "content": {
+    "abstract": "Transcription factor STAT3 is a key oncogenic driver in multiple cancer types, where its activation promotes the transcription of oncogenes and facilitates tumor progression. However, no STAT3 inhibitor has yet been approved for clinical applications. In this study, we developed a pocket-conditioned autoregressive molecular generative (PAMG) model that leveraged protein pocket information to optimize scaffold decorations. With the PAMG mode, a novel and potent STAT3 inhibitor, 11b, was discovered. In vitro, 11b selectively inhibited STAT3 phosphorylation and colorectal cancer cell proliferation at 0.5-2 muM. In an HCT-116 xenograft model, 11b (20 mg/kg, i.v.) achieved enhanced tumor growth inhibition (TGI = 81%) compared to TTI-101. Oral administration of 11b (150 mg/kg) also potently suppressed tumor growth (TGI = 86%) and synergized with the chemotherapy agent. Collectively, this study demonstrated the value of the PAMG model in drug scaffold decorations and identified 11b as a novel and potent STAT3 inhibitor.",
+    "keywords": [
+      "STAT3 inhibitors",
+      "colorectal cancer",
+      "deep learning",
+      "molecule generation"
+    ],
+    "mesh_terms": [
+      "*STAT3 Transcription Factor/antagonists & inhibitors/metabolism",
+      "Humans",
+      "*Colorectal Neoplasms/drug therapy/pathology/metabolism",
+      "Animals",
+      "*Antineoplastic Agents/pharmacology/chemistry/therapeutic use/chemical synthesis",
+      "Cell Proliferation/drug effects",
+      "Mice",
+      "*Algorithms",
+      "*Drug Discovery",
+      "Mice, Nude",
+      "Xenograft Model Antitumor Assays",
+      "Structure-Activity Relationship",
+      "Phosphorylation/drug effects",
+      "HCT116 Cells",
+      "Cell Line, Tumor",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Dianyang",
+        "Guan, Jie",
+        "Liu, Xintong",
+        "Zhang, Mengdi",
+        "Dai, Quan",
+        "Deng, Zhao",
+        "Lai, Maode",
+        "Yu, Wenying"
+      ],
+      "short_names": [
+        "Li D",
+        "Guan J",
+        "Liu X",
+        "Zhang M",
+        "Dai Q",
+        "Deng Z",
+        "Lai M",
+        "Yu W"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0342-8446",
+        "ORCID: 0000-0003-1567-1723"
+      ],
+      "affiliations": [
+        "School of Basic Medical Sciences and Clinical Pharmacy, China Pharmaceutical University, Nanjing210009, China.",
+        "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China.",
+        "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China.",
+        "Department of Pharmacy, Nanjing Drum Tower Hospital, China Pharmaceutical University, Nanjing210009, China.",
+        "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China.",
+        "School of Life Science and Technology, China Pharmaceutical University, Nanjing211198, China.",
+        "School of Basic Medical Sciences and Clinical Pharmacy, China Pharmaceutical University, Nanjing210009, China.",
+        "Key Laboratory of Disease Proteomics of Zhejiang Province, Department of Pathology, Zhejiang University School of Medicine, Hangzhou310058, China.",
+        "Research Unit of Intelligence Classification of Tumor Pathology and Precision Therapy, Chinese Academy of Medical Sciences (2019RU042), Department of Pathology, Zhejiang University School of Medicine, Hangzhou310058, China.",
+        "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China.",
+        "School of Life Science and Technology, China Pharmaceutical University, Nanjing211198, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Dianyang",
+        "short_name": "Li D",
+        "identifiers": [
+          "0000-0002-0342-8446"
+        ],
+        "affiliations": [
+          "School of Basic Medical Sciences and Clinical Pharmacy, China Pharmaceutical University, Nanjing210009, China."
+        ]
+      },
+      {
+        "full_name": "Guan, Jie",
+        "short_name": "Guan J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xintong",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Mengdi",
+        "short_name": "Zhang M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, Nanjing Drum Tower Hospital, China Pharmaceutical University, Nanjing210009, China."
+        ]
+      },
+      {
+        "full_name": "Dai, Quan",
+        "short_name": "Dai Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Zhao",
+        "short_name": "Deng Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Science and Technology, China Pharmaceutical University, Nanjing211198, China."
+        ]
+      },
+      {
+        "full_name": "Lai, Maode",
+        "short_name": "Lai M",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical Sciences and Clinical Pharmacy, China Pharmaceutical University, Nanjing210009, China.",
+          "Key Laboratory of Disease Proteomics of Zhejiang Province, Department of Pathology, Zhejiang University School of Medicine, Hangzhou310058, China.",
+          "Research Unit of Intelligence Classification of Tumor Pathology and Precision Therapy, Chinese Academy of Medical Sciences (2019RU042), Department of Pathology, Zhejiang University School of Medicine, Hangzhou310058, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Wenying",
+        "short_name": "Yu W",
+        "identifiers": [
+          "0000-0003-1567-1723"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Natural Medicines, China Pharmaceutical University, Nanjing211198, China.",
+          "School of Life Science and Technology, China Pharmaceutical University, Nanjing211198, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of medicinal chemistry"
+    ],
+    "journal_abbrev": [
+      "J Med Chem"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095933",
+      "31499589",
+      "41564506",
+      "41308339",
+      "42497765",
+      "42194100",
+      "38704936",
+      "23800091",
+      "42673832",
+      "42722114",
+      "31982491",
+      "40637021",
+      "28397855",
+      "31576111",
+      "41950716",
+      "34000483",
+      "32240456",
+      "30348989",
+      "20072652",
+      "42767173",
+      "39226127",
+      "39577151",
+      "25611086",
+      "42551351",
+      "22218594",
+      "32450253",
+      "40774067",
+      "26873728",
+      "41617994",
+      "41831177",
+      "41130307",
+      "32112605",
+      "38905884",
+      "42247371",
+      "38684798",
+      "32868906",
+      "24904966",
+      "32004989",
+      "28430601",
+      "22754353",
+      "33391507",
+      "29674294",
+      "38888591",
+      "39168826",
+      "39470371",
+      "40394236",
+      "30994173",
+      "22174819",
+      "29454618",
+      "32335126",
+      "39864609",
+      "41544579",
+      "26474284",
+      "27458171",
+      "41223569",
+      "39711508",
+      "42480231",
+      "41849947",
+      "34954267",
+      "33689932",
+      "41818865",
+      "40676218",
+      "25261365",
+      "39938410",
+      "24102269",
+      "20215512",
+      "26208524",
+      "34684783",
+      "33259114",
+      "41327756",
+      "28391164",
+      "20943761",
+      "41563447",
+      "42981876",
+      "32603980",
+      "31047966",
+      "27531676",
+      "40515697",
+      "24260381",
+      "30375708",
+      "39938409",
+      "42526131",
+      "39588392",
+      "12649187",
+      "31254923",
+      "31980595",
+      "29456240",
+      "39054645",
+      "40906370",
+      "27840900",
+      "26883202",
+      "30238564",
+      "40545204",
+      "25071018",
+      "38609562",
+      "23934972",
+      "27027445",
+      "34894961",
+      "33755971",
+      "33080566"
+    ],
+    "review": [
+      "43095933"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/colorectalcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Colorectal Cancer"
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1275",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jmcmar/article-lookup/doi/10.1021/acs.jmedchem.6c01573",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

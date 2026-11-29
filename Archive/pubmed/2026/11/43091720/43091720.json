@@ -1,0 +1,271 @@
+{
+  "identity": {
+    "pmid": "43091720",
+    "doi": "10.3390/ijms272210091",
+    "title": "Phloretin Inhibits Post-Entry CCoV Replication and Attenuates TNF-alpha/NF-kappaB-Mediated Inflammation."
+  },
+  "content": {
+    "abstract": "Canine coronavirus (CCoV) triggers severe gastroenteritis in canine hosts, and no specific antiviral drug is currently available for clinical treatment. Phloretin, a naturally occurring dihydrochalcone isolated from apples, possesses extensive anti-inflammatory properties, whereas its potential against CCoV infection has not yet been characterized. The anti-CCoV efficacy of phloretin was assessed in the CRFK cell line via CPE-based IC(50) measurement, time-of-addition test and quantitative PCR assays. Transcriptome profiling, network pharmacology, molecular docking, ELISA and Western blot (p-p65, IkappaB-alpha) were further performed to dissect its underlying anti-inflammatory molecular mechanism. Phloretin suppressed CCoV proliferation with an IC(50) value of 63.33 microM and mainly functioned at the post-entry replication phase. This was evidenced by a 2.32 log(10) copies/microL decrease in viral load and a 2.48 log(10) TCID(50)/0.1 mL reduction in viral titer. Negligible direct virucidal activity and mild anti-adsorption activity (0.43 log(10) TCID(50)/0.1 mL reduction) were detected. Transcriptomic profiling of CCoV-infected cells revealed remarkable activation of the TNF-alpha/NF-kappaB signaling pathway upon viral challenge. Based on this observation, network pharmacology was employed to predict the anti-inflammatory targets of phloretin, identifying TNF, IL-6, and JAK2 as hub targets. Molecular docking further predicted stable binding affinities between phloretin and essential intracellular signaling mediators, including JAK2, p38 MAPK, and p65. Consistently, experimental validation demonstrated that phloretin markedly decreased the transcription and protein production of pro-inflammatory mediators (IL-1beta, IL-6, IL-8, IL-18, TNF-alpha), lowered p-p65 abundance by 25.14%, and restored IkappaB-alpha expression to significantly above the control baseline.",
+    "keywords": [
+      "antiviral",
+      "canine coronavirus",
+      "network pharmacology",
+      "phloretin",
+      "transcriptomics"
+    ],
+    "mesh_terms": [
+      "*Phloretin/pharmacology/chemistry",
+      "Animals",
+      "Dogs",
+      "*Tumor Necrosis Factor-alpha/metabolism",
+      "*NF-kappa B/metabolism",
+      "*Virus Replication/drug effects",
+      "*Inflammation/drug therapy/metabolism",
+      "Cell Line",
+      "Molecular Docking Simulation",
+      "Signal Transduction/drug effects",
+      "Anti-Inflammatory Agents/pharmacology",
+      "*Antiviral Agents/pharmacology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Guomeng",
+        "Li, Zihao",
+        "Zhang, Shilong",
+        "Guo, Xingyang",
+        "Wang, Huanqi",
+        "Qin, Tong"
+      ],
+      "short_names": [
+        "Liu G",
+        "Li Z",
+        "Zhang S",
+        "Guo X",
+        "Wang H",
+        "Qin T"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2929-9435"
+      ],
+      "affiliations": [
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China.",
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China.",
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China.",
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China.",
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China.",
+        "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Guomeng",
+        "short_name": "Liu G",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      },
+      {
+        "full_name": "Li, Zihao",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Shilong",
+        "short_name": "Zhang S",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Xingyang",
+        "short_name": "Guo X",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Huanqi",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Tong",
+        "short_name": "Qin T",
+        "identifiers": [
+          "0000-0002-2929-9435"
+        ],
+        "affiliations": [
+          "Institute of Animal Sciences, Chinese Academy of Agricultural Sciences, Beijing 100193, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091720",
+      "40684492",
+      "36718919",
+      "31972325",
+      "42197115",
+      "42302947",
+      "32890913",
+      "42480627",
+      "28119097",
+      "26571085",
+      "40830133",
+      "32360580",
+      "36753375",
+      "26806575",
+      "27989509",
+      "42176149",
+      "29976865",
+      "41795298",
+      "40338445",
+      "40483832",
+      "28207754",
+      "29783993",
+      "25929446",
+      "32370749",
+      "41655547",
+      "41265260",
+      "42155905",
+      "42108770",
+      "42543266",
+      "39331354",
+      "41508081",
+      "23735482",
+      "42424752",
+      "43095751",
+      "33441867",
+      "36115602",
+      "30878874",
+      "42477744",
+      "40330488",
+      "39971016",
+      "34737112",
+      "36946346",
+      "42570804",
+      "35173714",
+      "32615160",
+      "24628870",
+      "29981433",
+      "34883218",
+      "30460722",
+      "33813013",
+      "38914662",
+      "39307808",
+      "42399461",
+      "37586161",
+      "41879903",
+      "37610554",
+      "38396824",
+      "41428039",
+      "37689326",
+      "34808299",
+      "33444723",
+      "26091790",
+      "42757859",
+      "38969152",
+      "38030026",
+      "35131015",
+      "42918464",
+      "23237934",
+      "42054737",
+      "36966850",
+      "24356372",
+      "39520962",
+      "32013140",
+      "19162159",
+      "28732803",
+      "43092050",
+      "40839315",
+      "42829069",
+      "34580236",
+      "38615654",
+      "41866004",
+      "40918953",
+      "30045725",
+      "36168031",
+      "38972211",
+      "29523916",
+      "40220405",
+      "40368255",
+      "26027823",
+      "41687945",
+      "36211213",
+      "41512388",
+      "39957162",
+      "41121478",
+      "30668386",
+      "38814698",
+      "30544065",
+      "23542147",
+      "42372809",
+      "32862374"
+    ],
+    "review": [
+      "43091720"
+    ],
+    "pmc": [
+      "13804854"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210091",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CPE-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1486",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

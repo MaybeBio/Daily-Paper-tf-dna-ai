@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43104541",
+    "doi": "10.1186/s12967-026-08893-6",
+    "title": "Piceatannol attenuates retinal endothelial cell dysfunction by modulating microglial polarization via the CCL5/CCR5/NF-kappaB axis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Diabetic retinopathy (DR) remains a leading cause of visual impairment worldwide and is characterized by retinal microvascular dysfunction and chronic neuroinflammation. The pathogenesis of DR involves the activation of retinal microglia, which release a variety of pro-inflammatory cytokines, thereby amplifying inflammatory signaling and compromising the structural and functional integrity of the retinal vasculature. Piceatannol (PIC), a bioactive polyphenolic compound, has demonstrated potent anti-inflammatory properties and beneficial effects on vascular homeostasis. However, its role and underlying mechanisms in DR remain largely unexplored. METHODS: An integrated approach combining network pharmacology and transcriptomic analyses was employed to systematically identify the potential molecular targets of PIC in DR. Molecular docking was first performed to predict the interaction between PIC and C-C motif chemokine receptor 5 (CCR5), followed by experimental validation of the binding affinity. In vitro and in vivo DR models were established using high glucose (HG)-stimulated microglia and streptozotocin-induced diabetic mice, respectively. The effects of PIC on microglial polarization, retinal vascular permeability, and inflammatory responses were subsequently evaluated. RESULTS: A total of 159 overlapping targets associated with both PIC and DR were identified, among which CCR5 emerged as a key target. In diabetic mice, PIC treatment restored retinal thickness, reduced the formation of acellular capillaries, and attenuated retinal vascular leakage. CCR5 was predominantly expressed in retinal microglia, whereas its ligand, CCL5, was significantly upregulated in DR. PIC inhibited microglial activation and M1 polarization, reduced the secretion of pro-inflammatory cytokines, and promoted the expression of M2-associated markers through modulation of the CCL5/CCR5/NF-kappaB signalling pathway. In vitro, PIC suppressed HG-induced M1 polarization of microglia and preserved the expression of endothelial tight junction proteins, including ZO-1 and Claudin-5. Furthermore, CCR5 knockdown and pharmacological activation experiments confirmed the central role of CCR5 in mediating the protective effects of PIC. CONCLUSION: PIC exerts protective effects on retinal microvascular function in DR by regulating microglial polarization. Specifically, it suppresses the pro-inflammatory M1 phenotype while promoting the anti-inflammatory M2 phenotype through inhibition of the CCL5/CCR5/NF-kappaB signaling pathway. Collectively, these findings suggest that PIC may represent a promising therapeutic candidate for the prevention and treatment of DR.",
+    "keywords": [
+      "CCL5",
+      "CCR5",
+      "Diabetic retinopathy",
+      "Microglial polarization",
+      "NF-kappaB",
+      "Piceatannol"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Microglia/drug effects/pathology/metabolism",
+      "*Receptors, CCR5/metabolism",
+      "*Chemokine CCL5/metabolism",
+      "*NF-kappa B/metabolism",
+      "*Endothelial Cells/drug effects/pathology/metabolism",
+      "*Signal Transduction/drug effects",
+      "Diabetic Retinopathy/pathology/drug therapy",
+      "*Stilbenes/pharmacology/therapeutic use/chemistry",
+      "*Retina/pathology",
+      "Mice, Inbred C57BL",
+      "Male",
+      "Molecular Docking Simulation",
+      "*Cell Polarity/drug effects",
+      "Diabetes Mellitus, Experimental/pathology/complications/drug therapy",
+      "Mice",
+      "Inflammation/pathology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tu, Yuanyuan",
+        "Guo, Yang",
+        "Zhang, Yuting",
+        "Sun, Haotian",
+        "Zhu, Xuancheng",
+        "Shen, Gaoyu",
+        "Gu, Yiping",
+        "Xie, Laiqing",
+        "Song, E",
+        "Zhu, Manhui"
+      ],
+      "short_names": [
+        "Tu Y",
+        "Guo Y",
+        "Zhang Y",
+        "Sun H",
+        "Zhu X",
+        "Shen G",
+        "Gu Y",
+        "Xie L",
+        "Song E",
+        "Zhu M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China. xielaiqing@suda.edu.cn.",
+        "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China. songe@suda.edu.cn.",
+        "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China. zhumanhui@suda.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tu, Yuanyuan",
+        "short_name": "Tu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Yang",
+        "short_name": "Guo Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yuting",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Haotian",
+        "short_name": "Sun H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Xuancheng",
+        "short_name": "Zhu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Gaoyu",
+        "short_name": "Shen G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Gu, Yiping",
+        "short_name": "Gu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Laiqing",
+        "short_name": "Xie L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Soochow University, No. 1055, Sanxiang Road, Gusu District, Suzhou, Jiangsu Province, China. xielaiqing@suda.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Song, E",
+        "short_name": "Song E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China. songe@suda.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Zhu, Manhui",
+        "short_name": "Zhu M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, Lixiang Eye Hospital of Soochow University, No. 200, Ganjiang East Road, Gusu District, Suzhou, Jiangsu Province, China. zhumanhui@suda.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of translational medicine"
+    ],
+    "journal_abbrev": [
+      "J Transl Med"
+    ],
+    "pub_date": "2026 Sep 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104541",
+      "43021325",
+      "40381970",
+      "40213650",
+      "37689326",
+      "39633456",
+      "41288786",
+      "40671907",
+      "40022819",
+      "42567398",
+      "33965378",
+      "42580682",
+      "42542263",
+      "40412789",
+      "29678169",
+      "42804124",
+      "41482872",
+      "31365278",
+      "42989387",
+      "41724286",
+      "42784893",
+      "41729256",
+      "42551197",
+      "42337572",
+      "41611203",
+      "31590042",
+      "38626646",
+      "42957107",
+      "42815070",
+      "40180022",
+      "40378509",
+      "40279967",
+      "38713098",
+      "40417967",
+      "39612772",
+      "42207959",
+      "41508046",
+      "43068420",
+      "42202914",
+      "41254325",
+      "42878938",
+      "39126007",
+      "40915437",
+      "41176205",
+      "40263985",
+      "42208333",
+      "41571203",
+      "39694424",
+      "41674922",
+      "42981748",
+      "34699316",
+      "41199318",
+      "38625640",
+      "41121478",
+      "38527567",
+      "42392284",
+      "35371022",
+      "33237822",
+      "41006430",
+      "39798476",
+      "41135616",
+      "31075560",
+      "42045948",
+      "40931416",
+      "29402864",
+      "41740555",
+      "35020533",
+      "42854552",
+      "42785129",
+      "39986223",
+      "32460188",
+      "43002903",
+      "39488807",
+      "39577795",
+      "28639050",
+      "25562624",
+      "42585680",
+      "40543991",
+      "40521191",
+      "40058722",
+      "40329689",
+      "41639891",
+      "34740080",
+      "37812891",
+      "41217230",
+      "40850661",
+      "40449268",
+      "28843858",
+      "42520528",
+      "42694414",
+      "41819663",
+      "34517275",
+      "21042558",
+      "42098194",
+      "39879705",
+      "42413647",
+      "41741960",
+      "39153307",
+      "29776446",
+      "41795298"
+    ],
+    "review": [
+      "43104541"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

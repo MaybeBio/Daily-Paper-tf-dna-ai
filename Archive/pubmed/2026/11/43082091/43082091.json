@@ -1,0 +1,250 @@
+{
+  "identity": {
+    "pmid": "43082091",
+    "doi": "10.1021/acs.jafc.6c12605",
+    "title": "tert-Butylquinone Induced Colitis-like Injury in C57BL/6 Mice Accompanied by MAPK/NF-kappaB Activation, Gut Microbiota Dysbiosis, and Metabolic Disturbances."
+  },
+  "content": {
+    "abstract": "tert-Butylquinone (TBBQ), an oxidation product of the food antioxidant tert-butylhydroquinone (TBHQ), has shown high cellular toxicity, but its intestinal toxicity in vivo remains unclear. Here, C57BL/6 mice were orally administered TBBQ (50, 100, or 200 mg/kg bw) for 7 days, with DSS used as a colitis control. TBBQ caused body weight loss, increased disease activity index, colon shortening, histological injury, intestinal permeability, oxidative stress, and pro-inflammatory cytokine release. High-dose TBBQ markedly reduced ZO-1 and Occludin expression. Western blotting showed increased phosphorylation of MAPK/NF-kappaB proteins, while network toxicology and molecular docking predicted possible pathway associations. 16S rRNA sequencing and untargeted metabolomics further revealed gut microbiota dysbiosis and amino acid metabolic disturbances. These findings suggest that acute TBBQ exposure can induce colitis-like injury with inflammatory signaling and barrier disruption, accompanied by imbalance in microbiota metabolism, highlighting a potential food-safety concern associated with TBHQ oxidation under high-risk exposure conditions.",
+    "keywords": [
+      "tert-butylquinone (TBBQ)",
+      "MAPK/NF-kappaB pathway",
+      "colonic inflammation",
+      "gut microbiota dysbiosis",
+      "metabolism dysfunction"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Colitis/metabolism/microbiology/genetics/chemically induced/etiology",
+      "*NF-kappa B/genetics/metabolism/immunology",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "*Gastrointestinal Microbiome/drug effects",
+      "*Dysbiosis/microbiology/metabolism/genetics/chemically induced",
+      "Male",
+      "*Mitogen-Activated Protein Kinases/genetics/metabolism/immunology",
+      "Humans",
+      "Colon/metabolism/drug effects",
+      "Bacteria/classification/isolation & purification/genetics",
+      "Oxidative Stress/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ye, Qin",
+        "Jin, Chengyu",
+        "Yan, Haiping",
+        "Meng, Xianghe",
+        "Wu, Jianping"
+      ],
+      "short_names": [
+        "Ye Q",
+        "Jin C",
+        "Yan H",
+        "Meng X",
+        "Wu J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-6934-3675",
+        "ORCID: 0000-0003-2574-5191"
+      ],
+      "affiliations": [
+        "Zhejiang Collaborative Innovation Center for Full-Process Monitoring and Green Governance of Emerging Contaminants, College of Biology and Environmental Engineering, Zhejiang Shuren University, Hangzhou310015, China.",
+        "Department of Agricultural, Food and Nutritional Sciences, University of Alberta, 4-10 Ag/For Building, Edmonton, AlbertaT6G 2P5, Canada.",
+        "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China.",
+        "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China.",
+        "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Department of Agricultural, Food and Nutritional Sciences, University of Alberta, 4-10 Ag/For Building, Edmonton, AlbertaT6G 2P5, Canada."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ye, Qin",
+        "short_name": "Ye Q",
+        "identifiers": [],
+        "affiliations": [
+          "Zhejiang Collaborative Innovation Center for Full-Process Monitoring and Green Governance of Emerging Contaminants, College of Biology and Environmental Engineering, Zhejiang Shuren University, Hangzhou310015, China.",
+          "Department of Agricultural, Food and Nutritional Sciences, University of Alberta, 4-10 Ag/For Building, Edmonton, AlbertaT6G 2P5, Canada."
+        ]
+      },
+      {
+        "full_name": "Jin, Chengyu",
+        "short_name": "Jin C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Haiping",
+        "short_name": "Yan H",
+        "identifiers": [],
+        "affiliations": [
+          "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Xianghe",
+        "short_name": "Meng X",
+        "identifiers": [
+          "0000-0001-6934-3675"
+        ],
+        "affiliations": [
+          "College of Food Science and Technology, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Jianping",
+        "short_name": "Wu J",
+        "identifiers": [
+          "0000-0003-2574-5191"
+        ],
+        "affiliations": [
+          "Department of Agricultural, Food and Nutritional Sciences, University of Alberta, 4-10 Ag/For Building, Edmonton, AlbertaT6G 2P5, Canada."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of agricultural and food chemistry"
+    ],
+    "journal_abbrev": [
+      "J Agric Food Chem"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43082091",
+      "42918464",
+      "42705768",
+      "41985849",
+      "42570804",
+      "40682570",
+      "40323196",
+      "34652352",
+      "42119275",
+      "39485947",
+      "42322763",
+      "40944283",
+      "41763137",
+      "35661585",
+      "42107897",
+      "38759313",
+      "41693711",
+      "42561663",
+      "41076929",
+      "34915325",
+      "34116185",
+      "38663540",
+      "31863867",
+      "42366498",
+      "40714240",
+      "42729387",
+      "41027059",
+      "40138774",
+      "39189446",
+      "40456559",
+      "42632319",
+      "38380568",
+      "39806416",
+      "33042117",
+      "41696361",
+      "34367139",
+      "39827465",
+      "42542265",
+      "31855808",
+      "32687156",
+      "40076616",
+      "36079868",
+      "42166934",
+      "29133078",
+      "40549551",
+      "33301917",
+      "41370975",
+      "36030029",
+      "40651433",
+      "41951765",
+      "41694373",
+      "34273490",
+      "40315641",
+      "33664740",
+      "42124457",
+      "35868549",
+      "40049341",
+      "40381501",
+      "41242519",
+      "41930813",
+      "39675274",
+      "34474274",
+      "38928319",
+      "38580189",
+      "38731645",
+      "42518349",
+      "39352537",
+      "40437375",
+      "42520989",
+      "39940311",
+      "33123156",
+      "42451153",
+      "39471735",
+      "41780079",
+      "42676698",
+      "34025639",
+      "35331877",
+      "42044467",
+      "38913606",
+      "40339622",
+      "40930441",
+      "40659561",
+      "39522895",
+      "41925776",
+      "38511260",
+      "42370430",
+      "39447411",
+      "38816229",
+      "40905977",
+      "39121607",
+      "42629090",
+      "39032279",
+      "39029137",
+      "38528541",
+      "42549889",
+      "42910940",
+      "40713718",
+      "43008558",
+      "35889822",
+      "31690068"
+    ],
+    "review": [
+      "43082091"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jafcau/article-lookup/doi/10.1021/acs.jafc.6c12605",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

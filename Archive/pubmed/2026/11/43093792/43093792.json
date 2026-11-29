@@ -1,0 +1,273 @@
+{
+  "identity": {
+    "pmid": "43093792",
+    "doi": "10.3390/v18111174",
+    "title": "Structure Based Models Suggest That J-Domains Within Polyomavirus T-Antigens Help Regulate p53 Binding During Viral DNA Replication."
+  },
+  "content": {
+    "abstract": "The T-antigens (T-ags) encoded by Polyomaviruses (PyV) have multiple roles during viral DNA replication. There is still, however, considerable uncertainty regarding the functions of T-ag during different stages of DNA replication and the regulation of this process. As examples, how cell cycle dependent phosphorylation of a single threonine residue regulates PyV DNA replication has not been established, the purpose of the N-terminal J-domain during DNA replication in vivo is not understood and it is not clear how p53 is displaced from the surface of T-ag. The failure to resolve these issues is due, in part, to previous structural studies utilizing individual domains of T-ag rather than full-length T-ag molecules. Therefore, we have used AlphaFold3 to model the structure of full-length SV40 T-ag in the presence of a model DNA replication fork, co-factors, and phosphorylation of Thr 124. These modeling studies indicate that cell-cycle dependent phosphorylation of T-ag residue Thr 124 stabilizes a conformation in which the J-domain is located over the helicase domain. In this position, J-domain residues form multiple bonds with helicase domain residues that form the binding site for p53. Therefore, it is proposed that the SV40 J-domain (along with hsc70) has a role in the displacement of p53 from the surface of T-ag, a process that may enable the recruitment of the polymerase ⍺-primase complex and the subsequent initiation of viral DNA replication.",
+    "keywords": [
+      "DNA replication",
+      "J-domains",
+      "T-antigen",
+      "cell cycle phosphorylation",
+      "p53"
+    ],
+    "mesh_terms": [
+      "*DNA Replication",
+      "*Virus Replication",
+      "*Tumor Suppressor Protein p53/metabolism",
+      "Models, Molecular",
+      "Protein Binding",
+      "*Antigens, Viral, Tumor/metabolism/chemistry/genetics",
+      "*Polyomavirus/genetics/physiology/chemistry",
+      "Phosphorylation",
+      "*DNA, Viral/genetics",
+      "Protein Domains",
+      "Humans"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Joseph, Mikayla",
+        "Langway, Jason",
+        "Mercado, Joseph E",
+        "Shin, Jong",
+        "Meinke, Gretchen",
+        "Bullock, Peter A"
+      ],
+      "short_names": [
+        "Joseph M",
+        "Langway J",
+        "Mercado JE",
+        "Shin J",
+        "Meinke G",
+        "Bullock PA"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1010-6434"
+      ],
+      "affiliations": [
+        "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA.",
+        "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA.",
+        "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA.",
+        "Department of Data, AI and Genome Sciences, Merck & Co., Inc., Cambridge, MA 02115, USA.",
+        "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA.",
+        "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Joseph, Mikayla",
+        "short_name": "Joseph M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+        ]
+      },
+      {
+        "full_name": "Langway, Jason",
+        "short_name": "Langway J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+        ]
+      },
+      {
+        "full_name": "Mercado, Joseph E",
+        "short_name": "Mercado JE",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+        ]
+      },
+      {
+        "full_name": "Shin, Jong",
+        "short_name": "Shin J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Data, AI and Genome Sciences, Merck & Co., Inc., Cambridge, MA 02115, USA."
+        ]
+      },
+      {
+        "full_name": "Meinke, Gretchen",
+        "short_name": "Meinke G",
+        "identifiers": [
+          "0000-0003-1010-6434"
+        ],
+        "affiliations": [
+          "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+        ]
+      },
+      {
+        "full_name": "Bullock, Peter A",
+        "short_name": "Bullock PA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Developmental, Molecular and Chemical Biology, Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Viruses"
+    ],
+    "journal_abbrev": [
+      "Viruses"
+    ],
+    "pub_date": "2026 Oct 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093792",
+      "39311578",
+      "24371076",
+      "8799199",
+      "26735515",
+      "38674125",
+      "9261365",
+      "3040470",
+      "9261366",
+      "24418532",
+      "10074150",
+      "1318392",
+      "9608660",
+      "9311841",
+      "20980496",
+      "25778462",
+      "20234039",
+      "21636896",
+      "16611889",
+      "17139255",
+      "20219473",
+      "16014958",
+      "3022925",
+      "10891510",
+      "3018726",
+      "20686026",
+      "36916919",
+      "17005644",
+      "8394445",
+      "2985816",
+      "18353419",
+      "31801860",
+      "24586168",
+      "38940554",
+      "10954562",
+      "3003386",
+      "11517399",
+      "10594006",
+      "32156811",
+      "20485545",
+      "21501625",
+      "9150359",
+      "2894681",
+      "1317005",
+      "20108984",
+      "11967327",
+      "2541911",
+      "17596312",
+      "8254738",
+      "17253903",
+      "14990710",
+      "8710371",
+      "8380896",
+      "7494264",
+      "22840425",
+      "19048412",
+      "8151772",
+      "18003733",
+      "39675526",
+      "12853603",
+      "8756712",
+      "11003658",
+      "33416027",
+      "17063494",
+      "1964085",
+      "2856250",
+      "11160673",
+      "8289370",
+      "2998837",
+      "8392624",
+      "17287270",
+      "6318076",
+      "8763994",
+      "27433780",
+      "3025851",
+      "24850741",
+      "16734427",
+      "8824775",
+      "19144705",
+      "2998072",
+      "8098707",
+      "8388381",
+      "9087377",
+      "8151779",
+      "2998767",
+      "27462916",
+      "10623749",
+      "8411381",
+      "39126317",
+      "27921994",
+      "1705996",
+      "9159391",
+      "19759150",
+      "9311835",
+      "14633980",
+      "8126000",
+      "10669611",
+      "12040123",
+      "2994291",
+      "9971803"
+    ],
+    "review": [
+      "43093792",
+      "1318392",
+      "39675526",
+      "8824775"
+    ],
+    "pmc": [
+      "13808576"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=v18111174",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

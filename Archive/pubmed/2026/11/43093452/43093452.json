@@ -1,0 +1,331 @@
+{
+  "identity": {
+    "pmid": "43093452",
+    "doi": "10.3390/molecules31224052",
+    "title": "Lomerizine Suppresses JAK2/STAT3 Pathway Activation via CACNA1B in HNSCC."
+  },
+  "content": {
+    "abstract": "The JAK2/STAT3 pathway contributes to head and neck squamous cell carcinoma (HNSCC) progression. Using a STAT3 reporter assay, we screened a panel of 79 compounds and identified lomerizine, a calcium channel blocker approved in Japan for migraine prophylaxis, as an inhibitor of reporter activity. Lomerizine reduced JAK2 and STAT3 phosphorylation in CAL-27 cells and suppressed proliferation in the HNSCC cell models tested. Ferroptosis-associated readouts and EMT-marker changes were observed in CAL-27 HNSCC cells. In cisplatin-resistant CAL-27-DDP cells, combined lomerizine and cisplatin treatment reduced cell viability compared with cisplatin alone. Target prediction, molecular docking, cellular thermal shift assay (CETSA), and CACNA1B knockdown results implicate CACNA1B as a candidate mediator of lomerizine-associated JAK2/STAT3 changes. Lomerizine treatment also reduced tumor growth in PDX and CAL-27 xenograft models. These findings support further preclinical evaluation of lomerizine in HNSCC.",
+    "keywords": [
+      "HNSCC",
+      "JAK2/STAT3 signaling pathway",
+      "drug resistance",
+      "lomerizine"
+    ],
+    "mesh_terms": [
+      "*Janus Kinase 2/metabolism",
+      "*STAT3 Transcription Factor/metabolism",
+      "Humans",
+      "Animals",
+      "*Signal Transduction/drug effects",
+      "Cell Line, Tumor",
+      "Mice",
+      "*Squamous Cell Carcinoma of Head and Neck/metabolism/drug therapy/pathology",
+      "Xenograft Model Antitumor Assays",
+      "Cell Proliferation/drug effects",
+      "*Head and Neck Neoplasms/drug therapy/metabolism/pathology",
+      "Drug Resistance, Neoplasm/drug effects",
+      "Calcium Channel Blockers/pharmacology",
+      "Molecular Docking Simulation",
+      "Piperazines"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Yashu",
+        "Zhang, Zihui",
+        "Zhao, Yan",
+        "Liu, Chaoge",
+        "Cai, Yutian",
+        "Gu, Xiaoting",
+        "Yan, Yingbin",
+        "Zhou, Honggang",
+        "Xiao, Ting"
+      ],
+      "short_names": [
+        "Liu Y",
+        "Zhang Z",
+        "Zhao Y",
+        "Liu C",
+        "Cai Y",
+        "Gu X",
+        "Yan Y",
+        "Zhou H",
+        "Xiao T"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2987-3422"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China.",
+        "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+        "Tianjin Key Laboratory of Molecular Drug Research, Tianjin International Joint Academy of Biomedicine, Tianjin 300457, China.",
+        "School of Pharmaceutical Sciences, Tiangong University, Tianjin 300387, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Yashu",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zihui",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yan",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Chaoge",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Yutian",
+        "short_name": "Cai Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China."
+        ]
+      },
+      {
+        "full_name": "Gu, Xiaoting",
+        "short_name": "Gu X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Yingbin",
+        "short_name": "Yan Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Department of Oromaxillofacial-Head and Neck Oncology, Tianjin Stomatological Hospital, School of Medicine, Nankai University, 75 Dagu Road, Heping District, Tianjin 300041, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Honggang",
+        "short_name": "Zhou H",
+        "identifiers": [
+          "0000-0003-2987-3422"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Medicinal Biology, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, College of Pharmacy, Nankai University, Tianjin 300353, China.",
+          "Tianjin Key Laboratory of Molecular Drug Research, Tianjin International Joint Academy of Biomedicine, Tianjin 300457, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, Ting",
+        "short_name": "Xiao T",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Tiangong University, Tianjin 300387, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecules (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Molecules"
+    ],
+    "pub_date": "2026 Nov 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093452",
+      "26784960",
+      "25810010",
+      "30857539",
+      "29353201",
+      "42065048",
+      "42775716",
+      "39672353",
+      "38735381",
+      "31545422",
+      "38573552",
+      "29215754",
+      "41560312",
+      "43008078",
+      "29540490",
+      "43042867",
+      "38748610",
+      "31118072",
+      "26177470",
+      "41965446",
+      "40341699",
+      "16642480",
+      "40762623",
+      "41053162",
+      "28945228",
+      "42319071",
+      "31575007",
+      "22825581",
+      "41312415",
+      "41354180",
+      "42086127",
+      "41263490",
+      "40392501",
+      "33059733",
+      "31914141",
+      "19223541",
+      "39566655",
+      "33802643",
+      "32748759",
+      "42513103",
+      "41499346",
+      "33760192",
+      "40713706",
+      "34646387",
+      "32504672",
+      "25977343",
+      "35929989",
+      "41171581",
+      "27064016",
+      "41520926",
+      "31182137",
+      "41962187",
+      "31805962",
+      "39848416",
+      "38518635",
+      "35513871",
+      "25213670",
+      "42531323",
+      "42261974",
+      "28162277",
+      "32020377",
+      "26561201",
+      "38243928",
+      "41087978",
+      "41874002",
+      "30599913",
+      "34997858",
+      "24886434",
+      "32471980",
+      "22770899",
+      "42625288",
+      "39826667",
+      "32004989",
+      "23803415",
+      "30870229",
+      "42496841",
+      "27090738",
+      "24675768",
+      "28602977",
+      "32767949",
+      "34453950",
+      "31838083",
+      "41529726",
+      "39129292",
+      "22313388",
+      "16432158",
+      "27367272",
+      "42932045",
+      "27738319",
+      "19926637",
+      "42106013",
+      "32641093",
+      "42462529",
+      "42174609",
+      "40831219",
+      "41102169",
+      "42933580",
+      "20388852",
+      "38906029",
+      "30431125"
+    ],
+    "review": [
+      "43093452",
+      "26561201"
+    ],
+    "pmc": [
+      "13806593"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=molecules31224052",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/headandneckcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Head and Neck Cancer"
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1275",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

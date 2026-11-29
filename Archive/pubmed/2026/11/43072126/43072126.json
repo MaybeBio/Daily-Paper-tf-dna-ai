@@ -1,0 +1,217 @@
+{
+  "identity": {
+    "pmid": "43072126",
+    "doi": "10.1016/j.saa.2026.129136",
+    "title": "Biophysical characterization of Juglone interactions with bacterial FtsZ and DNA."
+  },
+  "content": {
+    "abstract": "Juglone, the plant-derived 1,4-naphthoquinone, exhibits potent antibacterial activity against Escherichia coli XL-1 and Bacillus subtilis 168 with an IC(50) of about 49 +/- 4 muM and 64 +/- 6 muM, respectively, yet its precise molecular mechanism has remained elusive. This study elucidates the biophysical modes of action of Juglone, demonstrating a dual-targeting strategy that simultaneously disrupts bacterial cytokinesis and genomic integrity. Phenotypic evaluation using fluorescence and scanning electron microscopy reveals pronounced cellular filamentation and a complete delocalization of GFP-tagged FtsZ from the midcell Z-ring to a diffuse intracellular pattern. In vitro biophysical characterization confirms direct, high-affinity binding of Juglone to purified FtsZ with a dissociation constant of 3 +/- 1 muM, a thermodynamic interaction that directly perturbs FtsZ polymerization dynamics and impairs septation. Molecular docking, molecular dynamics simulation, and quantum mechanical calculations further supported the interaction, with a calculated interaction energy of -8.42 kcal/mol. Concurrently, spectroscopic and calorimetric assays demonstrate that Juglone interacts with calf thymus DNA with an intrinsic binding constant of 6.3 x 10(3) M(-1). Competitive fluorescence quenching of Ethidium bromide-DNA and Hoechst-DNA complexes yielded Stern-Volmer quenching constants of 1.06 x 10(4) and 1.77 x 10(4) M(-1), respectively, revealing that Juglone effectively displaces these site-specific probes, thus indicating stronger association with minor groove and intercalative sites. Isothermal and spectroscopic data substantiate a multimodal DNA-binding mechanism characterized by both base-pair intercalation and minor groove association. Taken together, these quantitative biophysical and thermodynamic results indicate that Juglone arrests bacterial growth by simultaneously interfering with the assembly of the cell division machinery and compromising nucleic acid integrity.",
+    "keywords": [
+      "Antibacterial",
+      "DNA-intercalation",
+      "FtsZ",
+      "Groove binding",
+      "Naphthoquinone",
+      "Water-mediated bridges"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Vinod, Kavya",
+        "Mukharjee, Ayswarya",
+        "Raghav, Darpan",
+        "Rathinasamy, Krishnan"
+      ],
+      "short_names": [
+        "Vinod K",
+        "Mukharjee A",
+        "Raghav D",
+        "Rathinasamy K"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.",
+        "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.",
+        "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.; Department of Chemistry and Biochemistry, University of Arizona, Tucson, AZ 85721, United States.",
+        "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.. Electronic address: rathin@nitc.ac.in."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Vinod, Kavya",
+        "short_name": "Vinod K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India."
+        ]
+      },
+      {
+        "full_name": "Mukharjee, Ayswarya",
+        "short_name": "Mukharjee A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India."
+        ]
+      },
+      {
+        "full_name": "Raghav, Darpan",
+        "short_name": "Raghav D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.; Department of Chemistry and Biochemistry, University of Arizona, Tucson, AZ 85721, United States."
+        ]
+      },
+      {
+        "full_name": "Rathinasamy, Krishnan",
+        "short_name": "Rathinasamy K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioscience and Engineering, National Institute of Technology Calicut, Calicut, Kerala, India.. Electronic address: rathin@nitc.ac.in."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy"
+    ],
+    "journal_abbrev": [
+      "Spectrochim Acta A Mol Biomol Spectrosc"
+    ],
+    "pub_date": "2026 Nov 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 23:31",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43072126",
+      "23841620",
+      "41670665",
+      "37621259",
+      "37559546",
+      "29465331",
+      "30455283",
+      "39341868",
+      "29121574",
+      "16342949",
+      "26258635",
+      "35343872",
+      "18275156",
+      "41602192",
+      "32873767",
+      "34091358",
+      "27629358",
+      "31721562",
+      "17718511",
+      "38321931",
+      "41826369",
+      "34700238",
+      "28254334",
+      "37038635",
+      "28235605",
+      "42899204",
+      "41855637",
+      "31160399",
+      "19583568",
+      "39470017",
+      "36042232",
+      "33531398",
+      "28558964",
+      "17953519",
+      "28372900",
+      "38433426",
+      "40378688",
+      "37315662",
+      "28613431",
+      "25940530",
+      "27088231",
+      "40300316",
+      "42943819",
+      "26285656",
+      "35907469",
+      "28249098",
+      "34990918",
+      "37226463",
+      "29447084",
+      "17662960",
+      "31034983",
+      "35968943",
+      "28768466",
+      "35580462",
+      "34862709",
+      "24651041",
+      "25528167",
+      "32126880",
+      "35829930",
+      "27021560",
+      "30108839",
+      "37049792",
+      "24463243",
+      "33975249",
+      "22505682",
+      "34268603",
+      "31226916",
+      "37184154",
+      "40816098",
+      "35104502",
+      "31994973",
+      "27091999",
+      "33525995",
+      "40861951",
+      "25424306",
+      "31972466",
+      "40608290",
+      "21321206",
+      "26163783",
+      "18291654",
+      "27917540",
+      "32093548",
+      "40287515",
+      "21113127",
+      "28002947",
+      "30825814",
+      "21216995",
+      "22703373",
+      "41107751",
+      "38199552",
+      "22912848",
+      "22298780",
+      "42054842",
+      "37487990",
+      "40782424",
+      "26282930",
+      "32248034",
+      "41621198",
+      "27752253",
+      "33077634"
+    ],
+    "review": [
+      "43072126"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1386-1425(26)01707-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

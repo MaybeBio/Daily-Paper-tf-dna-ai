@@ -1,0 +1,326 @@
+{
+  "identity": {
+    "pmid": "43079576",
+    "doi": "10.1186/s12967-026-08898-1",
+    "title": "LZTR1 deficiency reprograms mitochondria via mtTFA stabilization to drive OXPHOS-dependent stemness and progression in HCC."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Mitochondrial metabolic reprogramming is a hallmark of hepatocellular carcinoma (HCC), yet the mechanisms governing respiratory homeostasis in this malignancy remain incompletely understood. The adaptor protein leucine-zipper-like transcriptional regulator 1 (LZTR1) has been implicated in diverse cellular processes, but its role in mitochondrial regulation and HCC progression has not been defined. METHODS: The tumor-suppressive function of LZTR1 was validated in vivo using subcutaneous/orthotopic HCC-derived models and hepatocyte-specific Lztr1-knockout mice. The direct binding was confirmed by co-immunoprecipitation, fluorescence resonance energy transfer, proximity ligation assay, super-resolution structured illumination microscopy and molecular docking studies, with regulatory action evidenced by ubiquitination assays. Functional consequences were assessed through transcriptomic/proteomic profiling, transmission electron microscopy, and Seahorse assay. RESULTS: We identify LZTR1 as a pivotal suppressor of HCC. We demonstrate that YTHDF1 positively regulates LZTR1 translation in an m(6)A-dependent manner in HCC, and that low LZTR1 expression correlates with poor patient prognosis. Functional validation reveals that LZTR1 loss promotes stemness and tumor growth, and shifts metabolism toward complex I-dependent oxidative phosphorylation with concomitant redox stress. Mechanistically, LZTR1 binds mitochondrial transcription factor A (mtTFA) and directs K48-linked ubiquitination and proteasomal degradation prior to mitochondrial import, preventing mtTFA overaccumulation and excessive mtDNA transcription. Consequently, LZTR1 inactivation leads to mtTFA accumulation, driving a mtTFA-dependent phenotype that accelerates HCC initiation and progression while increasing sensitivity to complex I inhibition. Notably, most of the missense mutations we tested from liver tumors and Noonan syndrome failed to regulate mtTFA abundance. CONCLUSIONS: These findings define a mitochondrial quality-control checkpoint centered on LZTR1-mtTFA turnover that drives OXPHOS-dependent HCC progression, and expose a therapeutically exploitable vulnerability to complex I inhibition in LZTR1-deficient tumors. Upstream regulation of LZTR1 by the m(6)A reader YTHDF1 further integrates this axis into the epitranscriptomic network governing mitochondrial homeostasis.",
+    "keywords": [
+      "Cancer stemness",
+      "LZTR1",
+      "Mitochondrial respiration",
+      "m6A modification",
+      "mtTFA"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Humans",
+      "*Carcinoma, Hepatocellular/pathology/metabolism/genetics",
+      "*Oxidative Phosphorylation",
+      "*Liver Neoplasms/pathology/metabolism/genetics",
+      "*Mitochondria/metabolism",
+      "*Disease Progression",
+      "*Transcription Factors/metabolism/deficiency",
+      "*Mitochondrial Proteins/metabolism",
+      "*Neoplastic Stem Cells/metabolism/pathology",
+      "Cell Line, Tumor",
+      "Metabolic Reprogramming",
+      "Protein Stability",
+      "RNA-Binding Proteins/metabolism",
+      "Mice, Knockout",
+      "Gene Expression Regulation, Neoplastic",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nan, Gang",
+        "Lin, Peng",
+        "Wang, Ting",
+        "Fu, Xin",
+        "Tian, Ruo-Fei",
+        "Jiang, Jian-Li",
+        "Wang, Shi-Jie",
+        "Cui, Hong-Yong"
+      ],
+      "short_names": [
+        "Nan G",
+        "Lin P",
+        "Wang T",
+        "Fu X",
+        "Tian RF",
+        "Jiang JL",
+        "Wang SJ",
+        "Cui HY"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0051-2666"
+      ],
+      "affiliations": [
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China.",
+        "Department of Biochemistry and Molecular Biology, The Fourth Military Medical University, Xi'an, 710032, China.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+        "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+        "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+        "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+        "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+        "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nan, Gang",
+        "short_name": "Nan G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China.",
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Peng",
+        "short_name": "Lin P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ting",
+        "short_name": "Wang T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, The Fourth Military Medical University, Xi'an, 710032, China."
+        ]
+      },
+      {
+        "full_name": "Fu, Xin",
+        "short_name": "Fu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Ruo-Fei",
+        "short_name": "Tian RF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Jian-Li",
+        "short_name": "Jiang JL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. jiangjl@fmmu.edu.cn.",
+          "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. jiangjl@fmmu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Wang, Shi-Jie",
+        "short_name": "Wang SJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. wangsj@fmmu.edu.cn.",
+          "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. wangsj@fmmu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Cui, Hong-Yong",
+        "short_name": "Cui HY",
+        "identifiers": [
+          "0000-0003-0051-2666"
+        ],
+        "affiliations": [
+          "Department of Cell Biology and National Translational Science Center for Molecular Medicine, Fourth Military Medical University, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+          "National Infrastructure for Translational Medicine (Xi'an), Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers, Xijing Hospital, The Fourth Military Medical University, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn.",
+          "State Key Laboratory of New Targets Discovery and Drug Development for Major Diseases, Xi'an, 710032, China. cuihongyong@fmmu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of translational medicine"
+    ],
+    "journal_abbrev": [
+      "J Transl Med"
+    ],
+    "pub_date": "2026 Aug 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079576",
+      "42069175",
+      "42210578",
+      "42002035",
+      "42942015",
+      "41790391",
+      "39316516",
+      "42143347",
+      "33619246",
+      "38104924",
+      "41795047",
+      "41068948",
+      "41752002",
+      "39098817",
+      "43069267",
+      "43012338",
+      "32739873",
+      "42265080",
+      "33147459",
+      "42275883",
+      "43079466",
+      "40801445",
+      "40778958",
+      "41613800",
+      "41088215",
+      "41144132",
+      "41839293",
+      "41740302",
+      "41356200",
+      "41388151",
+      "40708455",
+      "33097058",
+      "39218945",
+      "39097533",
+      "39080251",
+      "42055624",
+      "31438961",
+      "42628869",
+      "41430562",
+      "29262861",
+      "42863746",
+      "42963355",
+      "39128228",
+      "39897540",
+      "38546386",
+      "41577073",
+      "41103024",
+      "41035649",
+      "42754818",
+      "31088527",
+      "42096134",
+      "42288668",
+      "42595291",
+      "32772918",
+      "41274476",
+      "40682115",
+      "42156301",
+      "42676762",
+      "41029313",
+      "42420688",
+      "41249163",
+      "37459919",
+      "38241695",
+      "41558298",
+      "38315284",
+      "39773565",
+      "41629949",
+      "42251192",
+      "39574133",
+      "42213490",
+      "42760533",
+      "39803743",
+      "42030359",
+      "40319251",
+      "40037458",
+      "40855439",
+      "40945199",
+      "42509415",
+      "32576198",
+      "42062600",
+      "39718123",
+      "39765278",
+      "42170732",
+      "42660487",
+      "40025232",
+      "39735272",
+      "40809929",
+      "42001122",
+      "28143772",
+      "41383134",
+      "40651967",
+      "40883023",
+      "40609277",
+      "42702897",
+      "42794416",
+      "42458526",
+      "39630361",
+      "30901096",
+      "42031700",
+      "42993326"
+    ],
+    "review": [
+      "43079576"
+    ],
+    "pmc": [
+      "13794493"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-026-08898-1",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/livercancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Liver Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43079576/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

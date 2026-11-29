@@ -1,0 +1,362 @@
+{
+  "identity": {
+    "pmid": "43076194",
+    "doi": "10.1096/fj.202600084RR",
+    "title": "Revealing HOXC6 Overexpression and Its Downstream Targets in Small Cell Lung Cancer Through Single-Cell Sequencing-Based Virtual Knockout and CRISPR-Cas9 Analysis."
+  },
+  "content": {
+    "abstract": "Small cell lung cancer (SCLC) is a highly aggressive malignancy characterized by frequent recurrence and rapid development of therapeutic resistance, underscoring an urgent need to identify stable and reliable molecular biomarkers and actionable therapeutic targets. Homeobox C6 (HOXC6), an important transcription factor of the Homeobox (HOX) family, has not yet been systematically investigated with respect to its expression pattern and biological functions in SCLC. To systematically evaluate differential HOXC6 expression in SCLC; to delineate its cellular origin and functional characteristics at the single-cell level. RNA-seq and microarray data from multiple platforms were integrated to comprehensively analyze HOXC6 mRNA expression, followed by immunohistochemical validation using SCLC and non-SCLC tissue samples from our institution. Quantitative real-time PCR and Transwell migration assays were performed to validate HOXC6 expression and evaluate its effect on the migratory capacity of NCI-H446 cells. SCLC single-cell RNA-sequencing data were analyzed to identify the cellular source of HOXC6, and functional enrichment analyses were performed on genes positively correlated with HOXC6 expression. In silico knockout of HOXC6 was conducted at the single-cell level using scTenifoldKnk, and the predicted transcriptomic alterations were evaluated through differential expression and gene set enrichment analyses. CellChat and scMetabolism were applied to characterize cell-cell communication networks and metabolic pathway activities, respectively. Immune and stromal infiltration patterns were systematically assessed using CIBERSORT, MCP-counter, xCell, EPIC, quanTIseq, and ESTIMATE, while immune evasion-related phenotypes were evaluated using TIDE. Finally, ChIP-seq data were integrated with CRISPR dependency screening results for multi-omics cross-validation. Protein-protein molecular docking was subsequently performed to explore potential structural associations of HOXC6 with ACP5 and ZEB2, followed by a 100-ns molecular dynamics simulation of the HOXC6-ACP5 complex to evaluate its predicted conformational stability. Bulk transcriptomic analysis showed that HOXC6 expression was higher in 202 SCLC tissues than in 127 non-SCLC tissues. Immunohistochemical staining demonstrated predominantly nuclear localization of HOXC6 in tumor cells and elevated HOXC6 expression in SCLC. Single-cell analysis revealed that HOXC6 was mainly enriched in neuroendocrine-like cell populations, whereas functional enrichment of HOXC6-positively correlated genes highlighted axonogenesis, microtubule and cytoskeletal organization, and establishment of cell polarity. Following the in silico single-cell knockout of HOXC6, specific transcriptional alterations were computationally predicted, accompanied by enrichment of T-cell proliferation-related pathways. Multi-algorithm immune infiltration analysis further showed that elevated HOXC6 expression was associated with reduced overall immune and stromal signals and cell type-specific remodeling of the tumor microenvironment, although no significant association with the overall TIDE score was observed. In cell-cell communication analyses, the HOXC6-high neuroendocrine-like cell population exhibited hub-like interaction patterns, with the macrophage migration inhibitory factor signaling axis identified as a major communication pathway. Metabolic pathway scoring further indicated that HOXC6 expression was associated with differential activation of glycolysis/gluconeogenesis and oxidative phosphorylation. Integration of ChIP-seq profiles, expression correlations, and CRISPR dependency screening revealed that ACP5 and ZEB2 were generally expressed at low levels in SCLC and were both upregulated following HOXC6 knockout. Enriched HOXC6-binding signals were detected at the ACP5 and ZEB2 loci, and HOXC6 expression was generally negatively correlated with both genes across multiple independent datasets. CRISPR dependency screening additionally indicated that higher ACP5 expression was associated with a suppressive phenotype in SCLC-related cells. Molecular docking predicted a potential interaction between HOXC6 and ACP5, while the subsequent 100-ns molecular dynamics simulation indicated that the HOXC6-ACP5 complex maintained a relatively stable binding conformation over the simulation period. HOXC6 is overexpressed in SCLC and may contribute to the migratory phenotype of SCLC cells. It may also participate in neuroendocrine-associated transcriptional programs, immunosuppressive features, intercellular communication, and metabolic reprogramming. The integrated regulatory, dependency, molecular-docking, and molecular-dynamics evidence further prioritizes ACP5 as a candidate HOXC6-associated molecule, although the predicted interaction requires direct experimental validation.",
+    "keywords": [
+      "CRISPR",
+      "ChIP-seq",
+      "HOXC6",
+      "scTenifoldKnk",
+      "small cell lung cancer"
+    ],
+    "mesh_terms": [
+      "*Homeodomain Proteins/genetics/metabolism",
+      "*Lung Neoplasms/genetics/metabolism/pathology",
+      "Humans",
+      "*Gene Expression Regulation, Neoplastic",
+      "*CRISPR-Cas Systems",
+      "*Small Cell Lung Carcinoma/genetics/metabolism/pathology",
+      "Cell Movement",
+      "Cell Line, Tumor",
+      "Single-Cell Analysis/methods",
+      "Gene Knockout Techniques"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wu, Ke-Jun",
+        "Huang, Wan-Ying",
+        "Chen, Yi-Yang",
+        "Chen, Xiao-Song",
+        "Chen, Guo-Qiang",
+        "Li, Qi",
+        "Li, Bin",
+        "He, Rong-Quan",
+        "Qin, Di-Yuan",
+        "Zhan, Yan-Ting",
+        "Kong, Jin-Liang",
+        "Jiang, Jia-Shu",
+        "Chen, Feng",
+        "Chen, Gang"
+      ],
+      "short_names": [
+        "Wu KJ",
+        "Huang WY",
+        "Chen YY",
+        "Chen XS",
+        "Chen GQ",
+        "Li Q",
+        "Li B",
+        "He RQ",
+        "Qin DY",
+        "Zhan YT",
+        "Kong JL",
+        "Jiang JS",
+        "Chen F",
+        "Chen G"
+      ],
+      "auids": [
+        "ORCID: 0009-0007-9017-6382"
+      ],
+      "affiliations": [
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Medical Oncology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Computer Science and Technology, School of Computer and Electronic Information, Guangxi University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Ward of Pulmonary and Critical Care Medicine, Department of Respiratory Medicine, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, PR China.",
+        "International Cooperation and External Exchange Department, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Medical Oncology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China.",
+        "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wu, Ke-Jun",
+        "short_name": "Wu KJ",
+        "identifiers": [
+          "0009-0007-9017-6382"
+        ],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Huang, Wan-Ying",
+        "short_name": "Huang WY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yi-Yang",
+        "short_name": "Chen YY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xiao-Song",
+        "short_name": "Chen XS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Chen, Guo-Qiang",
+        "short_name": "Chen GQ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Li, Qi",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Li, Bin",
+        "short_name": "Li B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "He, Rong-Quan",
+        "short_name": "He RQ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Oncology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Qin, Di-Yuan",
+        "short_name": "Qin DY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Technology, School of Computer and Electronic Information, Guangxi University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Zhan, Yan-Ting",
+        "short_name": "Zhan YT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Kong, Jin-Liang",
+        "short_name": "Kong JL",
+        "identifiers": [],
+        "affiliations": [
+          "Ward of Pulmonary and Critical Care Medicine, Department of Respiratory Medicine, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, PR China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Jia-Shu",
+        "short_name": "Jiang JS",
+        "identifiers": [],
+        "affiliations": [
+          "International Cooperation and External Exchange Department, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Chen, Feng",
+        "short_name": "Chen F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Oncology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      },
+      {
+        "full_name": "Chen, Gang",
+        "short_name": "Chen G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi Zhuang Autonomous Region, PR China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
+    ],
+    "journal_abbrev": [
+      "FASEB J"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076194",
+      "42486346",
+      "42614523",
+      "41716413",
+      "40764361",
+      "42263871",
+      "43063789",
+      "42599654",
+      "42032653",
+      "39722014",
+      "42689981",
+      "41436831",
+      "42642681",
+      "41591671",
+      "43053156",
+      "41601623",
+      "42244292",
+      "42265520",
+      "42870783",
+      "42089585",
+      "42210008",
+      "41388436",
+      "42288924",
+      "42997265",
+      "41862898",
+      "29845250",
+      "43012886",
+      "42510824",
+      "39872525",
+      "42074579",
+      "42227003",
+      "42384343",
+      "41326474",
+      "42798652",
+      "40711603",
+      "41895505",
+      "39108112",
+      "42564958",
+      "41388523",
+      "42565562",
+      "41371106",
+      "41699549",
+      "42079738",
+      "41761123",
+      "42999620",
+      "42501686",
+      "42870286",
+      "42180849",
+      "41714375",
+      "41293954",
+      "42136962",
+      "41836446",
+      "41299753",
+      "42236612",
+      "42311671",
+      "42983362",
+      "42836580",
+      "41997320",
+      "40210478",
+      "40308576",
+      "42024670",
+      "41566241",
+      "42477639",
+      "40064955",
+      "38102653",
+      "39181686",
+      "43052049",
+      "42249649",
+      "41779351",
+      "42436415",
+      "42580240",
+      "41918119",
+      "42040898",
+      "41442003",
+      "32648226",
+      "41160411",
+      "41488283",
+      "42123445",
+      "42249833",
+      "42052835",
+      "41710887",
+      "42811976",
+      "42123320",
+      "41872824",
+      "41288681",
+      "39151386",
+      "42475469",
+      "41656832",
+      "42051516",
+      "42907953",
+      "42611083",
+      "42674820",
+      "37728413",
+      "42445433",
+      "42287557",
+      "41792142",
+      "39762897",
+      "42888438",
+      "42353827",
+      "41972123"
+    ],
+    "review": [
+      "43076194"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Lung Cancer"
+      },
+      {
+        "url": "https://doi.org/10.1096/fj.202600084RR",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-LBX1-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-327",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

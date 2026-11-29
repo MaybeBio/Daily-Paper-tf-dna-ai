@@ -1,0 +1,230 @@
+{
+  "identity": {
+    "pmid": "43099463",
+    "doi": "10.1186/s12885-026-16904-4",
+    "title": "Integrated multi-omics analysis identifies ELF1 as a B-Cell-associated prognostic biomarker in breast cancer."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Breast cancer progression is influenced not only by tumor-intrinsic alterations but also by interactions within the tumor immune microenvironment (TIME). We aimed to identify genetically regulated susceptibility genes associated with immune-related cellular states in breast cancer. METHODS: We first performed a transcriptome-wide association study (TWAS) using FinnGen summary statistics to identify candidate genetically regulated genes associated with breast cancer susceptibility. Their transcriptional activity was subsequently mapped onto the GSE176078 single-cell atlas using AUCell, UCell, and AddModuleScore. Because B cells consistently showed the highest enrichment, we further applied hdWGCNA to characterize co-expression modules associated with the high TWAS score (HTS) state. We then integrated LASSO, Random Forest, Boruta, and XGBoost analyses to prioritize candidate hub genes. The prognostic and immunological relevance of ELF1 was further evaluated in GSE96058 (n = 3,273) and METABRIC (n = 2,509). Functional validation was further performed using ELF1-modulated B-cell models, including Raji and GM12878 cells, together with direct co-culture assays with MDA-MB-231 breast cancer cells. RESULTS: TWAS analysis identified 65 candidate genetically regulated genes, and their activity appeared to be preferentially enriched in B cells. hdWGCNA further linked HTS-associated modules to RNA splicing and B-cell activation pathways. Among the candidate genes, ELF1 was the only candidate feature consistently prioritized across all four machine learning algorithms. Low ELF1 expression was associated with inferior overall survival in the GSE96058 cohort, while a consistent survival trend was observed in the METABRIC cohort. ELF1 expression positively correlated with naive B-cell infiltration but showed negative correlations with plasma cells and M0/M1 macrophages. Functional experiments demonstrated that ELF1 modulation affected B-cell proliferation, activation marker expression, RNA splicing-related molecules, and altered the proliferative and invasive behaviors of breast cancer cells in direct co-culture systems. CONCLUSION: By integrating TWAS, single-cell transcriptomics, machine learning, and preliminary experimental validation, we identified ELF1 as a B-cell-associated prognostic biomarker in breast cancer. These findings suggest that ELF1 may represent a molecular link between genetically regulated expression patterns and B-cell-related immune states within the tumor microenvironment.",
+    "keywords": [
+      "B cells",
+      "Breast cancer",
+      "ELF1",
+      "Immune infiltration",
+      "Machine learning",
+      "RNA splicing",
+      "Transcriptome-wide association study",
+      "Tumor immune microenvironment"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Breast Neoplasms/genetics/immunology/pathology/mortality/metabolism",
+      "Female",
+      "Prognosis",
+      "*B-Lymphocytes/metabolism/immunology",
+      "*Biomarkers, Tumor/genetics/metabolism",
+      "*Transcription Factors/genetics/metabolism",
+      "Gene Expression Regulation, Neoplastic",
+      "Multiomics",
+      "Tumor Microenvironment/immunology/genetics",
+      "Gene Expression Profiling",
+      "*DNA-Binding Proteins/genetics/metabolism",
+      "Cell Line, Tumor",
+      "MDA-MB-231 Cells",
+      "Transcriptome",
+      "Nuclear Proteins"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Shiheng",
+        "Cui, Jintao",
+        "Cheng, Yajie",
+        "Wang, Xinshuai"
+      ],
+      "short_names": [
+        "Zhang S",
+        "Cui J",
+        "Cheng Y",
+        "Wang X"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China.",
+        "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China.",
+        "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China.",
+        "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China. xshuaiw@haust.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Shiheng",
+        "short_name": "Zhang S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China."
+        ]
+      },
+      {
+        "full_name": "Cui, Jintao",
+        "short_name": "Cui J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China."
+        ]
+      },
+      {
+        "full_name": "Cheng, Yajie",
+        "short_name": "Cheng Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xinshuai",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, The First Affiliated Hospital of Henan University of Science and Technology, No. 24 Jinghua Road, Jianxi District, Luoyang, Henan Province, China. xshuaiw@haust.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC cancer"
+    ],
+    "journal_abbrev": [
+      "BMC Cancer"
+    ],
+    "pub_date": "2026 Sep 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099463",
+      "41716413",
+      "41436831",
+      "42212139",
+      "41918119",
+      "41065575",
+      "41655499",
+      "42510824",
+      "41601657",
+      "41472745",
+      "41099090",
+      "39870964",
+      "42484744",
+      "41792142",
+      "42050659",
+      "41485251",
+      "42983362",
+      "42074514",
+      "41504052",
+      "42317342",
+      "42997265",
+      "42972293",
+      "40496857",
+      "41357242",
+      "42923340",
+      "41872824",
+      "42432723",
+      "42910514",
+      "40034693",
+      "40764361",
+      "42812411",
+      "41798945",
+      "42195052",
+      "43092121",
+      "41388523",
+      "42087895",
+      "40340806",
+      "40438115",
+      "42035196",
+      "42486346",
+      "41208987",
+      "40898098",
+      "40594370",
+      "41611834",
+      "42244292",
+      "42093974",
+      "40985028",
+      "42023218",
+      "42847739",
+      "34795663",
+      "42972374",
+      "40846911",
+      "40410718",
+      "42129451",
+      "42702836",
+      "39300389",
+      "41624853",
+      "39703515",
+      "41929495",
+      "42183191",
+      "41601694",
+      "39507529",
+      "41209020",
+      "42928163",
+      "41290867",
+      "40936892",
+      "41246350",
+      "38795761",
+      "40761790",
+      "42079576",
+      "41488652",
+      "41656832",
+      "40330458",
+      "41685312",
+      "42985503",
+      "40895540",
+      "41058682",
+      "38890248",
+      "42477639",
+      "41200169",
+      "39988478",
+      "42147810",
+      "42403264",
+      "43058896",
+      "42284987",
+      "41836446",
+      "42595550",
+      "42202548",
+      "42827850",
+      "41595458",
+      "42792990",
+      "40330470",
+      "41874757",
+      "42502300",
+      "41207909",
+      "42123445",
+      "42337485",
+      "39202452",
+      "42359574",
+      "41181151"
+    ],
+    "review": [
+      "43099463"
+    ],
+    "pmc": [
+      "13810704"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

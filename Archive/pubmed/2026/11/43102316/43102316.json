@@ -1,0 +1,349 @@
+{
+  "identity": {
+    "pmid": "43102316",
+    "doi": "10.7554/eLife.98632",
+    "title": "Direct lineage conversion of postnatal mouse cortical astrocytes to oligodendrocyte lineage cells."
+  },
+  "content": {
+    "abstract": "Oligodendrocyte lineage cells (OLCs) are lost in many central nervous system (CNS) diseases. Here, we investigate the generation of new OLCs via ectopic expression of Sox10, Olig2, or Nkx6.2 in mouse postnatal astrocytes. Using stringent analyses, including Aldh1l1-astrocyte fate mapping and live-cell imaging, we confirm that Sox10 and Olig2, but not Nkx6.2, convert Aldh1l1(pos) astrocytes to induced OLCs (iOLCs). With single-cell RNA sequencing (scRNA-seq), we uncover the molecular signatures of iOLCs. Transcriptomic analysis of Sox10- and control cultures over time reveals a clear trajectory from astrocytes to iOLCs. Finally, perturbation models CellOracle and Fatecode support the idea that Sox10 drives cells toward a terminal iOLC fate. Altogether, this multidimensional analysis shows bona fide conversion of astrocytes to iOLCs using Sox10 or Olig2 and provides a foundation for astrocyte direct lineage reprogramming (DLR) strategies to promote OLC repair.",
+    "keywords": [
+      "astrocyte",
+      "deep learning",
+      "developmental biology",
+      "fate mapping",
+      "mouse",
+      "oligodendrocyte",
+      "regenerative medicine",
+      "reprogramming",
+      "single-cell RNA sequencing",
+      "stem cells"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Astrocytes/cytology/physiology/metabolism",
+      "Mice",
+      "*Cell Lineage",
+      "*Oligodendroglia/cytology/physiology/metabolism",
+      "SOXE Transcription Factors/metabolism/genetics",
+      "Cell Differentiation",
+      "Oligodendrocyte Transcription Factor 2/metabolism/genetics",
+      "*Cerebral Cortex/cytology",
+      "Aldehyde Dehydrogenase 1 Family/metabolism",
+      "Cells, Cultured"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bajohr, Justine",
+        "Scott, Erica Y",
+        "Olfat, Arman",
+        "Sadria, Mehrshad",
+        "Lee, Kevin",
+        "Fahim, Maria",
+        "Taha, Hiba T",
+        "Lozano Casasbuenas, Daniela",
+        "Derham, Ann",
+        "Yuzwa, Scott A",
+        "Bader, Gary D",
+        "Faiz, Maryam"
+      ],
+      "short_names": [
+        "Bajohr J",
+        "Scott EY",
+        "Olfat A",
+        "Sadria M",
+        "Lee K",
+        "Fahim M",
+        "Taha HT",
+        "Lozano Casasbuenas D",
+        "Derham A",
+        "Yuzwa SA",
+        "Bader GD",
+        "Faiz M"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0185-8861",
+        "ORCID: 0000-0003-0671-3557"
+      ],
+      "affiliations": [
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Institute of Biomedical Engineering, Faculty of Applied Science and Engineering; University of Toronto, Toronto, Canada.",
+        "Department of Chemistry, Faculty of Arts and Science; University of Toronto, Toronto, Canada.",
+        "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Applied Mathematics, University of Waterloo, Waterloo, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Molecular Genetics, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+        "Department of Cell Biology and Anatomy, University of Calgary, Calgary, Canada.",
+        "Hotchkiss Brain Institute, University of Calgary, Calgary, Canada.",
+        "Alberta Children's Hospital Research Institute, University of Calgary, Calgary, Canada."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bajohr, Justine",
+        "short_name": "Bajohr J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Scott, Erica Y",
+        "short_name": "Scott EY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Institute of Biomedical Engineering, Faculty of Applied Science and Engineering; University of Toronto, Toronto, Canada.",
+          "Department of Chemistry, Faculty of Arts and Science; University of Toronto, Toronto, Canada.",
+          "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Olfat, Arman",
+        "short_name": "Olfat A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Sadria, Mehrshad",
+        "short_name": "Sadria M",
+        "identifiers": [],
+        "affiliations": [
+          "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Department of Applied Mathematics, University of Waterloo, Waterloo, Canada."
+        ]
+      },
+      {
+        "full_name": "Lee, Kevin",
+        "short_name": "Lee K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Fahim, Maria",
+        "short_name": "Fahim M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Taha, Hiba T",
+        "short_name": "Taha HT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Lozano Casasbuenas, Daniela",
+        "short_name": "Lozano Casasbuenas D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Derham, Ann",
+        "short_name": "Derham A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Yuzwa, Scott A",
+        "short_name": "Yuzwa SA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Bader, Gary D",
+        "short_name": "Bader GD",
+        "identifiers": [
+          "0000-0003-0185-8861"
+        ],
+        "affiliations": [
+          "Donnelly Centre for Cellular and Biomolecular Research, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Department of Molecular Genetics, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada."
+        ]
+      },
+      {
+        "full_name": "Faiz, Maryam",
+        "short_name": "Faiz M",
+        "identifiers": [
+          "0000-0003-0671-3557"
+        ],
+        "affiliations": [
+          "Department of Surgery, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Institute of Medical Science, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Department of Laboratory Medicine and Pathobiology, Temerty Faculty of Medicine; University of Toronto, Toronto, Canada.",
+          "Department of Cell Biology and Anatomy, University of Calgary, Calgary, Canada.",
+          "Hotchkiss Brain Institute, University of Calgary, Calgary, Canada.",
+          "Alberta Children's Hospital Research Institute, University of Calgary, Calgary, Canada."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "eLife"
+    ],
+    "journal_abbrev": [
+      "Elife"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43102316",
+      "29382710",
+      "30212518",
+      "41925096",
+      "30980466",
+      "17098222",
+      "22627280",
+      "25680202",
+      "23492777",
+      "33770499",
+      "35508991",
+      "21098272",
+      "25564492",
+      "42283414",
+      "34385359",
+      "23507034",
+      "29606615",
+      "26859354",
+      "30639828",
+      "30284949",
+      "20229602",
+      "40139307",
+      "41090559",
+      "29074959",
+      "34615523",
+      "17428828",
+      "15749939",
+      "40738880",
+      "34480425",
+      "36477827",
+      "38995010",
+      "28370559",
+      "22173870",
+      "25151262",
+      "33004487",
+      "18582453",
+      "21034515",
+      "19780200",
+      "39068473",
+      "20959288",
+      "38713624",
+      "22125639",
+      "14642274",
+      "41588007",
+      "33618751",
+      "12237841",
+      "23338937",
+      "40891315",
+      "30716382",
+      "34324186",
+      "11493571",
+      "42785991",
+      "39899158",
+      "31708478",
+      "12666205",
+      "41238151",
+      "23584610",
+      "25505283",
+      "27785726",
+      "18184726",
+      "16292311",
+      "27863528",
+      "20063055",
+      "19115384",
+      "40155049",
+      "41161784",
+      "30166336",
+      "17448587",
+      "17035043",
+      "38497409",
+      "39952245",
+      "28751716",
+      "19473238",
+      "30306660",
+      "21046559",
+      "14962745",
+      "28344151",
+      "11955448",
+      "39700048",
+      "19070638",
+      "15878625",
+      "18816798",
+      "10719888",
+      "41350397",
+      "25249462",
+      "35053357",
+      "9778152",
+      "16519659",
+      "27796063",
+      "30880587",
+      "42517543",
+      "11494354",
+      "21072997",
+      "10756062",
+      "17872503",
+      "33276084",
+      "40439883",
+      "12574417",
+      "32937136",
+      "26083238"
+    ],
+    "review": [
+      "43102316",
+      "34480425"
+    ],
+    "pmc": [
+      "13814386"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

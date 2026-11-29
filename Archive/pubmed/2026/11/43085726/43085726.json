@@ -1,0 +1,328 @@
+{
+  "identity": {
+    "pmid": "43085726",
+    "doi": "10.1016/j.jare.2026.11.034",
+    "title": "MdVQ24 orchestrates apple immunity against Botryosphaeria dothidea in a VQ domain-dependent manner via MdWRKY31-mediated transcriptional repression."
+  },
+  "content": {
+    "abstract": "INTRODUCTION: Apple ring rot caused by Botryosphaeria dothidea severely restricts apple sustainable production. VQ proteins act as transcriptional co-regulators in plant stress immunity, yet their roles and the functional mechanism of conserved VQ domains in apple resistance to this pathogen remain largely unclear. VQ proteins typically interact with WRKY transcription factors to modulate downstream defense genes, but the structural basis of VQ-WRKY binding and its immune regulatory output in woody fruit trees lack systematic verification. OBJECTIVES: This study aimed to identify key VQ gene conferring apple ring rot resistance, clarify the indispensable function of the VQ domain, and dissect the molecular regulatory module underlying MdVQ24-mediated immunity. METHODS: Transcriptome screening obtained MdVQ24 induced by pathogen. Transient fruit transformation, stable transgenic apple seedlings and calli verified its disease resistance function. Y2H, pull-down, BiFC, LCI confirmed protein interaction; site-directed mutagenesis, molecular docking, EMSA, LUC/GUS assays analyzed VQ domain structural function; ROS staining, antioxidant enzyme and secondary metabolite detection characterized immune phenotypes. RESULTS: MdVQ24 was nucleus-localized and strongly pathogen-induced. Its overexpression enhanced resistance while silencing weakened immunity. MdVQ24 bound MdWRKY31 via VQ domain alpha-helix; V(70)/Q(71) mutation destroyed helix conformation, abolished interaction and lost capacity to strengthen MdWRKY31 repression on negative immune regulator MdHIR4. Mutant transient overexpression failed to activate ROS burst, callose deposition and defense gene expression, with lesion areas equivalent to control. MdVQ24-conferred resistance is partially dependent on MdWRKY31. CONCLUSION: MdVQ24 positively regulates apple ring rot resistance through an MdVQ24-MdWRKY31-MdHIR4 module. The intact VQ domain with conserved V(70)/Q(71) residues is a structural and functional prerequisite for protein interaction and immune activation. This work reveals the structure-function relationship of VQ proteins and provides target genes for disease-resistant apple breeding.",
+    "keywords": [
+      "Apple ring rot",
+      "Malus xdomestica",
+      "Plant immunity",
+      "Transcriptional regulation",
+      "VQ domain"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Hou-Chao",
+        "Han, Peng-Liang",
+        "Wang, Chen",
+        "Zhang, Wang-Jiang",
+        "Li, Wan-Kun",
+        "Zhuang, Ying-Yu",
+        "Su, An-Qi",
+        "Zhang, Hong-Feng",
+        "Wu, Hao",
+        "Chai, Shuo-Chen",
+        "Xu, Si-Qi",
+        "Zhang, Yan-Ting",
+        "Adjei, Mark Owusu",
+        "Hu, Da-Gang"
+      ],
+      "short_names": [
+        "Wang HC",
+        "Han PL",
+        "Wang C",
+        "Zhang WJ",
+        "Li WK",
+        "Zhuang YY",
+        "Su AQ",
+        "Zhang HF",
+        "Wu H",
+        "Chai SC",
+        "Xu SQ",
+        "Zhang YT",
+        "Adjei MO",
+        "Hu DG"
+      ],
+      "auids": [],
+      "affiliations": [
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "Key Laboratory of Special Fruits and Vegetables Cultivation Physiology and Germplasm Resources Utilization of Xinjiang Production and Construction Corps, Department of Horticulture, College of Agriculture, Shihezi University, Shihezi, Xinjiang 832003, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "College of Plant Protection, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China.",
+        "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China. Electronic address: fap_296566@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Hou-Chao",
+        "short_name": "Wang HC",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Han, Peng-Liang",
+        "short_name": "Han PL",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Chen",
+        "short_name": "Wang C",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Special Fruits and Vegetables Cultivation Physiology and Germplasm Resources Utilization of Xinjiang Production and Construction Corps, Department of Horticulture, College of Agriculture, Shihezi University, Shihezi, Xinjiang 832003, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Wang-Jiang",
+        "short_name": "Zhang WJ",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Li, Wan-Kun",
+        "short_name": "Li WK",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Zhuang, Ying-Yu",
+        "short_name": "Zhuang YY",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Su, An-Qi",
+        "short_name": "Su AQ",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Hong-Feng",
+        "short_name": "Zhang HF",
+        "identifiers": [],
+        "affiliations": [
+          "College of Plant Protection, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Hao",
+        "short_name": "Wu H",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Chai, Shuo-Chen",
+        "short_name": "Chai SC",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Si-Qi",
+        "short_name": "Xu SQ",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yan-Ting",
+        "short_name": "Zhang YT",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Adjei, Mark Owusu",
+        "short_name": "Adjei MO",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Da-Gang",
+        "short_name": "Hu DG",
+        "identifiers": [],
+        "affiliations": [
+          "National Research Center for Apple Engineering and Technology, College of Horticulture Science and Engineering, Shandong Agricultural University, Tai'an, Shandong 271018, China. Electronic address: fap_296566@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of advanced research"
+    ],
+    "journal_abbrev": [
+      "J Adv Res"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 23:31",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43085726",
+      "31267255",
+      "30603792",
+      "42153153",
+      "33347291",
+      "35457232",
+      "31165159",
+      "38453695",
+      "22535423",
+      "31231524",
+      "39180170",
+      "34761393",
+      "31128710",
+      "31928678",
+      "38430515",
+      "38683692",
+      "42167010",
+      "43020380",
+      "38259918",
+      "39967027",
+      "35259265",
+      "42922295",
+      "42365142",
+      "43010627",
+      "33519739",
+      "31408392",
+      "29606221",
+      "40859130",
+      "38071459",
+      "35937862",
+      "31090249",
+      "33221041",
+      "42353274",
+      "30727432",
+      "36937290",
+      "33240293",
+      "35197948",
+      "33673023",
+      "42151581",
+      "38003432",
+      "36687596",
+      "29736249",
+      "39282245",
+      "42959379",
+      "42854900",
+      "35512059",
+      "41027008",
+      "40774572",
+      "41486268",
+      "38644531",
+      "33258431",
+      "27708406",
+      "25575987",
+      "42385033",
+      "32164313",
+      "39108589",
+      "24871256",
+      "29807593",
+      "33487023",
+      "32647612",
+      "30910819",
+      "39038895",
+      "41107730",
+      "41806323",
+      "38696652",
+      "31300143",
+      "35780085",
+      "38078967",
+      "41311157",
+      "38923625",
+      "28633325",
+      "42595259",
+      "42757105",
+      "35067309",
+      "40773493",
+      "35966691",
+      "32268888",
+      "38307352",
+      "39978501",
+      "38734744",
+      "42887748",
+      "39255954",
+      "35509209",
+      "39621553",
+      "41835284",
+      "36569085",
+      "31426743",
+      "35058916",
+      "42878353",
+      "38235781",
+      "35310399",
+      "42967473",
+      "41689386",
+      "34071930",
+      "38394356",
+      "42296191",
+      "41106596",
+      "24750137",
+      "42281282",
+      "35344759"
+    ],
+    "review": [
+      "43085726",
+      "42151581",
+      "38078967"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2090-1232(26)00923-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

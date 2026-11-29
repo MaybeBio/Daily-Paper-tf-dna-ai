@@ -1,0 +1,250 @@
+{
+  "identity": {
+    "pmid": "43068828",
+    "doi": "10.3760/cma.j.cn112148-20251217-00887",
+    "title": "[Berberine targets Smurf2 to regulate the TGF-beta/Smads signaling pathway and alleviate myocardial fibrosis in rats with atrial fibrillation]."
+  },
+  "content": {
+    "abstract": "Objective: To explore the therapeutic efficacy and related mechanism of berberine in treating atrial fibrillation by regulating the transforming growth factor beta (TGF-beta)/Smads signaling pathway. Methods: The SD rats were divided into the normal group, the model group, the low-dose berberine group, the medium-dose berberine group, the high-dose berberine group, the amiodarone group, and the SRI-011381 group (SRI-011381 is a TGF-beta signaling pathway activator). The atrial fibrillation rat model was constructed by injecting acetylcholine and calcium chloride. The fibrotic model was constructed by stimulating primary atrial fibroblasts with angiotensin Ⅱ (AngⅡ). The cells were divided into the control group, the AngⅡ group, the low berberine group, the high berberine group, the berberine+si-NC group (si-NC was a negative control small interfering RNA), and the berberine+si-Smad ubiquitination regulatory factor 2 (Smurf2) group (si-Smurf2 was a small interfering RNA targeting Smurf2). The pathological changes of atrial tissue were detected by hematoxylin-eosin staining, the fibrosis of atrial tissue was examined by Masson staining, and the expression levels of alpha-smooth muscle actin (alpha-SMA), type Ⅰ collagen, type Ⅲ collagen, Smurf2, TGF-beta1, p-Smad3, p-Smad2, Smad7, and TGF-beta receptor type Ⅰ (TbetaR-Ⅰ) were detected by Western blotting. The pull-down experiment was used to screen the target proteins related to berberine. The relevant target proteins were then subjected to KEGG pathway enrichment analysis. Molecular docking was performed using AutoDock. Results: In rats, compared with the normal group, the duration of atrial fibrillation in the model group was increased, and the pathological damage and fibrosis of the atrial tissue were aggravated (P<0.05); compared with the model group, the high-dose berberine group showed a reduction in the duration of atrial fibrillation after treatment, and the pathological damage and fibrosis of the atrial tissue were alleviated (P<0.05). The pull-down experiment identified Smurf2 as the key target for the treatment of atrial fibrillation with berberine; KEGG analysis revealed that the key pathway was the TGF-beta signaling pathway; molecular docking showed that berberine had a strong binding affinity for Smurf2. In the cells, compared with the AngⅡ group, the expression levels of TGF-beta1, p-Smad3, p-Smad2, TbetaR-Ⅰ, type Ⅰ collagen, type Ⅲ collagen, and alpha-SMA proteins in the the low-dose berberine group, high-dose berberine group and the berberine+si-NC group were decreased, while the expression levels of Smurf2 and Smad7 proteins were increased (P<0.05); compared with the berberine+si-NC group, the expression levels of TGF-beta1, p-Smad3, p-Smad2, TbetaR-Ⅰ, type Ⅰ collagen, type Ⅲ collagen, and alpha-SMA proteins in the berberine+si-Smurf2 group were increased, while the expression levels of Smurf2 and Smad7 proteins were decreased (P<0.05). In rats, compared with the model group, the expression levels of TGF-beta1, p-Smad3, p-Smad2, TbetaR-Ⅰ, type Ⅰ collagen, type Ⅲ collagen, and alpha-SMA proteins in the high-dose berberine group were decreased, while the expression level of Smad7 protein was increased (P<0.05); compared with the high-dose berberine group, the expression levels of TGF-beta1, p-Smad3, p-Smad2, TbetaR-Ⅰ, type Ⅰ collagen, type Ⅲ collagen, and alpha-SMA proteins in the SRI-011381 group were increased, while the expression level of Smad7 protein was decreased (P<0.05). Conclusion: Berberine may alleviate myocardial fibrosis in atrial fibrillation rats by targeting Smurf2 to inhibit the TGF-beta/Smads signaling pathway.",
+    "keywords": [],
+    "mesh_terms": [
+      "Animals",
+      "*Berberine/pharmacology",
+      "*Signal Transduction/drug effects",
+      "Rats",
+      "Rats, Sprague-Dawley",
+      "*Atrial Fibrillation/metabolism/pathology/drug therapy",
+      "Fibrosis",
+      "*Ubiquitin-Protein Ligases/metabolism",
+      "Transforming Growth Factor beta/metabolism",
+      "Myocardium/pathology/metabolism",
+      "Male",
+      "Smad Proteins/metabolism"
+    ],
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, J M",
+        "Huang, C H",
+        "Xiao, G F",
+        "Xie, J H",
+        "Wang, X P"
+      ],
+      "short_names": [
+        "Liu JM",
+        "Huang CH",
+        "Xiao GF",
+        "Xie JH",
+        "Wang XP"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China.",
+        "Anesthesia Center of the First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China.",
+        "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China.",
+        "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China.",
+        "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, J M",
+        "short_name": "Liu JM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      },
+      {
+        "full_name": "Huang, C H",
+        "short_name": "Huang CH",
+        "identifiers": [],
+        "affiliations": [
+          "Anesthesia Center of the First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, G F",
+        "short_name": "Xiao GF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      },
+      {
+        "full_name": "Xie, J H",
+        "short_name": "Xie JH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      },
+      {
+        "full_name": "Wang, X P",
+        "short_name": "Wang XP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Zhonghua xin xue guan bing za zhi"
+    ],
+    "journal_abbrev": [
+      "Zhonghua Xin Xue Guan Bing Za Zhi"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 23:30",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43068828",
+      "42185095",
+      "39041130",
+      "41814768",
+      "41866210",
+      "35405613",
+      "28316163",
+      "42283336",
+      "35791933",
+      "31102891",
+      "21127293",
+      "38122910",
+      "42551665",
+      "17456374",
+      "30623345",
+      "22679731",
+      "41553967",
+      "41780616",
+      "36567559",
+      "39701767",
+      "21144460",
+      "41687825",
+      "38073317",
+      "28864168",
+      "22587979",
+      "30683806",
+      "35050457",
+      "22013801",
+      "30249543",
+      "21608226",
+      "37116729",
+      "40342293",
+      "37953556",
+      "32511988",
+      "41261024",
+      "30099020",
+      "31871548",
+      "34826543",
+      "32516780",
+      "24006304",
+      "35398813",
+      "34618887",
+      "25222913",
+      "38555046",
+      "19667256",
+      "41737799",
+      "31752524",
+      "31773714",
+      "30554494",
+      "39805789",
+      "31167987",
+      "17347560",
+      "29807358",
+      "27344599",
+      "18353873",
+      "40620116",
+      "37676431",
+      "34816365",
+      "31030720",
+      "25267579",
+      "42151222",
+      "15818738",
+      "39394701",
+      "34724669",
+      "22624557",
+      "39190377",
+      "41508079",
+      "33867340",
+      "38504542",
+      "34132026",
+      "37000367",
+      "42639766",
+      "31706104",
+      "37594676",
+      "39600282",
+      "34656066",
+      "31487583",
+      "39929663",
+      "41289748",
+      "30553195",
+      "19197123",
+      "33892065",
+      "41297108",
+      "38934281",
+      "19502172",
+      "30668407",
+      "16681946",
+      "32971457",
+      "39041161",
+      "39870054",
+      "23539268",
+      "40446736",
+      "30463065",
+      "35575220",
+      "22338217",
+      "31599435",
+      "37385575",
+      "26688180",
+      "41528408",
+      "28630605"
+    ],
+    "review": [
+      "43068828"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.yiigle.com/LinkIn.do?linkin_type=pubmed&DOI=10.3760/cma.j.cn112148-20251217-00887",
+        "provider": "Chinese Medical Association Publishing House Ltd.",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/atrialfibrillation.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Atrial Fibrillation"
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3960",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

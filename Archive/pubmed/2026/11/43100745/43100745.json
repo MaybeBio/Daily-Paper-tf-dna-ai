@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "pmid": "43100745",
+    "doi": "10.64898/2026.11.19.767835",
+    "title": "The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development."
+  },
+  "content": {
+    "abstract": "The Apicomplexan AP2 (ApiAP2) family of transcription factors are key regulators of Plasmodium spp. parasite development. In addition to containing AP2 DNA-binding domains, nine ApiAP2 proteins also encode an apicomplexan-specific ACDC domain whose function remains largely unknown. Here, we dissect the biological role of the ACDC domain from two female-specific regulators, AP2-O3 and FD3, using the rodent malaria model Plasmodium yoelii and the human malaria parasite P. falciparum . In Plasmodium yoelii , deletion of the ACDC domain preserved AP2-O3 and FD3 protein presence and nuclear localization without significantly affecting asexual growth or gametocyte production. However, deletion of these domains impaired the gametocyte-to-ookinete transition, reducing ookinete conversion efficiency. Proteomic and biochemical studies indicate that the AP2-O3 ACDC domain interacts with FD3, while the FD3 ACDC domain preferentially associates with full-length FD3. Transcriptomic data showed that over 80% of transcripts that increased after FD3 ACDC deletion were also higher following AP2-O3 loss, with female gametocyte marker expression largely unchanged. In Plasmodium falciparum , removing the FD3 ACDC domain did not affect female lineage-specific expression of FD3, nuclear localization of FD3, or the asexual growth and gametocyte maturation of parasites. Leveraging the high sequence conservation of ACDC domains across the Plasmodium genus, we conducted structure-based virtual screening of 283 compounds targeting the predicted PfAP2-O3 and PfFD3 ACDC interaction interface. Seven compounds ranked among the top candidate inhibitors for both domains, and the highest-priority ligand for each domain was further evaluated by molecular dynamics simulations. Collectively, our findings support a role for ACDC domains in ApiAP2 protein interactions and identify candidate compounds for future experimental evaluation as potential transmission-blocking leads.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tang, Jingjing",
+        "Liu, Bing",
+        "Verbrugge, Aniko",
+        "Xie, Yangxin",
+        "Prata, Isadora Oliveira",
+        "Llinas, Manuel",
+        "Li, Zhenkui"
+      ],
+      "short_names": [
+        "Tang J",
+        "Liu B",
+        "Verbrugge A",
+        "Xie Y",
+        "Prata IO",
+        "Llinas M",
+        "Li Z"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6173-5882"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Tang, Jingjing",
+        "short_name": "Tang J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Liu, Bing",
+        "short_name": "Liu B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Verbrugge, Aniko",
+        "short_name": "Verbrugge A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xie, Yangxin",
+        "short_name": "Xie Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Prata, Isadora Oliveira",
+        "short_name": "Prata IO",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Llinás, Manuel",
+        "short_name": "Llinás M",
+        "identifiers": [
+          "0000-0002-6173-5882"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Zhenkui",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100745",
+      "39820027",
+      "38370614",
+      "16040597",
+      "36321557",
+      "18541913",
+      "28081440",
+      "36223427",
+      "33665945",
+      "24957599",
+      "26273826",
+      "19913037",
+      "28618269",
+      "38901148",
+      "34011691",
+      "23587146",
+      "42272758",
+      "37884813",
+      "37293082",
+      "42475469",
+      "41957628",
+      "39419713",
+      "38530030",
+      "21060817",
+      "18563747",
+      "39576115",
+      "21126543",
+      "20195509",
+      "26134953",
+      "42867265",
+      "37550766",
+      "34365503",
+      "29482720",
+      "33368818",
+      "33997710",
+      "33537025",
+      "34403450",
+      "30545367",
+      "27312996",
+      "33536327",
+      "26315106",
+      "28057055",
+      "26018192",
+      "41305314",
+      "27038925",
+      "41210950",
+      "32445722",
+      "24572359",
+      "35947628",
+      "29233900",
+      "27502144",
+      "42990558",
+      "39835275",
+      "22849771",
+      "29070841",
+      "35083215",
+      "42744980",
+      "42258137",
+      "29094698",
+      "33109193",
+      "29132428",
+      "33489941",
+      "35404079",
+      "39445823",
+      "24929123",
+      "33836772",
+      "37628837",
+      "42443261",
+      "31231888",
+      "34119684",
+      "24572369",
+      "26791088",
+      "33633729",
+      "36847501",
+      "30181253",
+      "29323249",
+      "40042312",
+      "29866905",
+      "42331921",
+      "11378201",
+      "40823845",
+      "31795940",
+      "38128025",
+      "25693791",
+      "12082132",
+      "22129310",
+      "38752809",
+      "29316140",
+      "31616399",
+      "26813983",
+      "19304662",
+      "29716542",
+      "20056606",
+      "36657610",
+      "25691625",
+      "17950739",
+      "35288749",
+      "30703164",
+      "34756057",
+      "30002917"
+    ],
+    "review": [
+      "43100745",
+      "36321557",
+      "39419713",
+      "21126543",
+      "33109193"
+    ],
+    "pmc": [
+      "13803522"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

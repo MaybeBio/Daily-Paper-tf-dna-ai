@@ -1,0 +1,262 @@
+{
+  "identity": {
+    "pmid": "43081463",
+    "doi": "10.3390/antib15060107",
+    "title": "In Vitro Selection of VHH Antibodies That Recognize the Tertiary Structure of Single-Stranded DNA Aptamers."
+  },
+  "content": {
+    "abstract": "Background: DNA-protein interactions form crucial intermolecular systems in biological processes such as transcriptional regulation. The best-known DNA-protein interactions typically involve double-stranded DNA, but single-stranded DNA-binding proteins (SSBs) also exist in nature. Moreover, there are protein-binding DNA aptamers: artificially created single-stranded DNA molecules obtained through in vitro selection to target specific proteins. However, little research has used in vitro selection to identify proteins that recognize the tertiary structure formed by single-stranded DNA. Most research has focused on using DNA libraries for in vitro selection of target proteins. Methods: In this study, we performed in vitro selection using the cDNA display method and a VHH library of single-domain antibodies to determine the tertiary structure of a DNA aptamer that binds to the antibiotic oxytetracycline (OTC). We also used AlphaFold to predict the binding of VHH to DNA aptamers. Results: Our results suggest that the interaction depends on the aptamer's structural characteristics. While relatively high association rates were observed regardless of the presence or absence of OTC, the dissociation rate was lower in the OTC (+) condition. Conclusions: These findings suggest that there may be proteins that recognize the tertiary structure of nucleic acids, in addition to those that bind to double-stranded DNA.",
+    "keywords": [
+      "AlphaFold",
+      "DNA aptamer",
+      "VHH antibody",
+      "cDNA display"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Khaliq, Nayab",
+        "Todoroki, Shota",
+        "Kajiga, Naoki",
+        "Yamaguchi, Masatoshi",
+        "Matsuoka, Koji",
+        "Nemoto, Naoto"
+      ],
+      "short_names": [
+        "Khaliq N",
+        "Todoroki S",
+        "Kajiga N",
+        "Yamaguchi M",
+        "Matsuoka K",
+        "Nemoto N"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8987-2715"
+      ],
+      "affiliations": [
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+        "Medical Innovation Research Unit (MiU), Advanced Institute of Innovative Technology (AIIT), Saitama University, Sakura, Saitama 338-8570, Japan.",
+        "Health Science and Technology Research Area, Strategic Research Center, Saitama University, Sakura, Saitama 338-8570, Japan.",
+        "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Khaliq, Nayab",
+        "short_name": "Khaliq N",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+        ]
+      },
+      {
+        "full_name": "Todoroki, Shota",
+        "short_name": "Todoroki S",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+        ]
+      },
+      {
+        "full_name": "Kajiga, Naoki",
+        "short_name": "Kajiga N",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+        ]
+      },
+      {
+        "full_name": "Yamaguchi, Masatoshi",
+        "short_name": "Yamaguchi M",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+        ]
+      },
+      {
+        "full_name": "Matsuoka, Koji",
+        "short_name": "Matsuoka K",
+        "identifiers": [
+          "0000-0002-8987-2715"
+        ],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan.",
+          "Medical Innovation Research Unit (MiU), Advanced Institute of Innovative Technology (AIIT), Saitama University, Sakura, Saitama 338-8570, Japan.",
+          "Health Science and Technology Research Area, Strategic Research Center, Saitama University, Sakura, Saitama 338-8570, Japan."
+        ]
+      },
+      {
+        "full_name": "Nemoto, Naoto",
+        "short_name": "Nemoto N",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Science and Engineering, Saitama University, 255 Shimo-Okubo, Sakura, Saitama 338-8570, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Antibodies (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Antibodies (Basel)"
+    ],
+    "pub_date": "2026 Nov 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43081463",
+      "34227370",
+      "42272446",
+      "41026857",
+      "40610378",
+      "17033199",
+      "17988875",
+      "32214008",
+      "30119893",
+      "24938205",
+      "26678795",
+      "25474071",
+      "33808496",
+      "19377986",
+      "20689511",
+      "25735070",
+      "30196502",
+      "31888057",
+      "18007412",
+      "42475469",
+      "21127146",
+      "1741036",
+      "32154894",
+      "19589846",
+      "19159108",
+      "16550191",
+      "30933978",
+      "12696895",
+      "27873915",
+      "27043498",
+      "31357315",
+      "35171466",
+      "30357118",
+      "38810331",
+      "38044589",
+      "37314701",
+      "2549540",
+      "40329889",
+      "23912807",
+      "10846075",
+      "20565094",
+      "31881936",
+      "33655206",
+      "41995416",
+      "23971905",
+      "23924740",
+      "34714365",
+      "35628622",
+      "40050943",
+      "15994897",
+      "23523887",
+      "38149631",
+      "26457419",
+      "37206388",
+      "24380606",
+      "32200890",
+      "15713643",
+      "12954786",
+      "33378616",
+      "27057927",
+      "11157767",
+      "37759762",
+      "10669611",
+      "30411044",
+      "28513534",
+      "42939777",
+      "28367958",
+      "21413891",
+      "39879697",
+      "22536456",
+      "26136564",
+      "40864593",
+      "40469753",
+      "36139026",
+      "25144237",
+      "28606086",
+      "27715478",
+      "24245799",
+      "28718373",
+      "33654952",
+      "6771331",
+      "35765498",
+      "14967035",
+      "38748685",
+      "22021204",
+      "36657012",
+      "33035887",
+      "36146678",
+      "39373478",
+      "24736187",
+      "15039447",
+      "19450981",
+      "37405640",
+      "30520292",
+      "20138889",
+      "35949145",
+      "20705898",
+      "3295259",
+      "19046686",
+      "21120860"
+    ],
+    "review": [
+      "43081463",
+      "42272446",
+      "33808496",
+      "27873915",
+      "27043498",
+      "30357118",
+      "37206388",
+      "28513534",
+      "36139026"
+    ],
+    "pmc": [
+      "13797434"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=antib15060107",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43081463/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

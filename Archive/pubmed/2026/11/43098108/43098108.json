@@ -1,0 +1,289 @@
+{
+  "identity": {
+    "pmid": "43098108",
+    "doi": "10.1016/j.ecoenv.2026.121106",
+    "title": "MAPK1 signaling activation drives renal injury and dysfunction following subchronic BPP exposure in mice."
+  },
+  "content": {
+    "abstract": "Chronic exposure to environmental chemicals poses a significant risk to kidney health, yet the nephrotoxic effects and mechanisms of bisphenol P (BPP) especially under subchronic exposure conditions, remain unclear. This study investigated BPP-induced renal injury and its molecular mechanisms in male mice following two months of subchronic exposure. BPP exposure significantly decreased kidney index, elevated serum creatinine and blood urea nitrogen levels, and dose-dependently upregulated renal tubular injury biomarkers neutrophil gelatinase-associated lipocalin (Ngal, NGAL) and kidney injury molecule-1 (Kim-1, KIM-1), indicating renal dysfunction and tubular damage. Histopathological examination revealed progressive glomerular and tubular injury with marked inflammatory cell infiltration, accompanied by increased expression of tumor necrosis factor-alpha (Tnfalpha), interleukin-6 (Il6), and monocyte chemoattractant protein-1 (Mcp1). Integrated network toxicology and transcriptomic analysis identified 31 overlapping genes enriched in the mitogen‑activated protein kinase (MAPK) signaling pathway, among which Mapk1 (mitogen‑activated protein kinase 1) served as a core hub gene. Molecular docking confirmed direct binding between BPP and MAPK1 with a binding free energy of -9.0 kcal/mol. Western blot analysis showed that BPP dose-dependently increased MAPK1 phosphorylation without altering total MAPK1 protein levels. Furthermore, quantitative real‑time polymerase chain reaction (qPCR) analysis revealed that BPP disrupted renal repair capacity by downregulating pro-repair genes (Egr1; early growth response 1, Egf; epidermal growth factor). BPP also disturbed endoplasmic reticulum (ER) stress homeostasis, as evidenced by the downregulation of Atf6 (activating transcription factor 6) and Ire1alpha (inositol-requiring enzyme 1alpha), together with the upregulation of Grp78 (78 kDa glucose-regulated protein) and Chop (C/EBP homologous protein). In addition, BPP increased the expression of stress-associated genes including Atf2 (activating transcription factor 2) and Nab2 (NGFI-A binding protein 2). Collectively, subchronic BPP exposure induces nephrotoxicity through direct interaction with and hyperphosphorylation of MAPK1, leading to impaired renal repair and dysregulation of ER stress homeostasis. The MAPK1 signaling pathway represents a critical molecular mechanism underlying BPP-induced renal injury.",
+    "keywords": [
+      "Bisphenol P",
+      "MAPK1",
+      "Nephrotoxicity",
+      "Network toxicology",
+      "Transcriptomics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ma, Zijian",
+        "Lin, Zhipeng",
+        "Qin, Dingmei",
+        "Wang, Lei",
+        "Liu, Jiayu",
+        "Wu, Xiaoqing",
+        "Wang, Jian",
+        "Zhang, Shangrong",
+        "Zhang, Xing"
+      ],
+      "short_names": [
+        "Ma Z",
+        "Lin Z",
+        "Qin D",
+        "Wang L",
+        "Liu J",
+        "Wu X",
+        "Wang J",
+        "Zhang S",
+        "Zhang X"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China.",
+        "Fuyang Second People's Hospital, Fuyang, Anhui 236037, China. Electronic address: Wangjian0520@126.com.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China; Linquan Modern Agricultural Technology Cooperation and Extension Service Center, Anhui Agricultural University's Comprehensive Experimental Station in the Northwest of Anhui Province, Linquan, Anhui 236400, PR China. Electronic address: zhangshr@fynu.edu.cn.",
+        "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China. Electronic address: zhangxing@fynu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ma, Zijian",
+        "short_name": "Ma Z",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Zhipeng",
+        "short_name": "Lin Z",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Dingmei",
+        "short_name": "Qin D",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Lei",
+        "short_name": "Wang L",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Jiayu",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Xiaoqing",
+        "short_name": "Wu X",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jian",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Fuyang Second People's Hospital, Fuyang, Anhui 236037, China. Electronic address: Wangjian0520@126.com."
+        ]
+      },
+      {
+        "full_name": "Zhang, Shangrong",
+        "short_name": "Zhang S",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China; Linquan Modern Agricultural Technology Cooperation and Extension Service Center, Anhui Agricultural University's Comprehensive Experimental Station in the Northwest of Anhui Province, Linquan, Anhui 236400, PR China. Electronic address: zhangshr@fynu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xing",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "Anhui Province Key Laboratory of Embryo Development and Reproductive Regulation, Anhui Province Key Laboratory of Pollution Damage and Biological Control for Huaihe River Basin, Fuyang Normal University, Fuyang, Anhui 236037, China. Electronic address: zhangxing@fynu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Ecotoxicology and environmental safety"
+    ],
+    "journal_abbrev": [
+      "Ecotoxicol Environ Saf"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098108",
+      "39094650",
+      "43088740",
+      "43003695",
+      "42366128",
+      "34589395",
+      "42394490",
+      "23567086",
+      "40946514",
+      "37978868",
+      "41975310",
+      "37308195",
+      "42955301",
+      "36737765",
+      "38114149",
+      "41958127",
+      "27664441",
+      "36916341",
+      "42161877",
+      "42351813",
+      "29901626",
+      "41488110",
+      "40916281",
+      "21863214",
+      "37733875",
+      "42085803",
+      "41632251",
+      "42642199",
+      "42119881",
+      "41523312",
+      "42046059",
+      "42705025",
+      "40350915",
+      "35692206",
+      "36916337",
+      "29115386",
+      "23116894",
+      "42763293",
+      "24752500",
+      "42242331",
+      "40686143",
+      "37475075",
+      "21970770",
+      "40373990",
+      "42421348",
+      "41978439",
+      "31330229",
+      "26018731",
+      "41508079",
+      "42737981",
+      "39701770",
+      "33771661",
+      "23912714",
+      "41898304",
+      "34538494",
+      "33729131",
+      "34560123",
+      "41518705",
+      "30788935",
+      "42800628",
+      "42097338",
+      "42843001",
+      "38909496",
+      "38325526",
+      "36035360",
+      "41303615",
+      "41740333",
+      "29552625",
+      "41656809",
+      "33745733",
+      "35343850",
+      "42589242",
+      "41057888",
+      "41406895",
+      "32714044",
+      "42123378",
+      "41244813",
+      "31749592",
+      "40914085",
+      "42173417",
+      "35512472",
+      "41581473",
+      "41847139",
+      "39343197",
+      "31936679",
+      "42386134",
+      "41590251",
+      "40461289",
+      "23892647",
+      "37282927",
+      "41887697",
+      "31733571",
+      "31286669",
+      "41895505",
+      "23037953",
+      "39987517",
+      "39039342",
+      "39150724",
+      "23474308",
+      "28053613"
+    ],
+    "review": [
+      "43098108",
+      "34589395",
+      "23567086",
+      "21970770",
+      "41581473"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0147-6513(26)01436-3",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-OTUB1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-681",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

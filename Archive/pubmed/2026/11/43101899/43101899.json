@@ -1,0 +1,350 @@
+{
+  "identity": {
+    "pmid": "43101899",
+    "doi": "10.1111/acel.70863",
+    "title": "Piperlongumine Mitigates Doxorubicin-Induced Endothelial Senescence and Cardiovascular Aging."
+  },
+  "content": {
+    "abstract": "Doxorubicin (DOX)-induced cardiotoxicity is increasingly recognized as a progressive syndrome of accelerated cardiovascular aging, in which endothelial senescence serves as a key contributory driver. Because conventional cardioprotectants primarily target acute myocardial preservation, the underlying vascular pathology often remains unaddressed. Here, we investigated whether piperlongumine (PL) mitigates DOX-induced cardiovascular dysfunction by targeting endothelial redox homeostasis. In vivo, PL significantly attenuated DOX-induced left ventricular systolic dysfunction, rescued systemic exercise capacity, and robustly suppressed the premature senescence of cardiac and systemic vascular endothelial cells. In vitro, utilizing both human umbilical vein endothelial cells (HUVECs) and primary mouse aortic endothelial cells (MAECs), PL reduced oxidative stress, DNA damage, senescence-associated secretory phenotype (SASP) expression, and senescence markers, while restoring angiogenic function. Delayed-treatment models further demonstrated that PL attenuates established senescence-associated phenotypes in vitro and retains cardiovascular efficacy in vivo when administered within an early post-injury therapeutic window. By utilizing thermal proteome profiling (TPP) combined with CETSA, SPR, molecular docking, and site-directed mutagenesis, KEAP1 was identified as a direct target of PL. Mechanistically, PL bound non-covalently to the KEAP1 Kelch domain, with the Val418 residue proving critical for this specific interaction, thereby disrupting KEAP1-NRF2 binding, reducing NRF2 ubiquitination, and sustaining NRF2-dependent antioxidant signaling. Endothelial-specific Nrf2 deletion abolished the vascular and cardioprotective effects of PL. Importantly, in tumor-bearing mice, PL preserved DOX-induced tumor suppression while simultaneously alleviating cardiovascular injury. These findings characterize PL as a novel non-covalent disruptor of the KEAP1-NRF2 axis, linking endothelial protection to the mitigation of DOX-induced cardiovascular aging, and support its potential as a targeted cytoprotective strategy during anthracycline therapy.",
+    "keywords": [
+      "NRF2",
+      "doxorubicin",
+      "endothelial senescence",
+      "piperlongumine"
+    ],
+    "mesh_terms": [
+      "*Doxorubicin/adverse effects/pharmacology",
+      "Piperidones",
+      "Animals",
+      "Humans",
+      "*Dioxolanes/pharmacology/therapeutic use",
+      "*Cellular Senescence/drug effects",
+      "Mice",
+      "Human Umbilical Vein Endothelial Cells/drug effects",
+      "*Endothelial Cells/drug effects/metabolism",
+      "Oxidative Stress/drug effects",
+      "Mice, Inbred C57BL",
+      "*Aging/drug effects",
+      "Male",
+      "NF-E2-Related Factor 2/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ruan, Nan",
+        "Li, Yi",
+        "Kong, Deguang",
+        "Wei, Xiuxian",
+        "Jiang, Tao",
+        "Zhao, Menglin",
+        "Xu, Rong",
+        "Dai, Yue",
+        "Huang, Yi",
+        "Zhang, Cuntai",
+        "Luo, Pengcheng",
+        "Liu, Yu"
+      ],
+      "short_names": [
+        "Ruan N",
+        "Li Y",
+        "Kong D",
+        "Wei X",
+        "Jiang T",
+        "Zhao M",
+        "Xu R",
+        "Dai Y",
+        "Huang Y",
+        "Zhang C",
+        "Luo P",
+        "Liu Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5600-3548",
+        "ORCID: 0000-0002-4388-0496",
+        "ORCID: 0000-0002-2365-5646",
+        "ORCID: 0000-0003-2230-2854",
+        "ORCID: 0009-0002-5136-9388"
+      ],
+      "affiliations": [
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Breast and Thyroid Surgery, Renmin Hospital of Wuhan University, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+        "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ruan, Nan",
+        "short_name": "Ruan N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yi",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Kong, Deguang",
+        "short_name": "Kong D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Breast and Thyroid Surgery, Renmin Hospital of Wuhan University, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Xiuxian",
+        "short_name": "Wei X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Tao",
+        "short_name": "Jiang T",
+        "identifiers": [
+          "0000-0002-5600-3548"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Menglin",
+        "short_name": "Zhao M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Rong",
+        "short_name": "Xu R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Dai, Yue",
+        "short_name": "Dai Y",
+        "identifiers": [
+          "0000-0002-4388-0496"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Yi",
+        "short_name": "Huang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Cuntai",
+        "short_name": "Zhang C",
+        "identifiers": [
+          "0000-0002-2365-5646"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Pengcheng",
+        "short_name": "Luo P",
+        "identifiers": [
+          "0000-0003-2230-2854"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yu",
+        "short_name": "Liu Y",
+        "identifiers": [
+          "0009-0002-5136-9388"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China.",
+          "Key Laboratory of Vascular Aging, Ministry of Education, Tongji Hospital of Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Aging cell"
+    ],
+    "journal_abbrev": [
+      "Aging Cell"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43101899",
+      "42144546",
+      "42521003",
+      "41812974",
+      "42624448",
+      "42011586",
+      "41504438",
+      "40036855",
+      "42344921",
+      "42240758",
+      "41883153",
+      "42341456",
+      "40225574",
+      "41813816",
+      "41026856",
+      "40976052",
+      "41803446",
+      "38780001",
+      "42673932",
+      "39089415",
+      "42710791",
+      "41317349",
+      "41086673",
+      "42744257",
+      "40845957",
+      "31918264",
+      "41763140",
+      "41504494",
+      "40868998",
+      "41175577",
+      "32630570",
+      "36108374",
+      "41410033",
+      "42021544",
+      "41771771",
+      "40068294",
+      "41192228",
+      "39047881",
+      "33736642",
+      "34278476",
+      "38689095",
+      "31472244",
+      "36070662",
+      "42322814",
+      "39343182",
+      "29458045",
+      "42387999",
+      "41308937",
+      "29304479",
+      "42803853",
+      "31781322",
+      "42944783",
+      "42628753",
+      "39923835",
+      "32031966",
+      "38762209",
+      "42267563",
+      "42504915",
+      "40365306",
+      "43078769",
+      "42074274",
+      "40215822",
+      "42171941",
+      "41720006",
+      "42262974",
+      "42172707",
+      "41930814",
+      "40907726",
+      "42468675",
+      "37762315",
+      "40350043",
+      "36309811",
+      "37203350",
+      "42745677",
+      "39864603",
+      "29094331",
+      "41965682",
+      "33357780",
+      "41790377",
+      "32500386",
+      "42119953",
+      "30907059",
+      "33432550",
+      "37030624",
+      "41587514",
+      "31113469",
+      "38857187",
+      "38104880",
+      "33706097",
+      "42202394",
+      "32251672",
+      "42777783",
+      "38889865",
+      "42594752",
+      "43070246",
+      "41713218",
+      "41343751",
+      "40972970",
+      "41206451",
+      "35551917"
+    ],
+    "review": [
+      "43101899"
+    ],
+    "pmc": [
+      "13813029"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

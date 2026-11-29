@@ -1,0 +1,308 @@
+{
+  "identity": {
+    "pmid": "43096116",
+    "doi": "10.31083/JIN55213",
+    "title": "Rosmarinic Acid Targets Gamma-Radiation-Induced Cerebellar Oxidative Stress, Inflammation, and Apoptosis via Interplay Between Nrf2/HO-1 and NF-kappaB/NLRP3 Pathways: A Combined in Vivo and in Silico Study."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Radiotherapy (RT) is a crucial modality in the treatment of malignancies; however, its use may inadvertently cause cerebellar injury due to its neurotoxic effects. This study aimed to evaluate the radioprotective potential of rosmarinic acid (RA) against gamma radiation (GR)-induced cerebellar toxicity in experimental rats. METHODS: Forty rats were randomly divided into four groups: the control group, which received saline for 14 days; the RA group, which received RA orally at a dose of 120 mg/kg/day; the GR group, which was exposed to a single whole-body dose of 6 Gy; and the GR+RA group, which received 6 Gy of whole-body GR followed by RA administration at the same dose for 14 days. Cerebellar tissues underwent histopathological evaluation. Oxidative stress markers, including malondialdehyde (MDA), superoxide dismutase (SOD), catalase (CAT), and glutathione (GSH), were determined using their respective colorimetric and spectrophotometric assays. Enzyme-linked immunosorbent assay (ELISA) was used to quantify NLRP3, IL-1beta, IL-6, and IL-18. Immunohistochemistry (IHC) was performed to evaluate the expression of glial fibrillary acidic protein (GFAP), caspase-3, caspase-1, and tumor necrosis factor-alpha (TNF-alpha). Quantitative reverse transcription polymerase chain reaction (qRT-PCR) was performed to assess the gene expression of nuclear factor erythroid 2-related factor 2 (Nrf2), heme oxygenase-1 (HO-1), nuclear factor kappa-B (NF-kappaB), Bcl-2-associated X protein (Bax), and B-cell lymphoma 2 (Bcl-2). RESULTS: The findings revealed that RA conferred protection against GR-induced cerebellar injury by mitigating oxidative stress through upregulation of the Nrf2 pathway, which enhanced antioxidant levels and reduced lipid peroxidation. This effect was mechanistically supported by molecular docking showing RA's strong binding to Keap1, suggesting disruption of the Keap1-Nrf2 complex and subsequent Nrf2 nuclear translocation. In addition, RA diminished radiation-induced inflammation by suppressing the NF-kappaB signaling pathway, thereby decreasing pro-inflammatory cytokines (TNF-alpha, IL-1beta, and IL-6) and inhibiting the NLR family pyrin domain-containing 3 (NLRP3)/caspase-1 pyroptotic pathway (NLRP3, caspase-1, IL-1beta, and IL-18). The anti-inflammatory effect was further corroborated by RA's favorable binding to inhibitor of nuclear factor kappa-B kinase subunit beta (IKKbeta), indicating potential inhibition of NF-kappaB activation. Moreover, RA exhibited anti-apoptotic effects by downregulating caspase-3 and Bax while increasing Bcl-2 expression, resulting in substantial improvement in cerebellar histological architecture. The rotarod assessment confirmed that GR severely impaired motor equilibrium, whereas post-irradiation RA treatment markedly restored balance performance, indicating functional recovery that aligned with the observed histomorphological preservation. The anti-apoptotic activity was supported by molecular docking demonstrating robust binding of RA to caspase-3, suggesting a direct modulatory effect on the apoptotic cascade. CONCLUSIONS: These results underscore the therapeutic potential of RA in mitigating RT-induced cerebellar degeneration and emphasize the need for further research to translate these benefits into clinical oncology practice.",
+    "keywords": [
+      "apoptosis",
+      "cerebellum",
+      "inflammation",
+      "ionizing",
+      "oxidative stress",
+      "pyroptosis",
+      "radiation",
+      "rosmarinic acid"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Rosmarinic Acid",
+      "*Cinnamates/pharmacology/administration & dosage",
+      "*Oxidative Stress/drug effects/radiation effects",
+      "*Depsides/pharmacology/administration & dosage",
+      "*Apoptosis/drug effects/radiation effects",
+      "NF-kappa B/drug effects/metabolism",
+      "Rats",
+      "NF-E2-Related Factor 2/drug effects/metabolism",
+      "NLR Family, Pyrin Domain-Containing 3 Protein/metabolism/drug effects",
+      "Male",
+      "Signal Transduction/drug effects",
+      "*Cerebellum/drug effects/radiation effects/metabolism",
+      "*Gamma Rays/adverse effects",
+      "*Radiation-Protective Agents/pharmacology/administration & dosage",
+      "*Radiation Injuries, Experimental/metabolism/drug therapy",
+      "*Inflammation/metabolism/drug therapy",
+      "Heme Oxygenase (Decyclizing)/drug effects/metabolism",
+      "*Neuroprotective Agents/pharmacology/administration & dosage",
+      "Rats, Sprague-Dawley",
+      "*Antioxidants/pharmacology/administration & dosage"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Alzahrani, Ahmed",
+        "Taha, Medhat",
+        "Qusty, Naeem F",
+        "Bokhari, Bayan T",
+        "Baokbah, Tourki A S",
+        "Babateen, Omar",
+        "Albarakati, Alaa Jameel A",
+        "Alharthi, Turki M"
+      ],
+      "short_names": [
+        "Alzahrani A",
+        "Taha M",
+        "Qusty NF",
+        "Bokhari BT",
+        "Baokbah TAS",
+        "Babateen O",
+        "Albarakati AJA",
+        "Alharthi TM"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biochemistry, Al-Qunfudah Medical College, Umm Al-Qura University, 21955 Makkah, Saudi Arabia.",
+        "Department of Anatomy and Embryology, Faculty of Medicine, Mansoura University, 35516 Mansoura, Egypt.",
+        "Department of Anatomy, Al-Qunfudah Medical College, Umm Al-Qura University, 28821 Al-Qunfudhah, Saudi Arabia.",
+        "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia.",
+        "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia.",
+        "Department of Medical Emergency Services, College of Health Sciences-Al-Qunfudah, Umm Al-Qura University, 28821 Al-Qunfudah, Saudi Arabia.",
+        "Department of Physiology, Faculty of Medicine, Umm Al-Qura University, 21955 Makkah, Saudi Arabia.",
+        "Surgery Department, College of Medicine, Al-Qunfudah Branch, Umm Al-Qura University, 21955 Makkah, Saudi Arabia.",
+        "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Alzahrani, Ahmed",
+        "short_name": "Alzahrani A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, Al-Qunfudah Medical College, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Taha, Medhat",
+        "short_name": "Taha M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anatomy and Embryology, Faculty of Medicine, Mansoura University, 35516 Mansoura, Egypt.",
+          "Department of Anatomy, Al-Qunfudah Medical College, Umm Al-Qura University, 28821 Al-Qunfudhah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Qusty, Naeem F",
+        "short_name": "Qusty NF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Bokhari, Bayan T",
+        "short_name": "Bokhari BT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Baokbah, Tourki A S",
+        "short_name": "Baokbah TAS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Emergency Services, College of Health Sciences-Al-Qunfudah, Umm Al-Qura University, 28821 Al-Qunfudah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Babateen, Omar",
+        "short_name": "Babateen O",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physiology, Faculty of Medicine, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Albarakati, Alaa Jameel A",
+        "short_name": "Albarakati AJA",
+        "identifiers": [],
+        "affiliations": [
+          "Surgery Department, College of Medicine, Al-Qunfudah Branch, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alharthi, Turki M",
+        "short_name": "Alharthi TM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Laboratory Sciences, Faculty of Applied Medical Sciences, Umm Al-Qura University, 21955 Makkah, Saudi Arabia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of integrative neuroscience"
+    ],
+    "journal_abbrev": [
+      "J Integr Neurosci"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096116",
+      "42208177",
+      "41578131",
+      "42116251",
+      "26091790",
+      "42011616",
+      "42478942",
+      "38865040",
+      "42171830",
+      "40379079",
+      "33713981",
+      "37889426",
+      "38824834",
+      "24246655",
+      "40360040",
+      "39757276",
+      "38897041",
+      "40715307",
+      "42160819",
+      "36194984",
+      "36521549",
+      "42648209",
+      "42816721",
+      "41456526",
+      "40991174",
+      "40345558",
+      "32815255",
+      "42775776",
+      "37930390",
+      "37308195",
+      "41803446",
+      "40493075",
+      "38889644",
+      "40005451",
+      "40819554",
+      "41832722",
+      "41192695",
+      "40561755",
+      "33038355",
+      "28914791",
+      "41709639",
+      "28686978",
+      "39321097",
+      "35812134",
+      "40976093",
+      "42269422",
+      "35996208",
+      "40461229",
+      "41524777",
+      "28610608",
+      "42606650",
+      "39787653",
+      "40338445",
+      "42072638",
+      "41741731",
+      "41389630",
+      "42107193",
+      "42325070",
+      "33301917",
+      "37762315",
+      "39318027",
+      "43100093",
+      "41644788",
+      "38114218",
+      "41898702",
+      "41396268",
+      "42061022",
+      "42495849",
+      "40700832",
+      "41184651",
+      "41666660",
+      "41055815",
+      "39033661",
+      "34400143",
+      "35531720",
+      "34653663",
+      "39128305",
+      "39307685",
+      "39276459",
+      "37455138",
+      "37018977",
+      "41094539",
+      "37023956",
+      "40350907",
+      "33069805",
+      "40345103",
+      "41605328",
+      "42372682",
+      "41161265",
+      "32070920",
+      "42969988",
+      "41776082",
+      "41999431",
+      "40465003",
+      "42603481",
+      "37001385",
+      "39192685",
+      "41047055",
+      "32048261",
+      "39604018"
+    ],
+    "review": [
+      "43096116"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/antioxidants.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Antioxidants"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-BAX-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3312",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://www.imrpress.com/journal/JIN/25/11/10.31083/JIN55213",
+        "provider": "IMR Press",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

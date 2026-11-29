@@ -1,0 +1,344 @@
+{
+  "identity": {
+    "pmid": "43071873",
+    "doi": "10.1073/pnas.2621203123",
+    "title": "NSP1-SAMD9L interactions govern murine rotavirus host range restriction in vivo."
+  },
+  "content": {
+    "abstract": "Rotavirus replication, pathogenesis, and transmission are host-range restricted, yet the viral and host determinants remain poorly defined. Rotavirus nonstructural protein 1 (NSP1) is a multifunctional innate immune antagonist dispensable for replication in permissive cells. Here, using reverse genetics, neonatal mice, intestinal organoids, and comparative proteomics, we identify mouse SAMD9L as a critical host restriction factor selectively antagonized by murine rotavirus-encoded NSP1. An NSP1-deletion murine-like rotavirus produced progeny efficiently in cell lines but was highly attenuated in neonatal mice with no productive intestinal replication, fecal shedding, and diarrhea. Recombinant monoreassortant viruses carrying NSP1 genes from rhesus, bovine, or human rotavirus strains did not support murine intestinal infection, even in Stat1(-/-) pups, indicating an additional restriction mechanism beyond STAT1-dependent antiviral signaling. Comparative proteomics identified mouse SAMD9L as a specific interactor of murine NSP1, and NSP1 promoted SAMD9L degradation through a neddylation- and proteasome-dependent pathway. AlphaFold3 guided mutagenesis identified NSP1 residues S364/E366 and SAMD9L residues R455/L462 as functionally important for the NSP1-SAMD9L interaction. Mutations on either side disrupted NSP1-SAMD9L association and prevented SAMD9L degradation. Replication of murine rotaviruses carrying S364A or E366A mutations was undetectable in wild-type mice and was restored in Samd9l(-/-) mice. Combined deletion of Samd9l and Stat1 permitted replication of otherwise attenuated viruses carrying mismatched NSP1s and enabled fecal IgA seroconversion after a single oral inoculation of Rotarix. These findings identify SAMD9L as a physiologically relevant intestinal restriction factor in mice and show that murine NSP1 antagonism of mouse SAMD9L contributes to murine rotavirus host range restriction in vivo.",
+    "keywords": [
+      "SAMD9",
+      "host range restriction",
+      "intestine",
+      "rotavirus",
+      "virus-host interaction"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Viral Nonstructural Proteins/metabolism/genetics",
+      "*Rotavirus/genetics/physiology/pathogenicity",
+      "Mice",
+      "*Rotavirus Infections/virology/metabolism/genetics",
+      "*Host Specificity",
+      "Virus Replication",
+      "STAT1 Transcription Factor/genetics/metabolism",
+      "Humans",
+      "*Suppressor of Cytokine Signaling Proteins/metabolism/genetics",
+      "Mice, Knockout"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hou, Gaopeng",
+        "Ren, Mei",
+        "Ouyang, Wenhao O",
+        "Tan, Jiang",
+        "Liu, Constin",
+        "Zhu, Yinxing",
+        "Zeng, Qiru",
+        "Sun, Yidan",
+        "Wu, Nicholas C",
+        "Ding, Siyuan"
+      ],
+      "short_names": [
+        "Hou G",
+        "Ren M",
+        "Ouyang WO",
+        "Tan J",
+        "Liu C",
+        "Zhu Y",
+        "Zeng Q",
+        "Sun Y",
+        "Wu NC",
+        "Ding S"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4753-9743",
+        "ORCID: 0009-0006-1002-9714",
+        "ORCID: 0000-0002-6161-7819",
+        "ORCID: 0000-0002-3731-9950",
+        "ORCID: 0000-0002-9078-6697",
+        "ORCID: 0000-0002-5338-260X"
+      ],
+      "affiliations": [
+        "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Institute of Modern Biology, Department of Pediatrics, Nanjing Drum Tower Hospital, Nanjing University, Nanjing 210008, China. ROR: https://ror.org/01rxvg760",
+        "Institute of Modern Biology, Department of Pediatrics, Nanjing Drum Tower Hospital, Nanjing University, Nanjing 210008, China. ROR: https://ror.org/01rxvg760",
+        "Department of Biochemistry, University of Illinois Urbana-Champaign, Urbana, IL 61801. ROR: https://ror.org/047426m28",
+        "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268",
+        "Department of Biochemistry, University of Illinois Urbana-Champaign, Urbana, IL 61801. ROR: https://ror.org/047426m28",
+        "Carl R. Woese Institute for Genomic Biology, University of Illinois Urbana-Champaign, Urbana, IL 61801. ROR: https://ror.org/047426m28",
+        "Center for Biophysics and Quantitative Biology, University of Illinois Urbana-Champaign, Urbana, IL 61801. ROR: https://ror.org/047426m28",
+        "Department of Biomedical and Translational Sciences, Carle Illinois College of Medicine, University of Illinois Urbana-Champaign, Urbana, IL 61801. ROR: https://ror.org/047426m28",
+        "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110. ROR: https://ror.org/01yc7t268"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hou, Gaopeng",
+        "short_name": "Hou G",
+        "identifiers": [
+          "0000-0003-4753-9743"
+        ],
+        "affiliations": [
+          "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110.",
+          "Institute of Modern Biology, Department of Pediatrics, Nanjing Drum Tower Hospital, Nanjing University, Nanjing 210008, China."
+        ]
+      },
+      {
+        "full_name": "Ren, Mei",
+        "short_name": "Ren M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Modern Biology, Department of Pediatrics, Nanjing Drum Tower Hospital, Nanjing University, Nanjing 210008, China."
+        ]
+      },
+      {
+        "full_name": "Ouyang, Wenhao O",
+        "short_name": "Ouyang WO",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Illinois Urbana-Champaign, Urbana, IL 61801."
+        ]
+      },
+      {
+        "full_name": "Tan, Jiang",
+        "short_name": "Tan J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      },
+      {
+        "full_name": "Liu, Constin",
+        "short_name": "Liu C",
+        "identifiers": [
+          "0009-0006-1002-9714"
+        ],
+        "affiliations": [
+          "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      },
+      {
+        "full_name": "Zhu, Yinxing",
+        "short_name": "Zhu Y",
+        "identifiers": [
+          "0000-0002-6161-7819"
+        ],
+        "affiliations": [
+          "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      },
+      {
+        "full_name": "Zeng, Qiru",
+        "short_name": "Zeng Q",
+        "identifiers": [
+          "0000-0002-3731-9950"
+        ],
+        "affiliations": [
+          "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      },
+      {
+        "full_name": "Sun, Yidan",
+        "short_name": "Sun Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      },
+      {
+        "full_name": "Wu, Nicholas C",
+        "short_name": "Wu NC",
+        "identifiers": [
+          "0000-0002-9078-6697"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Illinois Urbana-Champaign, Urbana, IL 61801.",
+          "Carl R. Woese Institute for Genomic Biology, University of Illinois Urbana-Champaign, Urbana, IL 61801.",
+          "Center for Biophysics and Quantitative Biology, University of Illinois Urbana-Champaign, Urbana, IL 61801.",
+          "Department of Biomedical and Translational Sciences, Carle Illinois College of Medicine, University of Illinois Urbana-Champaign, Urbana, IL 61801."
+        ]
+      },
+      {
+        "full_name": "Ding, Siyuan",
+        "short_name": "Ding S",
+        "identifiers": [
+          "0000-0002-5338-260X"
+        ],
+        "affiliations": [
+          "Department of Molecular Microbiology, Washington University School of Medicine, St. Louis, MO 63110."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 17:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43071873",
+      "34903043",
+      "19420080",
+      "35862708",
+      "21191030",
+      "23698306",
+      "19656876",
+      "31645445",
+      "31597761",
+      "39348381",
+      "9614866",
+      "38793648",
+      "25626907",
+      "29447249",
+      "9499095",
+      "31896593",
+      "24131713",
+      "41222233",
+      "29070687",
+      "15741273",
+      "36413023",
+      "30918078",
+      "32051268",
+      "21177809",
+      "28851847",
+      "31375572",
+      "19180189",
+      "37905816",
+      "26446608",
+      "23576507",
+      "31619556",
+      "27009959",
+      "32847859",
+      "27099313",
+      "22152002",
+      "39332165",
+      "28794037",
+      "24599996",
+      "11160712",
+      "36602365",
+      "36000839",
+      "27706223",
+      "12186937",
+      "23188796",
+      "23990993",
+      "25589656",
+      "10769066",
+      "42234532",
+      "39066309",
+      "42604562",
+      "35967392",
+      "8386262",
+      "36598201",
+      "24429363",
+      "32759316",
+      "41359666",
+      "38651898",
+      "17696607",
+      "30460894",
+      "28890396",
+      "30111568",
+      "29311575",
+      "12716489",
+      "25701827",
+      "19244315",
+      "34668777",
+      "24643253",
+      "27459372",
+      "16051301",
+      "23303713",
+      "9557647",
+      "31350335",
+      "23824805",
+      "35938871",
+      "35107369",
+      "35285683",
+      "10516037",
+      "39727412",
+      "7966566",
+      "39823322",
+      "26242627",
+      "17301153",
+      "17554041",
+      "33250174",
+      "16773237",
+      "27128797",
+      "22761392",
+      "10466806",
+      "33807175",
+      "32461314",
+      "32731335",
+      "30209174",
+      "38395305",
+      "19694545",
+      "39494903",
+      "36894052",
+      "11855628",
+      "28650973",
+      "25724417",
+      "28698274"
+    ],
+    "review": [
+      "43071873",
+      "27009959",
+      "19694545"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2621203123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/rotavirusinfections.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Rotavirus Infections"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-STAT1-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1178",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

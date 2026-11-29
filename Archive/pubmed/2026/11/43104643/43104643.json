@@ -1,0 +1,269 @@
+{
+  "identity": {
+    "pmid": "43104643",
+    "doi": "10.1155/bmri/6511607",
+    "title": "Spinach-Derived Chlorophyll-Containing Aqueous Extract Attenuates Experimental Colitis: In Vivo Protective and Therapeutic Effects With Molecular Docking Insights."
+  },
+  "content": {
+    "abstract": "Inflammatory bowel disease (IBD) is a chronic condition of the gastrointestinal tract characterized by sustained inflammation, oxidative stress, and tissue damage. Chlorophyll is a natural green pigment found in plants with reported antioxidant and anti-inflammatory properties. This study is aimed at evaluating both the preventive and therapeutic effects of a spinach-derived chlorophyll-containing aqueous extract on colitis in rats, supported by molecular docking of key inflammatory targets, including COX-2, NF-kappaB, and TNF-alpha. Experimental colitis was induced by intrarectal administration of 2 mL of 4% acetic acid. The spinach-derived chlorophyll-containing aqueous extract was administered intraperitoneally once daily for seven consecutive days at a body-weight-adjusted dose of 27.26 mg/kg body weight, corresponding to a concentration of 27.26 mg/mL (1 mL/kg). Measured outcomes included body weight, colon length, macroscopic damage, organ indices (liver, kidney, spleen, and colon), hematological parameters, and biochemical markers. Molecular docking was conducted to evaluate the binding interactions of chlorophyll and mesalazine with COX-2, NF-kappaB, and TNF-alpha. Colitis induction resulted in colon shortening (approximately 40%-50%), weight loss, hepatomegaly, and splenomegaly. Treatment with the spinach-derived chlorophyll-containing aqueous extract improved colon morphology and body weight, partially restoring colon length (approximately 30%-50%), and normalized organ indices. It further reduced leukocytosis, neutrophil infiltration, and thrombocytosis, while improving lymphocyte and red blood cell (RBC) indices. Hepatic transaminases and renal biomarkers also showed numerical reductions following treatment. Docking analysis demonstrated favorable binding interactions of chlorophyll with all targets, particularly COX-2 (-9.40 kcal/mol), together with strong binding to NF-kappaB (-7.80 kcal/mol) and moderate affinity for TNF-alpha (-6.80 kcal/mol). These computational findings suggest potential interactions of chlorophyll with key inflammatory targets; however, the proposed molecular mechanisms require further experimental validation. Overall, the spinach-derived crude chlorophyll-containing aqueous extract demonstrated protective effects against experimental colitis and may represent a promising therapeutic candidate for IBD.",
+    "keywords": [
+      "anti-inflammatory agents",
+      "chlorophyll",
+      "experimental colitis",
+      "inflammatory bowel diseases",
+      "molecular docking simulation",
+      "organ protection"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Molecular Docking Simulation",
+      "*Spinacia oleracea/chemistry",
+      "*Plant Extracts/pharmacology/chemistry",
+      "*Colitis/drug therapy/pathology/chemically induced/metabolism",
+      "Rats",
+      "*Chlorophyll/pharmacology/chemistry",
+      "Male",
+      "NF-kappa B/metabolism",
+      "Tumor Necrosis Factor-alpha/metabolism",
+      "Cyclooxygenase 2/metabolism",
+      "Disease Models, Animal",
+      "Anti-Inflammatory Agents/pharmacology",
+      "Colon/pathology/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Darwich, Nourhane A",
+        "Al Merai, Wafaa",
+        "Al Hout, Alaa",
+        "El Hajj, Mouhanad",
+        "El-Sayed, Ahmed F",
+        "Khalil, Mahmoud I"
+      ],
+      "short_names": [
+        "Darwich NA",
+        "Al Merai W",
+        "Al Hout A",
+        "El Hajj M",
+        "El-Sayed AF",
+        "Khalil MI"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-9685-8416",
+        "ORCID: 0009-0008-9654-426X",
+        "ORCID: 0009-0000-7066-8530",
+        "ORCID: 0009-0002-4900-7978",
+        "ORCID: 0000-0002-5312-4870",
+        "ORCID: 0000-0001-7629-4357"
+      ],
+      "affiliations": [
+        "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+        "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+        "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+        "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+        "Microbial Genetics Department, Biotechnology Research Institute, National Research Centre, Giza, Egypt, nrc.sci.eg.",
+        "Egypt Center for Research and Regenerative Medicine (ECRRM), Cairo, Egypt.",
+        "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+        "Molecular Biology Unit, Department of Zoology, Faculty of Science, Alexandria University, Alexandria, Egypt, alexu.edu.eg."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Darwich, Nourhane A",
+        "short_name": "Darwich NA",
+        "identifiers": [
+          "0009-0006-9685-8416"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb."
+        ]
+      },
+      {
+        "full_name": "Al Merai, Wafaa",
+        "short_name": "Al Merai W",
+        "identifiers": [
+          "0009-0008-9654-426X"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb."
+        ]
+      },
+      {
+        "full_name": "Al Hout, Alaa",
+        "short_name": "Al Hout A",
+        "identifiers": [
+          "0009-0000-7066-8530"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb."
+        ]
+      },
+      {
+        "full_name": "El Hajj, Mouhanad",
+        "short_name": "El Hajj M",
+        "identifiers": [
+          "0009-0002-4900-7978"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb."
+        ]
+      },
+      {
+        "full_name": "El-Sayed, Ahmed F",
+        "short_name": "El-Sayed AF",
+        "identifiers": [
+          "0000-0002-5312-4870"
+        ],
+        "affiliations": [
+          "Microbial Genetics Department, Biotechnology Research Institute, National Research Centre, Giza, Egypt, nrc.sci.eg.",
+          "Egypt Center for Research and Regenerative Medicine (ECRRM), Cairo, Egypt."
+        ]
+      },
+      {
+        "full_name": "Khalil, Mahmoud I",
+        "short_name": "Khalil MI",
+        "identifiers": [
+          "0000-0001-7629-4357"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut, Lebanon, bau.edu.lb.",
+          "Molecular Biology Unit, Department of Zoology, Faculty of Science, Alexandria University, Alexandria, Egypt, alexu.edu.eg."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BioMed research international"
+    ],
+    "journal_abbrev": [
+      "Biomed Res Int"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104643",
+      "42918464",
+      "42119868",
+      "40049341",
+      "42302947",
+      "37936449",
+      "38801913",
+      "39929400",
+      "36195303",
+      "40943092",
+      "38923108",
+      "42263917",
+      "28337639",
+      "25491246",
+      "22475725",
+      "42635914",
+      "40651433",
+      "36806346",
+      "41368736",
+      "41646959",
+      "42570804",
+      "41730401",
+      "41860738",
+      "41720014",
+      "40330488",
+      "40199409",
+      "32525764",
+      "40324702",
+      "31614204",
+      "20954278",
+      "36796743",
+      "37213402",
+      "41486523",
+      "16474422",
+      "40549321",
+      "40775123",
+      "42314811",
+      "40320895",
+      "39255739",
+      "39757276",
+      "40328912",
+      "31644942",
+      "42477744",
+      "31923541",
+      "42612389",
+      "22677088",
+      "27349640",
+      "42140532",
+      "38243362",
+      "33359865",
+      "27184642",
+      "32155506",
+      "33974900",
+      "40036995",
+      "32996043",
+      "42678301",
+      "29439531",
+      "39128305",
+      "26947454",
+      "41465478",
+      "41456222",
+      "22416650",
+      "33301917",
+      "37480965",
+      "33091486",
+      "23164762",
+      "40339622",
+      "40962152",
+      "24637249",
+      "42542265",
+      "39978274",
+      "27125760",
+      "26718746",
+      "28958181",
+      "41534756",
+      "25386079",
+      "41534753",
+      "40419207",
+      "25287291",
+      "28992661",
+      "40389087",
+      "33422953",
+      "29907915",
+      "41024662",
+      "31499267",
+      "27282663",
+      "42653660",
+      "41005055",
+      "40525623",
+      "40332704",
+      "26434698",
+      "38816915",
+      "24269623",
+      "40752598",
+      "40953772",
+      "30878874",
+      "22891614",
+      "27286916",
+      "35104576",
+      "33999335"
+    ],
+    "review": [
+      "43104643"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

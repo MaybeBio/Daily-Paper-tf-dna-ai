@@ -1,0 +1,341 @@
+{
+  "identity": {
+    "pmid": "43082066",
+    "doi": "10.1021/acs.jafc.6c07122",
+    "title": "CsbHLH24 and CsMYB59 Influence Terpenoid Biosynthesis in Tea (Camellia sinensis) by Regulating CsTPS Gene Expression."
+  },
+  "content": {
+    "abstract": "Volatile terpenoids are important components for tea aroma quality. The molecular mechanism for volatile terpenoid production in tea plants is unknown. In this study, CsbHLH24 and CsMYB59 from Camellia sinensis were functionally characterized. CsbHLH24 was predominantly expressed in tea variety \"Zhenfeng Yesheng tea\" (ZFYS) and highly correlated with the volatile terpene content and CsTPSs expression. The protein-protein interaction network, molecular docking, yeast two-hybrid assay, and bimolecular fluorescence complementation demonstrated that CsMYB59 directly interacted with CsbHLH24. DNA affinity purification sequencing revealed the cotarget genes of CsbHLH24/CsMYB59 proteins. CsbHLH24 and CsMYB59 were synchronously expressed with CsTPS01 and CsTPS15 and activated their expression. Transient silencing and overexpression of CsbHLH24 and CsMYB59 demonstrated their transcriptional regulatory functions on CsTPS01-CsTPS15 genes and floral terpenoids. These results suggest that the MYB-bHLH complex plays a role in the regulation of CsTPSs, thereby providing a theoretical basis for the terpenoid metabolism regulation and modification.",
+    "keywords": [
+      "Camellia sinensis",
+      "MYB-bHLH complex",
+      "gene function",
+      "terpenoid synthase",
+      "transcriptional factor"
+    ],
+    "mesh_terms": [
+      "*Camellia sinensis/genetics/metabolism/enzymology/chemistry",
+      "*Plant Proteins/genetics/metabolism/chemistry",
+      "*Terpenes/metabolism",
+      "*Gene Expression Regulation, Plant",
+      "*Transcription Factors/metabolism/genetics/chemistry",
+      "*Alkyl and Aryl Transferases/genetics/metabolism",
+      "Molecular Docking Simulation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mu, Xingyu",
+        "Wang, Shiying",
+        "Wei, Junchi",
+        "Zhang, Sicheng",
+        "Long, Xingyu",
+        "Zhang, Jing",
+        "Liu, Xiaobo",
+        "Chen, Taolin",
+        "Xu, Wei",
+        "Wen, Beibei",
+        "Li, Meifeng",
+        "Liu, Jianjun"
+      ],
+      "short_names": [
+        "Mu X",
+        "Wang S",
+        "Wei J",
+        "Zhang S",
+        "Long X",
+        "Zhang J",
+        "Liu X",
+        "Chen T",
+        "Xu W",
+        "Wen B",
+        "Li M",
+        "Liu J"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5808-5404"
+      ],
+      "affiliations": [
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+        "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+        "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+        "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+        "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+        "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China.",
+        "College of Tea Science, Guizhou University, Guiyang550025, China.",
+        "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+        "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+        "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mu, Xingyu",
+        "short_name": "Mu X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shiying",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Junchi",
+        "short_name": "Wei J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Sicheng",
+        "short_name": "Zhang S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Long, Xingyu",
+        "short_name": "Long X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jing",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiaobo",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Taolin",
+        "short_name": "Chen T",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China.",
+          "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+          "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Wei",
+        "short_name": "Xu W",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China.",
+          "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China."
+        ]
+      },
+      {
+        "full_name": "Wen, Beibei",
+        "short_name": "Wen B",
+        "identifiers": [
+          "0000-0001-5808-5404"
+        ],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China.",
+          "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+          "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+          "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China."
+        ]
+      },
+      {
+        "full_name": "Li, Meifeng",
+        "short_name": "Li M",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China.",
+          "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+          "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+          "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Jianjun",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Tea Science, Guizhou University, Guiyang550025, China.",
+          "Guizhou Techonicial Innovation Center of Tea Refining and Deep Processing, Guiyang550025, China.",
+          "Key Laboratory of Safety and Quality for Tea and Tea Products, Administration for Market Regulation of Guizhou Province, Guiyang550025, China.",
+          "Qiannan Fermented Tea R&D and Quality Control Technology Innovation Center, Duyun558000, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of agricultural and food chemistry"
+    ],
+    "journal_abbrev": [
+      "J Agric Food Chem"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43082066",
+      "39849697",
+      "37108101",
+      "30400742",
+      "31969641",
+      "28963730",
+      "32841021",
+      "31963919",
+      "40639381",
+      "35613521",
+      "26420557",
+      "41178570",
+      "42475451",
+      "41983775",
+      "29882778",
+      "31899636",
+      "33481572",
+      "34804087",
+      "41308185",
+      "30458720",
+      "41705414",
+      "40460040",
+      "30688075",
+      "41595513",
+      "33288026",
+      "26220550",
+      "41325852",
+      "40168132",
+      "27581206",
+      "35277905",
+      "31779914",
+      "42834232",
+      "40020600",
+      "41277777",
+      "28236273",
+      "38714547",
+      "40795236",
+      "30357845",
+      "42716154",
+      "40387252",
+      "32771159",
+      "33819564",
+      "29914362",
+      "40902356",
+      "32858427",
+      "42159751",
+      "39550628",
+      "41742034",
+      "38652774",
+      "30933485",
+      "37648117",
+      "30400863",
+      "31272035",
+      "42235060",
+      "41104800",
+      "39700914",
+      "36791953",
+      "39932489",
+      "29576074",
+      "42015046",
+      "39987619",
+      "34052884",
+      "36012559",
+      "38677697",
+      "42184617",
+      "30717241",
+      "39207906",
+      "26637949",
+      "41933466",
+      "39756759",
+      "42169425",
+      "41123551",
+      "40769567",
+      "31957431",
+      "42213083",
+      "28825226",
+      "41539601",
+      "34996959",
+      "34681609",
+      "29726968",
+      "42385789",
+      "31533323",
+      "40216111",
+      "40033647",
+      "39570713",
+      "39859318",
+      "37162381",
+      "38861179",
+      "41456783",
+      "31693357",
+      "30593000",
+      "30238224",
+      "26686283",
+      "32829629",
+      "40880200",
+      "31853722",
+      "42837979",
+      "43021085",
+      "40997134",
+      "30067831"
+    ],
+    "review": [
+      "43082066",
+      "37108101"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jafcau/article-lookup/doi/10.1021/acs.jafc.6c07122",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

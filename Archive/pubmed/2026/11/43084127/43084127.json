@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "pmid": "43084127",
+    "doi": "10.1007/s00894-026-07072-0",
+    "title": "Computational discovery of potential HPV E6 and E7 binders from Lissachatina fulica slime for oral squamous cell carcinoma therapeutics."
+  },
+  "content": {
+    "abstract": "CONTEXT: High-risk human papillomavirus (HPV)-associated oral squamous cell carcinoma (OSCC) is primarily driven by the viral oncoproteins E6 and E7 which promote malignant progression through inactivation of the tumour suppressors p53 and retinoblastoma protein. This study investigated 26 bioactive metabolites from the slime of Lissachatina fulica as computationally predicted binders of HPV16 E6 and E7 proteins. Among identified metabolites, the drug-likeness, pharmacokinetic, toxicity profiles were further evaluated along with two reference compounds Curcumene and Melphalan. Nineteen compounds satisfied the screening criteria were subjected to molecular docking against HPV16 E6 and E7 proteins. The highest-ranking complexes were further evaluated by molecular dynamics simulations. Phenol, 2,4-bis(1,1-dimethylethyl)- formed the most stable complex with HPV16 E6 whereas (16R,17S)-10,10,16,17-tetramethyl-6-phenyl- and calophyllolide exhibited the greatest stability with HPV16 E7 highlighting L. fulica slime as a putative source of candidate molecules for further experimental investigation against HPV-associated OSCC. METHODS: Twenty-six metabolites identified from L. fulica slime were screened for drug-likeness, pharmacokinetic and toxicity properties using SwissADME and ProTox-3.0. Nineteen compounds satisfying the screening criteria were docked against HPV16 proteins using AutoDock Vina with Curcumene and Melphalan as reference compounds. The highest-ranked protein-ligand complexes were subjected to 500 ns extended molecular dynamics simulations using the GROMACS package with the CHARMM27 force field. Trajectory analyses included root mean square deviation (RMSD), root mean square fluctuation (RMSF), radius of gyration (Rg), solvent-accessible surface area (SASA), and hydrogen-bond analysis.",
+    "keywords": [
+      "Lissachatina fulica",
+      "E6-E7 oncoproteins",
+      "HPV-driven oral squamous cell carcinoma",
+      "In silico docking",
+      "Simulation"
+    ],
+    "mesh_terms": [
+      "*Oncogene Proteins, Viral/metabolism/chemistry",
+      "*Carcinoma, Squamous Cell/drug therapy/virology",
+      "Humans",
+      "*Papillomavirus E7 Proteins/metabolism/chemistry",
+      "Molecular Dynamics Simulation",
+      "Molecular Docking Simulation",
+      "*Mouth Neoplasms/drug therapy/virology",
+      "*Repressor Proteins/metabolism/chemistry",
+      "Snails"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shanid, K T",
+        "Anju, M",
+        "Kumar, Ravindra"
+      ],
+      "short_names": [
+        "Shanid KT",
+        "Anju M",
+        "Kumar R"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India.",
+        "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India.",
+        "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India. ravindra@nitc.ac.in."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shanid, K T",
+        "short_name": "Shanid KT",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India."
+        ]
+      },
+      {
+        "full_name": "Anju, M",
+        "short_name": "Anju M",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India."
+        ]
+      },
+      {
+        "full_name": "Kumar, Ravindra",
+        "short_name": "Kumar R",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Lab, Department of Bioscience and Engineering, National Institute of Technology Calicut, Kozhikode, Kerala, 673601, India. ravindra@nitc.ac.in."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular modeling"
+    ],
+    "journal_abbrev": [
+      "J Mol Model"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084127",
+      "39060289",
+      "42804025",
+      "41144400",
+      "33332365",
+      "40313056",
+      "42626072",
+      "34217322",
+      "22662279",
+      "42378452",
+      "30619353",
+      "30059164",
+      "27489353",
+      "21813705",
+      "14960236",
+      "41160910",
+      "41910269",
+      "24320099",
+      "34098875",
+      "28422732",
+      "31071126",
+      "35421154",
+      "34072187",
+      "41507992",
+      "36896907",
+      "19276448",
+      "28049151",
+      "40480729",
+      "42747587",
+      "39411320",
+      "25691589",
+      "15340565",
+      "34517865",
+      "39709561",
+      "32721084",
+      "28786561",
+      "31830929",
+      "35089069",
+      "26497405",
+      "37549730",
+      "30445982",
+      "30728257",
+      "20215420",
+      "23406730",
+      "41088306",
+      "15240783",
+      "39572025",
+      "40829900",
+      "42384270",
+      "27457222",
+      "27296171",
+      "32759322",
+      "40398100",
+      "38679464",
+      "36016386",
+      "41045314",
+      "39039663",
+      "41392379",
+      "29943809",
+      "16513324",
+      "23708675",
+      "30381489",
+      "33468698",
+      "23638950",
+      "36342298",
+      "19795456",
+      "37108333",
+      "22991304",
+      "21908553",
+      "40316604",
+      "25990808",
+      "36929094",
+      "27349249",
+      "26400278",
+      "32214362",
+      "21205295",
+      "26191191",
+      "36333293",
+      "10709102",
+      "25585068",
+      "25633640",
+      "37516391",
+      "24148080",
+      "42208837",
+      "27538837",
+      "26989832",
+      "37837442",
+      "23628416",
+      "9054890",
+      "33485370",
+      "20499310",
+      "27206495",
+      "18060502",
+      "19787251",
+      "42298561",
+      "21680517",
+      "29322839",
+      "32488868",
+      "28389098",
+      "17440114"
+    ],
+    "review": [
+      "43084127",
+      "36929094"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/oralcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Oral Cancer"
+      },
+      {
+        "url": "https://dx.doi.org/10.1007/s00894-026-07072-0",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

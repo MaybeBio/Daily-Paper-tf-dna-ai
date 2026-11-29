@@ -1,0 +1,298 @@
+{
+  "identity": {
+    "pmid": "43076036",
+    "doi": "10.1093/jxb/erag592",
+    "title": "Deep learning inference of plant GRNs at single-cell level: from cis-elements to spatially programmable promoters."
+  },
+  "content": {
+    "abstract": "Plant regulatory logic emerges from the interaction of cis-regulatory elements, chromatin state, transcription factors, cell identity, and microenvironmental context. This review synthesizes how single-cell and single-nucleus genomics, spatial omics, deep learning, and perturbation frameworks are converging to resolve that logic in plants. We discuss chromatin-first and sequence-informed strategies for discovering candidate cis-regulatory elements, compare major approaches for inferring single-cell gene regulatory networks, and evaluate the promise and limitations of interpretable deep learning and foundation models in data-limited plant systems. We then examine how spatial biology reconnects regulatory inference to tissue geometry, signaling context, and microenvironmental structure, and how perturbation platforms, reporter assays, CRISPRa/i, and programmable promoter engineering can be used to functionally test regulatory predictions. Together, these developments support a transition from descriptive atlases toward iterative design-test-learn frameworks in which candidate elements, networks, and perturbations can be prioritized, validated, and refined across molecular, cellular, and tissue scales.",
+    "keywords": [
+      "cis-regulatory elements",
+      "deep learning",
+      "gene regulatory networks",
+      "perturbation screens",
+      "plant genomics",
+      "programmable promoters",
+      "single-cell omics",
+      "spatial biology"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tan, Zhengzhi",
+        "Wang, Yiqing",
+        "Welsh, Benjamin",
+        "Phukan, Ujjal J",
+        "Jones, Daniel S",
+        "Verma, Deepanshu",
+        "Mukhtar, M Shahid"
+      ],
+      "short_names": [
+        "Tan Z",
+        "Wang Y",
+        "Welsh B",
+        "Phukan UJ",
+        "Jones DS",
+        "Verma D",
+        "Mukhtar MS"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0904-5470",
+        "ORCID: 0000-0002-1104-6931"
+      ],
+      "affiliations": [
+        "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Biological Sciences, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Biological Sciences, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Mathematical and Statistical Sciences, College of Science, Clemson University, Clemson, SC 29634, USA.",
+        "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tan, Zhengzhi",
+        "short_name": "Tan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Wang, Yiqing",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Welsh, Benjamin",
+        "short_name": "Welsh B",
+        "identifiers": [],
+        "affiliations": [
+          "Biological Sciences, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Phukan, Ujjal J",
+        "short_name": "Phukan UJ",
+        "identifiers": [],
+        "affiliations": [
+          "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Jones, Daniel S",
+        "short_name": "Jones DS",
+        "identifiers": [],
+        "affiliations": [
+          "Biological Sciences, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Verma, Deepanshu",
+        "short_name": "Verma D",
+        "identifiers": [
+          "0000-0002-0904-5470"
+        ],
+        "affiliations": [
+          "Mathematical and Statistical Sciences, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      },
+      {
+        "full_name": "Mukhtar, M Shahid",
+        "short_name": "Mukhtar MS",
+        "identifiers": [
+          "0000-0002-1104-6931"
+        ],
+        "affiliations": [
+          "Genetics and Biochemistry, College of Science, Clemson University, Clemson, SC 29634, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of experimental botany"
+    ],
+    "journal_abbrev": [
+      "J Exp Bot"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076036",
+      "42475469",
+      "42974393",
+      "37788349",
+      "41768065",
+      "42884061",
+      "42739369",
+      "42708417",
+      "42525561",
+      "42482180",
+      "42734741",
+      "42127490",
+      "38980373",
+      "41984780",
+      "41465249",
+      "39207727",
+      "37365273",
+      "42801135",
+      "34390932",
+      "39541907",
+      "41554183",
+      "42824471",
+      "42928020",
+      "42772476",
+      "42013480",
+      "41376168",
+      "37085776",
+      "35062026",
+      "40633682",
+      "34898596",
+      "41317402",
+      "38721585",
+      "43049206",
+      "41067887",
+      "40251476",
+      "36147664",
+      "42588840",
+      "30458000",
+      "41971552",
+      "42405209",
+      "42411279",
+      "38338756",
+      "37577525",
+      "41093852",
+      "38950180",
+      "29855387",
+      "42099283",
+      "42801027",
+      "40037709",
+      "29769331",
+      "19717332",
+      "41826830",
+      "40094454",
+      "41043336",
+      "42234579",
+      "42946844",
+      "42327793",
+      "41146276",
+      "39030497",
+      "41288963",
+      "30661741",
+      "42747189",
+      "39137088",
+      "31053165",
+      "42026468",
+      "39904740",
+      "42560939",
+      "24467902",
+      "42796831",
+      "42243114",
+      "40062616",
+      "42818030",
+      "42074532",
+      "37463216",
+      "34650237",
+      "40662821",
+      "33874910",
+      "43060182",
+      "41588477",
+      "39679439",
+      "42059479",
+      "42653123",
+      "40708222",
+      "42922884",
+      "41421305",
+      "41862973",
+      "42397051",
+      "38653489",
+      "40950234",
+      "38182825",
+      "25303887",
+      "40398874",
+      "42523385",
+      "42792548",
+      "37034577",
+      "42225598",
+      "34986805",
+      "27557757",
+      "41898404",
+      "42430021"
+    ],
+    "review": [
+      "43076036",
+      "42974393",
+      "41768065",
+      "42884061",
+      "42739369",
+      "42708417",
+      "42525561",
+      "42734741",
+      "42127490",
+      "41465249",
+      "39207727",
+      "37365273",
+      "42801135",
+      "34390932",
+      "41554183",
+      "42824471",
+      "42772476",
+      "42013480",
+      "41376168",
+      "38721585",
+      "43049206",
+      "36147664",
+      "42588840",
+      "41971552",
+      "42405209",
+      "38338756",
+      "19717332",
+      "42946844",
+      "42327793",
+      "41146276",
+      "42747189",
+      "39137088",
+      "24467902",
+      "42796831",
+      "42074532",
+      "42653123",
+      "41421305",
+      "41862973",
+      "40398874",
+      "42792548"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/jxb/article-lookup/doi/10.1093/jxb/erag592",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

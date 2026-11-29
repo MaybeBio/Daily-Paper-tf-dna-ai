@@ -1,0 +1,371 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.24.768426",
+  "title": "Sugar Matters: How Protein Glycosylation Shapes Ligand Binding",
+  "doi": "10.64898/2026.11.24.768426",
+  "abstract": "Altered protein glycosylation accompanies many diseases and can influence drug binding, yet the contributions of specific glycan features remain difficult to resolve within heterogeneous glycoprotein populations. Here, we combined sequential enzymatic glycan remodeling, composition-resolved variable-temperature native mass spectrometry (vT-nMS), complementary glycosylation analyses, and molecular modelling to investigate warfarin binding to the F1 and S variants of human α1-acid glycoprotein (AGP). Measured affinities spanned more than an order of magnitude across the glycan compositions and remodeled samples examined. Core α1–6 fucosylation favored binding by both variants and shifted the thermodynamics toward less favorable enthalpy and more favorable entropy. Antennary fucosylation generally weakened binding in F1 and had more variable effects in S. Weaker binding was associated with a less favorable entropic contribution despite more favorable enthalpy. Outer-arm trimming produced variant-dependent effects, including changes in enthalpic and entropic contributions that were partly obscured by comparatively small changes in affinity. Endo F3-mediated truncation also produced distinct responses in the two variants. Within the F1 truncation series, the three-core population exhibited the strongest binding and greatest enthalpic stabilization, whereas the corresponding S population exhibited a more favorable entropic contribution than F1 without a comparable affinity enhancement. No warfarin complexes were detected for compositions assigned as containing bisecting GlcNAc. Molecular simulations and reconstructed glycan ensembles suggested that changes in glycan orientation and glycan–protein interactions near the binding-funnel entrance may contribute to the observed binding effects. Together, these findings reveal how glycan structure and protein sequence jointly determine the affinity and thermodynamic balance of ligand recognition and demonstrate the value of composition-resolved vT-nMS for dissecting functional heterogeneity in glycoprotein populations.",
+  "authors": [
+    "Jing Huang",
+    "Silvia D'Andrea",
+    "Samm Arnold",
+    "Ling Han",
+    "Duong T Bui",
+    "Elena N Kitova",
+    "Ojas Singh",
+    "Lara K Mahal",
+    "Elisa Fadda",
+    "John S Klassen"
+  ],
+  "published_date": "2026-11-26",
+  "updated_date": "2026-11-26T12:00:21Z",
+  "journal": "bioRxiv",
+  "category": "Biochemistry",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768426",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768426.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Biochemistry"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biochemistry",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T12:16:09Z",
+        "timestamp": 1795695369428,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "group-title": "Biochemistry",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                26
+              ]
+            ],
+            "date-time": "2026-11-26T00:00:00Z",
+            "timestamp": 1795651200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Natural Sciences and Engineering Research Council of Canada",
+          "id": [
+            {
+              "id": "https://ror.org/01h531d29",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "id": [
+            {
+              "id": "https://ror.org/000az4664",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Alberta Innovation and Advanced Education Research Capacity Program",
+          "id": [
+            {
+              "id": "https://ror.org/05gyngk54",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "id": [
+            {
+              "id": "https://ror.org/02tvrwm90",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Altered protein glycosylation accompanies many diseases and can influence drug binding, yet the contributions of specific glycan features remain difficult to resolve within heterogeneous glycoprotein populations. Here, we combined sequential enzymatic glycan remodeling, composition-resolved variable-temperature native mass spectrometry (vT-nMS), complementary glycosylation analyses, and molecular modelling to investigate warfarin binding to the F1 and S variants of human α1-acid glycoprotein (AGP). Measured affinities spanned more than an order of magnitude across the glycan compositions and remodeled samples examined. Core α1–6 fucosylation favored binding by both variants and shifted the thermodynamics toward less favorable enthalpy and more favorable entropy. Antennary fucosylation generally weakened binding in F1 and had more variable effects in S. Weaker binding was associated with a less favorable entropic contribution despite more favorable enthalpy. Outer-arm trimming produced variant-dependent effects, including changes in enthalpic and entropic contributions that were partly obscured by comparatively small changes in affinity. Endo F3-mediated truncation also produced distinct responses in the two variants. Within the F1 truncation series, the three-core population exhibited the strongest binding and greatest enthalpic stabilization, whereas the corresponding S population exhibited a more favorable entropic contribution than F1 without a comparable affinity enhancement. No warfarin complexes were detected for compositions assigned as containing bisecting GlcNAc. Molecular simulations and reconstructed glycan ensembles suggested that changes in glycan orientation and glycan–protein interactions near the binding-funnel entrance may contribute to the observed binding effects. Together, these findings reveal how glycan structure and protein sequence jointly determine the affinity and thermodynamic balance of ligand recognition and demonstrate the value of composition-resolved vT-nMS for dissecting functional heterogeneity in glycoprotein populations.</jats:p>",
+      "DOI": "10.64898/2026.11.24.768426",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T12:00:21Z",
+        "timestamp": 1795694421000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Sugar Matters: How Protein Glycosylation Shapes Ligand Binding"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Jing",
+          "family": "Huang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Silvia",
+          "family": "D'Andrea",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Maynooth University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Samm",
+          "family": "Arnold",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ling",
+          "family": "Han",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Duong T",
+          "family": "Bui",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elena N",
+          "family": "Kitova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ojas",
+          "family": "Singh",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Maynooth University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lara K",
+          "family": "Mahal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elisa",
+          "family": "Fadda",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Southampton"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3389-7112",
+          "authenticated-orcid": false,
+          "given": "John S",
+          "family": "Klassen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Alberta;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.24.768426",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T12:00:21Z",
+        "timestamp": 1795694421000
+      },
+      "score": 84.370255,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.24.768426"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.24.768426",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

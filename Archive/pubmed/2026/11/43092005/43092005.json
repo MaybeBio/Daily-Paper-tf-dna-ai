@@ -1,0 +1,266 @@
+{
+  "identity": {
+    "pmid": "43092005",
+    "doi": "10.3390/ijms272210384",
+    "title": "Gut Microbiota-Derived Metabolites in Oligozoospermia and Asthenozoospermia: Exploring Molecular Mechanisms Through Network Pharmacology and Molecular Docking."
+  },
+  "content": {
+    "abstract": "This study explored the potential molecular associations of gut microbiota-derived metabolites with oligozoospermia and asthenozoospermia and identified key candidate targets, pathways, and microbiota-substrate-metabolite-target relationships. Human gut microbiota, substrates, metabolites, and host genes were obtained from gutMGene. Metabolite targets were predicted using SwissTargetPrediction and SEA, while disease-related targets were collected from GeneCards, OMIM, and CTD. Candidate targets were identified by intersection analysis. Protein-protein interaction networks were constructed to prioritize highly connected candidate targets, followed by GO and KEGG enrichment analyses. SwissADME and ADMETlab were used to characterize physicochemical properties and predict toxicity, respectively. An M-S-M-T network was constructed, and molecular docking was performed to assess potential metabolite-target interactions. In total, 1518 gut microbiota metabolite-related targets were obtained, yielding 22 candidate targets for oligozoospermia and 17 for asthenozoospermia. CXCL8, IL6, TNF, and TP53 were identified as shared highly connected candidate targets. GO analysis indicated enrichment in responses to bacterial-origin molecules, lipopolysaccharide response, inflammation, cytokine activity, and redox homeostasis. KEGG analysis highlighted MAPK, PI3K-Akt, TNF, HIF-1, and cytokine-cytokine receptor interaction pathways. The M-S-M-T network suggested a potential association involving Clostridium sporogenes, tyrosine/phenylalanine-derived aromatic metabolites, and CXCL8, based on the integration of reported microbial metabolic relationships and predicted metabolite-target interactions. Molecular docking yielded predicted binding scores for 3-phenylpropionic acid and 4-hydroxyphenylacetic acid with CXCL8. This network pharmacology study identified CXCL8, IL6, TNF, and TP53 as candidate targets potentially linking gut microbiota-derived metabolites with oligozoospermia and asthenozoospermia. The predicted associations involving aromatic metabolites and CXCL8 provide hypotheses for further investigation. Experimental and clinical validation is required to determine whether these associations have biological relevance in male reproductive dysfunction.",
+    "keywords": [
+      "CXCL8",
+      "asthenozoospermia",
+      "gut microbiota",
+      "metabolites",
+      "molecular docking",
+      "network pharmacology",
+      "oligozoospermia"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Male",
+      "*Molecular Docking Simulation",
+      "*Oligospermia/metabolism/microbiology",
+      "*Asthenozoospermia/metabolism/microbiology",
+      "*Gastrointestinal Microbiome",
+      "Network Pharmacology/methods",
+      "Interleukin-8/metabolism",
+      "Protein Interaction Maps",
+      "Interleukin-6/metabolism",
+      "Tumor Suppressor Protein p53/metabolism",
+      "Tumor Necrosis Factor-alpha/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Su, Quanxin",
+        "Bi, Yingwei",
+        "Wang, Kenan",
+        "Fan, Weiwei",
+        "Wang, Jianbo"
+      ],
+      "short_names": [
+        "Su Q",
+        "Bi Y",
+        "Wang K",
+        "Fan W",
+        "Wang J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0428-8879",
+        "ORCID: 0000-0002-2667-3946"
+      ],
+      "affiliations": [
+        "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China.",
+        "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China.",
+        "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China.",
+        "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China.",
+        "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Su, Quanxin",
+        "short_name": "Su Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+        ]
+      },
+      {
+        "full_name": "Bi, Yingwei",
+        "short_name": "Bi Y",
+        "identifiers": [
+          "0000-0002-0428-8879"
+        ],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Kenan",
+        "short_name": "Wang K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Weiwei",
+        "short_name": "Fan W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jianbo",
+        "short_name": "Wang J",
+        "identifiers": [
+          "0000-0002-2667-3946"
+        ],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Dalian Medical University, 116000 Dalian, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092005",
+      "42980215",
+      "41535879",
+      "42406869",
+      "41361311",
+      "42473438",
+      "43037386",
+      "42332755",
+      "41969559",
+      "42380955",
+      "42421348",
+      "42773375",
+      "42763988",
+      "42698445",
+      "40877409",
+      "42473592",
+      "40625623",
+      "41492010",
+      "39707185",
+      "40676786",
+      "41961807",
+      "42627418",
+      "41865122",
+      "40330488",
+      "42217408",
+      "42517403",
+      "34557547",
+      "40750967",
+      "42955547",
+      "42614795",
+      "36139478",
+      "38822913",
+      "40164705",
+      "42507602",
+      "41208579",
+      "41418734",
+      "39125368",
+      "39076092",
+      "38759074",
+      "40664846",
+      "41203698",
+      "39440778",
+      "39488873",
+      "41188309",
+      "42973309",
+      "37799727",
+      "36280016",
+      "40728954",
+      "41431007",
+      "41642359",
+      "39295931",
+      "37807411",
+      "41150817",
+      "41261616",
+      "42756821",
+      "41330962",
+      "38509819",
+      "40543694",
+      "42863366",
+      "38822120",
+      "43046584",
+      "39004032",
+      "42516968",
+      "38321908",
+      "42515787",
+      "39041101",
+      "41921863",
+      "40055878",
+      "42864797",
+      "40783635",
+      "38114219",
+      "41843163",
+      "42943732",
+      "36562095",
+      "42566634",
+      "39343107",
+      "42432900",
+      "42107938",
+      "40774882",
+      "37190808",
+      "40708240",
+      "42524252",
+      "41842705",
+      "40898503",
+      "39410900",
+      "41193904",
+      "40350871",
+      "39310787",
+      "42322381",
+      "40397259",
+      "42730784",
+      "41686594",
+      "42405424",
+      "42771980",
+      "40522420",
+      "39251712",
+      "39066538",
+      "39075939",
+      "41731839",
+      "39499489"
+    ],
+    "review": [
+      "43092005",
+      "36139478"
+    ],
+    "pmc": [
+      "13804400"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210384",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

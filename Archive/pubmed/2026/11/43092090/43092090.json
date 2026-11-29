@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43092090",
+    "doi": "10.3390/ijms272210472",
+    "title": "Integrative Multi-Omics Analysis Suggests a Candidate Gut Microbiota-Butyrate-AP-1 Regulatory Axis in Esophageal Squamous Cell Carcinoma."
+  },
+  "content": {
+    "abstract": "Esophageal squamous cell carcinoma (ESCC) is molecularly heterogeneous and associated with an inflammatory tumor microenvironment. Gut microbial metabolites can regulate host transcriptional and immune programs, but their links to ESCC remain unclear. We investigated whether microbiota-related metabolic signals converge on disease-associated transcriptional regulators in ESCC. We integrated paired tumor and normal transcriptomes from two ESCC datasets with differential expression, functional enrichment, protein-protein interaction, and transcription factor activity analyses. Bidirectional two-sample Mendelian randomization (MR) evaluated associations between gut microbial traits and ESCC. MR findings were integrated with gutMDisorder and gutMGene to construct a microbiota-metabolite-transcription factor network. Molecular docking and a 100 ns molecular dynamics simulation explored potential contacts between butyrate and the activator protein-1 (AP-1)-DNA complex. Across both datasets, 159 shared differentially expressed genes were enriched in inflammatory, immune, cytokine/chemokine, and extracellular-matrix pathways, while JUN, FOS, and AP-1 showed concordantly increased inferred activity. Seven microbial traits showed nominal associations with ESCC, but none passed FDR correction. Database integration prioritized Eubacterium rectale and butyrate; metabolite-target intersection identified JUN and FOS. Molecular docking and molecular dynamics simulations supported a relatively stable, energetically favorable interaction of butyrate at the AP-1-DNA interface. These integrative findings support a candidate E. rectale-butyrate-JUN/FOS-AP-1 axis in ESCC and provide a hypothesis-generating framework linking gut microbial metabolism to tumor transcriptional regulation.",
+    "keywords": [
+      "AP-1",
+      "ESCC",
+      "Mendelian randomization",
+      "butyrate",
+      "gut-esophagus axis",
+      "molecular docking"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Transcription Factor AP-1/metabolism/genetics/chemistry",
+      "*Butyrates/metabolism",
+      "*Esophageal Squamous Cell Carcinoma/metabolism/genetics/microbiology",
+      "*Esophageal Neoplasms/metabolism/genetics/microbiology",
+      "Molecular Docking Simulation",
+      "*Gastrointestinal Microbiome",
+      "Gene Expression Regulation, Neoplastic",
+      "Multiomics",
+      "Molecular Dynamics Simulation",
+      "Gene Expression Profiling"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cai, Yikuan",
+        "Li, Huajie",
+        "Qiu, Boxuan",
+        "Cai, Yupeng",
+        "Zhang, Jingjing",
+        "Chen, Zhiming",
+        "Wang, Zhizhi"
+      ],
+      "short_names": [
+        "Cai Y",
+        "Li H",
+        "Qiu B",
+        "Cai Y",
+        "Zhang J",
+        "Chen Z",
+        "Wang Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-0414-7145",
+        "ORCID: 0009-0006-9317-4297"
+      ],
+      "affiliations": [
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cai, Yikuan",
+        "short_name": "Cai Y",
+        "identifiers": [
+          "0009-0008-0414-7145"
+        ],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Li, Huajie",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Qiu, Boxuan",
+        "short_name": "Qiu B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Yupeng",
+        "short_name": "Cai Y",
+        "identifiers": [
+          "0009-0006-9317-4297"
+        ],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Jingjing",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhiming",
+        "short_name": "Chen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhizhi",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Thoracic Surgery, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092090",
+      "43091937",
+      "42947944",
+      "41940976",
+      "42640410",
+      "42133662",
+      "42756821",
+      "43016823",
+      "42700277",
+      "41422660",
+      "42518368",
+      "42928233",
+      "41766902",
+      "42698445",
+      "39497541",
+      "42858606",
+      "43084515",
+      "42696087",
+      "31277149",
+      "41556698",
+      "42404879",
+      "42880058",
+      "42771980",
+      "41491956",
+      "19164283",
+      "43054408",
+      "42473438",
+      "42900335",
+      "41731722",
+      "38497715",
+      "34404882",
+      "41613113",
+      "43072457",
+      "38073377",
+      "43037386",
+      "30060360",
+      "34232175",
+      "41431007",
+      "43095171",
+      "35871890",
+      "41361311",
+      "42628332",
+      "43069066",
+      "31485619",
+      "42955547",
+      "40496864",
+      "41039452",
+      "42196406",
+      "36872359",
+      "43092005",
+      "42788356",
+      "34044866",
+      "41456005",
+      "41972154",
+      "35816164",
+      "41961679",
+      "42292425",
+      "41017092",
+      "41208974",
+      "43089423",
+      "39696540",
+      "40066443",
+      "39468431",
+      "40329370",
+      "32546690",
+      "42364031",
+      "42473592",
+      "27057634",
+      "34586744",
+      "42594087",
+      "42903126",
+      "41162922",
+      "40750967",
+      "31950035",
+      "33650665",
+      "40281492",
+      "40068710",
+      "40771797",
+      "34586751",
+      "42761119",
+      "41703614",
+      "19758438",
+      "43009634",
+      "34054840",
+      "27689325",
+      "41535879",
+      "42964320",
+      "40628169",
+      "42255437",
+      "43021338",
+      "32583000",
+      "43076194",
+      "35739509",
+      "42980215",
+      "40740774",
+      "42926202",
+      "41865122",
+      "37170220",
+      "42008212",
+      "43016947"
+    ],
+    "review": [
+      "43092090",
+      "38073377"
+    ],
+    "pmc": [
+      "13804665"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210472",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/esophagealcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Esophageal Cancer"
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-OTUB1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-807",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

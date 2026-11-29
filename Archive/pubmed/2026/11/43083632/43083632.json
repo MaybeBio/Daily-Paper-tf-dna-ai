@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "pmid": "43083632",
+    "doi": "10.3390/toxics14111022",
+    "title": "Computational Prediction of Elbasvir as a Theoretical Candidate for PFOS-Associated Gut and Skin Shared Pathologies."
+  },
+  "content": {
+    "abstract": "Atopic dermatitis (AD) and inflammatory bowel disease (IBD) frequently co-occur along the gut-skin axis, yet the systemic triggers, particularly environmental endocrine-disrupting chemicals like perfluorooctanesulfonic acid (PFOS), remain poorly understood. Here, we integrate network toxicology and single-cell multi-omics to propose a computational framework for the shared molecular signatures of PFOS-driven AD and IBD comorbidity. Utilizing large-scale clinical transcriptomic cohorts and machine learning, we computationally predicted the transcription factor MYC as a potential core pathological hub. Single-cell transcriptomics and in silico virtual perturbation models revealed that aberrant MYC activation is highly restricted to barrier-forming cells: epidermal keratinocytes and intestinal mucosal progenitors. This spatially specific dysregulation not only compromises epithelial structural integrity but also reshapes local chemotactic networks, driving macrophage pro-inflammatory polarization and immune imbalance. To translate these findings, high-throughput drug repurposing screening and 200 ns all-atom molecular dynamics simulations identified the antiviral drug Elbasvir as a stable, high-affinity MYC inhibitor. Collectively, our work proposes a single-cell spatial pathology of environment-driven shared pathologies across the gut-skin axis and provides a theoretical pharmacological strategy to intervene in systemic inflammatory networks.",
+    "keywords": [
+      "atopic dermatitis",
+      "drug repurposing",
+      "gut-skin axis",
+      "inflammatory bowel disease",
+      "perfluorooctanesulfonic acid",
+      "single-cell transcriptomics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Du, Yunfan",
+        "Chen, Xiaojing",
+        "Lv, Yuanhao",
+        "Zhong, Jiateng"
+      ],
+      "short_names": [
+        "Du Y",
+        "Chen X",
+        "Lv Y",
+        "Zhong J"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-1967-3045",
+        "ORCID: 0009-0001-9393-7390"
+      ],
+      "affiliations": [
+        "Department of Dermatology, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "National Institution for Drug Clinical Trial, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China.",
+        "School of Medicine, Jinan University, Guangzhou 510632, China.",
+        "Department of Pathology, Henan Medical University, Xinxiang 453003, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Du, Yunfan",
+        "short_name": "Du Y",
+        "identifiers": [
+          "0009-0003-1967-3045"
+        ],
+        "affiliations": [
+          "Department of Dermatology, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xiaojing",
+        "short_name": "Chen X",
+        "identifiers": [
+          "0009-0001-9393-7390"
+        ],
+        "affiliations": [
+          "National Institution for Drug Clinical Trial, Nanfang Hospital, Southern Medical University, Guangzhou 510515, China."
+        ]
+      },
+      {
+        "full_name": "Lv, Yuanhao",
+        "short_name": "Lv Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Medicine, Jinan University, Guangzhou 510632, China."
+        ]
+      },
+      {
+        "full_name": "Zhong, Jiateng",
+        "short_name": "Zhong J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, Henan Medical University, Xinxiang 453003, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Toxics"
+    ],
+    "journal_abbrev": [
+      "Toxics"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43083632",
+      "42780662",
+      "42123319",
+      "41556698",
+      "41769099",
+      "42783513",
+      "42475469",
+      "42809100",
+      "42876554",
+      "43072457",
+      "41939867",
+      "42061194",
+      "43065562",
+      "42698445",
+      "42825974",
+      "42510893",
+      "42743802",
+      "42231444",
+      "42263871",
+      "42756293",
+      "42725707",
+      "42265520",
+      "41678889",
+      "42494595",
+      "40503787",
+      "42406119",
+      "42287589",
+      "42486346",
+      "41913906",
+      "41371106",
+      "41271235",
+      "42516436",
+      "41716413",
+      "42853231",
+      "43083278",
+      "42558367",
+      "41226767",
+      "42650131",
+      "40317014",
+      "41895505",
+      "42019770",
+      "42600913",
+      "41972685",
+      "43033318",
+      "42682427",
+      "42631563",
+      "42372824",
+      "42957112",
+      "42510881",
+      "42473558",
+      "43065417",
+      "42952740",
+      "41459671",
+      "42732255",
+      "42221503",
+      "42036885",
+      "42715652",
+      "41080582",
+      "42634575",
+      "42306304",
+      "41480321",
+      "42001187",
+      "41010056",
+      "42233387",
+      "43033029",
+      "42630541",
+      "37905415",
+      "42150704",
+      "42907963",
+      "42123445",
+      "40963604",
+      "40406126",
+      "42643694",
+      "42292825",
+      "42701175",
+      "41731169",
+      "41424060",
+      "43076194",
+      "41611834",
+      "42286689",
+      "40750967",
+      "42765175",
+      "42113310",
+      "43017601",
+      "42694492",
+      "43092458",
+      "42721704",
+      "42075309",
+      "42099600",
+      "42756821",
+      "41918723",
+      "43064282",
+      "40028723",
+      "41763175",
+      "42976568",
+      "41341599",
+      "42074514",
+      "41719982",
+      "42421947",
+      "32730675"
+    ],
+    "review": [
+      "43083632",
+      "42783513",
+      "41913906",
+      "41271235",
+      "42019770",
+      "41972685",
+      "42473558",
+      "42221503",
+      "41080582",
+      "41480321",
+      "37905415",
+      "40963604",
+      "42694492",
+      "43092458",
+      "42099600"
+    ],
+    "pmc": [
+      "13808674"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=toxics14111022",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43083632/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

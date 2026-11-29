@@ -1,0 +1,313 @@
+{
+  "identity": {
+    "pmid": "43095786",
+    "doi": "10.1093/nar/gkag1273",
+    "title": "GTRD 2026: expanded content and resources for deep learning."
+  },
+  "content": {
+    "abstract": "Gene Transcription Regulation Database (GTRD; https://gtrd.biouml.org/) contains uniformly annotated and processed NGS data related to transcription regulation: ChIP-seq, ChIP-exo, DNase-seq, MNase-seq, ATAC-seq, and RNA-seq. The latest release significantly extends the number of available experiments. All new ChIP-seq data for human transcription factors (TFs) obtained by the Codebook Consortium were processed and annotated; GTRD now covers 85% of all known human TFs. We added new types of information related to transcription regulation: enhancer regions revealed from analysis of CAGE-seq data and single-cell ATAC-seq data. To facilitate the use of GTRD for building deep learning models, we provide direct access to the MySQL database where metadata are stored and have built profiles with single-nucleotide resolution for ChIP-seq and ATAC-seq data.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kolmykov, Semyon",
+        "Yevshin, Ivan",
+        "Kulyashov, Mikhail",
+        "Sharipov, Ruslan",
+        "Pintus, Sergey",
+        "Panisheva, Sofia",
+        "Sokolova, Tatiana",
+        "Zhatchenko, Sergey",
+        "Kel, Alexander",
+        "Kulakovskiy, Ivan V",
+        "Kolpakov, Fedor"
+      ],
+      "short_names": [
+        "Kolmykov S",
+        "Yevshin I",
+        "Kulyashov M",
+        "Sharipov R",
+        "Pintus S",
+        "Panisheva S",
+        "Sokolova T",
+        "Zhatchenko S",
+        "Kel A",
+        "Kulakovskiy IV",
+        "Kolpakov F"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6554-8128",
+        "ORCID: 0000-0002-0396-0256"
+      ],
+      "affiliations": [
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation.",
+        "Department of Biology, Specialized Educational Scientific Center, Novosibirsk State University, Novosibirsk 630090, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation.",
+        "geneXplain GmbH, 38302 Wolfenbuettel, Germany.",
+        "Vavilov Institute of General Genetics, Russian Academy of Sciences, Moscow 119991, Russian Federation.",
+        "Institute of Protein Research, Russian Academy of Sciences, Pushchino 142290, Russian Federation.",
+        "Institute of Biochemistry and Genetics, Ufa Federal Research Centre of RAS, Ufa 450054, Russian Federation.",
+        "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+        "Federal Research Center for Information and Computational Technologies, Novosibirsk 630090, Russian Federation."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kolmykov, Semyon",
+        "short_name": "Kolmykov S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Yevshin, Ivan",
+        "short_name": "Yevshin I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+          "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Kulyashov, Mikhail",
+        "short_name": "Kulyashov M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Sharipov, Ruslan",
+        "short_name": "Sharipov R",
+        "identifiers": [],
+        "affiliations": [
+          "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation.",
+          "Department of Biology, Specialized Educational Scientific Center, Novosibirsk State University, Novosibirsk 630090, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Pintus, Sergey",
+        "short_name": "Pintus S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Panisheva, Sofia",
+        "short_name": "Panisheva S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+          "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Sokolova, Tatiana",
+        "short_name": "Sokolova T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Zhatchenko, Sergey",
+        "short_name": "Zhatchenko S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+          "Biosoft.Ru LLC, Novosibirsk 630090, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Kel, Alexander",
+        "short_name": "Kel A",
+        "identifiers": [],
+        "affiliations": [
+          "geneXplain GmbH, 38302 Wolfenbuettel, Germany."
+        ]
+      },
+      {
+        "full_name": "Kulakovskiy, Ivan V",
+        "short_name": "Kulakovskiy IV",
+        "identifiers": [
+          "0000-0002-6554-8128"
+        ],
+        "affiliations": [
+          "Vavilov Institute of General Genetics, Russian Academy of Sciences, Moscow 119991, Russian Federation.",
+          "Institute of Protein Research, Russian Academy of Sciences, Pushchino 142290, Russian Federation.",
+          "Institute of Biochemistry and Genetics, Ufa Federal Research Centre of RAS, Ufa 450054, Russian Federation."
+        ]
+      },
+      {
+        "full_name": "Kolpakov, Fedor",
+        "short_name": "Kolpakov F",
+        "identifiers": [
+          "0000-0002-0396-0256"
+        ],
+        "affiliations": [
+          "Department of Computational Biology, Scientific Center for Genetics and Life Sciences, Sirius University of Science and Technology, Sirius 354340, Russian Federation.",
+          "Federal Research Center for Information and Computational Technologies, Novosibirsk 630090, Russian Federation."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095786",
+      "33231677",
+      "30445619",
+      "27924024",
+      "35584008",
+      "28789639",
+      "30416387",
+      "36719906",
+      "29140464",
+      "36582986",
+      "36569748",
+      "26635867",
+      "39326643",
+      "30948003",
+      "25270877",
+      "37013004",
+      "32029221",
+      "32047897",
+      "30462313",
+      "31465497",
+      "27789702",
+      "30791920",
+      "42935243",
+      "35186035",
+      "33347457",
+      "42818741",
+      "37805453",
+      "35392802",
+      "35782725",
+      "37600946",
+      "41022541",
+      "35325188",
+      "39041910",
+      "35318951",
+      "23203885",
+      "35255493",
+      "30598100",
+      "42114111",
+      "33191916",
+      "34898596",
+      "31942977",
+      "27716038",
+      "28008225",
+      "30696696",
+      "42818115",
+      "33420376",
+      "32143622",
+      "39501301",
+      "30016502",
+      "26818267",
+      "39341494",
+      "34284136",
+      "35065959",
+      "30064353",
+      "24564277",
+      "30517703",
+      "33975951",
+      "34426111",
+      "23161675",
+      "31164146",
+      "32014062",
+      "27635320",
+      "37598467",
+      "37811941",
+      "25486472",
+      "32424069",
+      "36902216",
+      "38502176",
+      "28234893",
+      "36738683",
+      "23980024",
+      "35195064",
+      "29879919",
+      "35046932",
+      "29490630",
+      "41279708",
+      "28529706",
+      "30453943",
+      "33355120",
+      "39482734",
+      "30371817",
+      "42099803",
+      "23762209",
+      "34623402",
+      "40165388",
+      "31123324",
+      "25179504",
+      "25957350",
+      "39975126",
+      "32825662",
+      "37557175",
+      "27924033",
+      "32858223",
+      "33045741",
+      "27008019",
+      "27519564",
+      "35302164",
+      "34765994",
+      "37244568",
+      "34850122"
+    ],
+    "review": [
+      "43095786",
+      "30948003",
+      "37013004",
+      "35255493",
+      "26818267",
+      "25486472"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1273",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

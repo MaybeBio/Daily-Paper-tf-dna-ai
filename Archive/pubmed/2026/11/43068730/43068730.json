@@ -1,0 +1,331 @@
+{
+  "identity": {
+    "pmid": "43068730",
+    "doi": "10.1016/j.bcp.2026.118686",
+    "title": "2,3-Dimethyldioxy-9-methyl-11-methoxy-8,10-azacyclo berberine chloride promotes TNFRSF19-mediated endoplasmic reticulum stress to induce paraptosis in non-small cell lung cancer cells."
+  },
+  "content": {
+    "abstract": "Paraptosis, a caspase-independent form of programmed cell death characterized by endoplasmic reticulum and mitochondrial swelling, represents a promising strategy to circumvent apoptosis resistance in non-small cell lung cancer (NSCLC). Here, we demonstrate that a novel berberine derivative BN-7 induces potent paraptosis in NSCLC cells. BN-7-treated cells exhibited hallmark paraptotic ultrastructural features including marked endoplasmic reticulum (ER) lumen dilation, swollen mitochondria with disrupted cristae, and extensive cytoplasmic vacuolization, accompanied by progressive downregulation of ALG-2-interacting protein X (ALIX) and upregulation of C/EBP homologous protein (CHOP). Flow cytometry demonstrated that BN-7 treatment induced significant accumulation of intracellular reactive oxygen species (ROS) and Ca(2+) in a time- and concentration-dependent manner. Immunofluorescence staining revealed pronounced ER network expansion and dilation. Western blot analysis further showed time- and concentration-dependent upregulation of PKR-like endoplasmic reticulum kinase (PERK), immunoglobulin heavy chain-binding protein (BiP), and activating transcription factor 4 (ATF4). RNA sequencing and molecular docking identified tumor necrosis factor receptor superfamily member 19 (TNFRSF19) as a candidate binding target of BN-7. Mechanistically, BN-7 upregulated TNFRSF19, which functioned as a critical upstream regulator to amplify ER stress through activation of the PERK-ATF4-CHOP signaling axis. TNFRSF19 knockdown attenuated BN-7-induced ER stress signaling, whereas TNFRSF19 overexpression enhanced ER stress marker induction. In xenograft models, BN-7 dose-dependently suppressed tumor growth with the high-dose regimen achieving efficacy comparable to gemcitabine. These findings identify TNFRSF19 as a key upstream regulator of NSCLC paraptosis and establish BN-7 as a promising paraptosis-inducing agent for overcoming apoptosis-resistant lung cancer.",
+    "keywords": [
+      "Berberine derivative",
+      "Endoplasmic reticulum stress",
+      "Non-small cell lung cancer",
+      "Paraptosis",
+      "TNFRSF19"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hu, Qiong-Ying",
+        "Xie, Yi-Ling",
+        "Zhang, Rui-Yuan",
+        "Zheng, Yu-Tong",
+        "Wu, Yu-Ting",
+        "Shi, Hui-Ping",
+        "Zhao, Ze-Yu",
+        "Xu, Man-Yu",
+        "Fan, Tian-Yun",
+        "Song, Dan-Qing",
+        "Cao, Xuan",
+        "Ma, Chun-Lian",
+        "Chen, Ling-Fu"
+      ],
+      "short_names": [
+        "Hu QY",
+        "Xie YL",
+        "Zhang RY",
+        "Zheng YT",
+        "Wu YT",
+        "Shi HP",
+        "Zhao ZY",
+        "Xu MY",
+        "Fan TY",
+        "Song DQ",
+        "Cao X",
+        "Ma CL",
+        "Chen LF"
+      ],
+      "auids": [],
+      "affiliations": [
+        "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China; Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China.",
+        "Institute of Medicinal Biotechnology, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100050, China.",
+        "Institute of Medicinal Biotechnology, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100050, China.",
+        "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China. Electronic address: caoxuan@tzc.edu.cn.",
+        "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China. Electronic address: WLYY_101193@tzc.edu.cn.",
+        "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China. Electronic address: wlclf@tzc.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hu, Qiong-Ying",
+        "short_name": "Hu QY",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China; Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Yi-Ling",
+        "short_name": "Xie YL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Rui-Yuan",
+        "short_name": "Zhang RY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Yu-Tong",
+        "short_name": "Zheng YT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Yu-Ting",
+        "short_name": "Wu YT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Hui-Ping",
+        "short_name": "Shi HP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Ze-Yu",
+        "short_name": "Zhao ZY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Man-Yu",
+        "short_name": "Xu MY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Tian-Yun",
+        "short_name": "Fan TY",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Medicinal Biotechnology, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100050, China."
+        ]
+      },
+      {
+        "full_name": "Song, Dan-Qing",
+        "short_name": "Song DQ",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Medicinal Biotechnology, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100050, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Xuan",
+        "short_name": "Cao X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Medicine and Medical Laboratory Science, School of Medicine, Taizhou University, Taizhou 318000, Zhejiang, China. Electronic address: caoxuan@tzc.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Ma, Chun-Lian",
+        "short_name": "Ma CL",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China. Electronic address: WLYY_101193@tzc.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Chen, Ling-Fu",
+        "short_name": "Chen LF",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Wenling (Taizhou University Affiliated Wenling Hospital), School of Medicine, Taizhou University, Taizhou 317500, Zhejiang, China. Electronic address: wlclf@tzc.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochemical pharmacology"
+    ],
+    "journal_abbrev": [
+      "Biochem Pharmacol"
+    ],
+    "pub_date": "2026 Nov 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 23:30",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43068730",
+      "40716126",
+      "40424981",
+      "37990061",
+      "32936421",
+      "41422457",
+      "31138775",
+      "26797785",
+      "33230821",
+      "38659391",
+      "30176898",
+      "42158824",
+      "32066885",
+      "28332554",
+      "36027945",
+      "37207882",
+      "33321111",
+      "41610671",
+      "35052621",
+      "38114149",
+      "20930370",
+      "43059219",
+      "29901626",
+      "26212606",
+      "41840262",
+      "40612520",
+      "41526224",
+      "42580489",
+      "26018731",
+      "30973085",
+      "32464194",
+      "41669679",
+      "40206437",
+      "26661339",
+      "29590661",
+      "24796672",
+      "29519317",
+      "42898690",
+      "33811561",
+      "42275878",
+      "29421517",
+      "24357799",
+      "41339287",
+      "32890460",
+      "34472265",
+      "32590070",
+      "27484784",
+      "30707413",
+      "35288263",
+      "30590310",
+      "41314277",
+      "38735462",
+      "35674852",
+      "23994613",
+      "25451798",
+      "19918793",
+      "27330716",
+      "40640087",
+      "39519031",
+      "33770188",
+      "24180212",
+      "42019645",
+      "27703527",
+      "22246806",
+      "42029716",
+      "28228218",
+      "42635864",
+      "28672279",
+      "23533616",
+      "40662451",
+      "38909775",
+      "41198737",
+      "32979141",
+      "37827230",
+      "40181643",
+      "24080827",
+      "26421996",
+      "39912666",
+      "37153034",
+      "40931448",
+      "33585447",
+      "42231363",
+      "34094947",
+      "32189414",
+      "18591394",
+      "31814016",
+      "37847329",
+      "24293218",
+      "22848091",
+      "28415750",
+      "43046709",
+      "33046822",
+      "24623724",
+      "40350946",
+      "31330229",
+      "30981813",
+      "40856649",
+      "29964331",
+      "21159964",
+      "42589242"
+    ],
+    "review": [
+      "43068730",
+      "42898690",
+      "39519031"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006-2952(26)01029-4",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-DDIT3-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-419",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

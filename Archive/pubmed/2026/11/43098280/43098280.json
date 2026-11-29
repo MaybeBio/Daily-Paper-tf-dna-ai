@@ -1,0 +1,249 @@
+{
+  "identity": {
+    "pmid": "43098280",
+    "doi": "10.1016/j.bbagen.2026.131022",
+    "title": "Deciphering the DNA binding and ROS-mediated genotoxicity of Plumbagin in non-small cell lung cancer: an integrated in silico, biophysical, and in vitro study."
+  },
+  "content": {
+    "abstract": "Lung cancer remains a leading cause of cancer-related mortality worldwide due to therapeutic resistance, adverse effects of chemotherapeutics, etc., which emphasize the need for alternative anticancer agents. Plumbagin (PLM), obtained from Plumbago zeylanica, shows promising potential in this area. In our study, we investigated the DNA binding potential of PLM and its anticancer activity in non-small cell lung adenocarcinoma cells (NSCLC). We observed that PLM binds to the minor groove of B-DNA and disturbs the formation of complete spine of hydration. Molecular docking yielded a predicted docking score of -6.88 kcal/mol, while molecular dynamics simulations further supported the stability of the PLM-DNA interaction. The interaction of PLM and DNA was confirmed by Fourier transform infrared spectroscopy (FTIR) and UV-VIS spectroscopy. The Isothermal titration calorimetry (ITC) revealed that the PLM-DNA binding is spontaneous and entropically driven, which supports the molecular docking findings. The in vitro analysis of PLM in NSCLC suggests that it exhibits anticancer activity with pronounced DNA damage through reactive oxygen species (ROS) generation. Notably, pretreatment with N-acetylcysteine (NAC) reduced this damage, as shown by comet assays, DNA laddering, and gamma-H2AX immunostaining. Overall, our findings suggest that PLM shows anticancer activity and DNA damage in NSCLC primarily through ROS generation and might possibly through interaction with DNA.",
+    "keywords": [
+      "DNA damage",
+      "Lung cancer",
+      "Molecular docking and dynamics",
+      "Plumbagin",
+      "ROS"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Panda, Shikshya Swarupa",
+        "Sahoo, Rajeev Kumar",
+        "Patra, Sambit Kumar",
+        "Behera, Sachidananda",
+        "Khamari, Ashish Kumar",
+        "Rath, Soumya Lipsa",
+        "Biswal, Bijesh Kumar"
+      ],
+      "short_names": [
+        "Panda SS",
+        "Sahoo RK",
+        "Patra SK",
+        "Behera S",
+        "Khamari AK",
+        "Rath SL",
+        "Biswal BK"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India.",
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India.",
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India.",
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India.",
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India.",
+        "Department of Biotechnology, National Institute of Technology Warangal, Hanamkonda, Telangana 506004, India.",
+        "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India. Electronic address: biswalb@nitrkl.ac.in."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Panda, Shikshya Swarupa",
+        "short_name": "Panda SS",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India."
+        ]
+      },
+      {
+        "full_name": "Sahoo, Rajeev Kumar",
+        "short_name": "Sahoo RK",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India."
+        ]
+      },
+      {
+        "full_name": "Patra, Sambit Kumar",
+        "short_name": "Patra SK",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India."
+        ]
+      },
+      {
+        "full_name": "Behera, Sachidananda",
+        "short_name": "Behera S",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India."
+        ]
+      },
+      {
+        "full_name": "Khamari, Ashish Kumar",
+        "short_name": "Khamari AK",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India."
+        ]
+      },
+      {
+        "full_name": "Rath, Soumya Lipsa",
+        "short_name": "Rath SL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, National Institute of Technology Warangal, Hanamkonda, Telangana 506004, India."
+        ]
+      },
+      {
+        "full_name": "Biswal, Bijesh Kumar",
+        "short_name": "Biswal BK",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Drug Resistance Laboratory, Department of Life Science, National Institute of Technology Rourkela, Odisha 769008, India. Electronic address: biswalb@nitrkl.ac.in."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochimica et biophysica acta. General subjects"
+    ],
+    "journal_abbrev": [
+      "Biochim Biophys Acta Gen Subj"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098280",
+      "37705997",
+      "42697283",
+      "41602192",
+      "42489717",
+      "40910199",
+      "40215186",
+      "41020945",
+      "32444975",
+      "41065101",
+      "17618663",
+      "40515965",
+      "30668360",
+      "27012423",
+      "41870689",
+      "24718609",
+      "29121574",
+      "39442679",
+      "42941784",
+      "42672009",
+      "40907729",
+      "37103738",
+      "37047251",
+      "37249164",
+      "28763458",
+      "42191811",
+      "41348751",
+      "40879881",
+      "42968755",
+      "23725135",
+      "42310825",
+      "37270520",
+      "42143443",
+      "41181138",
+      "39004062",
+      "41812938",
+      "42899204",
+      "39415176",
+      "42412272",
+      "34954641",
+      "38042236",
+      "42008967",
+      "39888361",
+      "37270606",
+      "40992442",
+      "41187651",
+      "24041991",
+      "39276908",
+      "39980567",
+      "36674871",
+      "23028742",
+      "42651805",
+      "18213451",
+      "39909177",
+      "42451649",
+      "42208840",
+      "26341012",
+      "34446320",
+      "42572394",
+      "42412310",
+      "42640499",
+      "23533664",
+      "30408460",
+      "40326384",
+      "32027944",
+      "22290577",
+      "31323446",
+      "36689858",
+      "25761147",
+      "35358908",
+      "26386574",
+      "42653853",
+      "41834519",
+      "40878883",
+      "28359791",
+      "35125087",
+      "38039637",
+      "19124069",
+      "32034669",
+      "35764196",
+      "19505895",
+      "41826369",
+      "29024631",
+      "42858544",
+      "39734544",
+      "41920244",
+      "40738921",
+      "27387402",
+      "42833150",
+      "41389349",
+      "41344272",
+      "36958685",
+      "37393521",
+      "42054842",
+      "41762588",
+      "42295420",
+      "42846114",
+      "42498005",
+      "38678825",
+      "41484780"
+    ],
+    "review": [
+      "43098280"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0304-4165(26)00122-4",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

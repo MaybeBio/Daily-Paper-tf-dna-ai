@@ -1,0 +1,316 @@
+{
+  "identity": {
+    "pmid": "43076274",
+    "doi": "10.1002/iid3.70615",
+    "title": "GBP1 Facilitates Th17 Differentiation via the NOD/NF-kappaB Signaling Pathway to Exacerbate the Inflammation of Intestinal Epithelial Cells."
+  },
+  "content": {
+    "abstract": "OBJECTIVE: Ulcerative colitis (UC) is a long-term inflammatory condition affecting the bowel. Understanding its causes and finding new treatment targets is crucial. METHODS: Using proteomics, bioinformatics, and machine learning, we identified GBP1 and GBP5 as potential pathogenic molecules linked to UC. Furthermore, we evaluated the effects of GBP1 on inflammation in intestinal epithelial cells. RESULTS: Immunohistochemistry showed increased GBP1 and GBP5 expression in UC patients' intestinal tissues compared to healthy controls. The ROC curve demonstrated their diagnostic significance for UC. Western blot analysis revealed that GBP1 and GBP5 overexpression significantly elevated NOD1, NOD2, and p-RIP2 protein levels, with GBP1 showing a greater increase. Similarly, the NF-kappaB luciferase reporter assay indicated that GBP1 or GBP5 overexpression significantly boosted NF-kappaB transcriptional activity. ELISA results revealed that GBP1 or GBP5 overexpression significantly raised IL-6 levels, with GBP1 showing a greater increase. qRT-PCR showed that while GBP1 or GBP5 overexpression did not alter NOD1 and NOD2 RNA levels, it did elevate IL-6 RNA levels, especially with GBP1. Co-immunoprecipitation confirmed interactions between GBP1 and NOD1, and GBP5 and NOD2. Decreasing GBP1 levels reduced IL-6, TNF-alpha, and IL-17A cytokines, as well as NOD1, NOD2, phosphorylated RIP2, and phosphorylated NF-kappaB p65 proteins. Flow cytometry revealed that MC38 cells overexpressing GBP1 significantly raised CD4 + IL17A+ cell levels when co-cultured with mouse primary CD4+ naive T cells. ELISA showed elevated IL-17A in the GBP1 overexpression group supernatant, and qRT-PCR indicated increased IL-17A and RORgammat mRNA levels in T cells. CONCLUSIONS: These findings indicate that GBP1 overexpression may promote Th17 cell differentiation, activate the NOD/NF-kappaB pathway and aggravated UC, potentially providing a novel therapeutic target.",
+    "keywords": [
+      "NOD-like receptor signal",
+      "Th17 cell differentiation",
+      "guanylate binding protein 1",
+      "ulcerative colitisis"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*GTP-Binding Proteins/metabolism/genetics/immunology",
+      "*NF-kappa B/metabolism",
+      "Signal Transduction/immunology",
+      "*Th17 Cells/immunology/metabolism",
+      "*Colitis, Ulcerative/immunology/pathology/metabolism",
+      "Cell Differentiation/immunology",
+      "*Intestinal Mucosa/pathology/immunology/metabolism",
+      "*Nod1 Signaling Adaptor Protein/metabolism",
+      "*Epithelial Cells/immunology/metabolism/pathology",
+      "Animals",
+      "Nod2 Signaling Adaptor Protein/metabolism",
+      "Inflammation/immunology/pathology",
+      "Receptor-Interacting Protein Serine-Threonine Kinase 2/metabolism",
+      "Mice",
+      "Female",
+      "Male"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Qian",
+        "Zhang, Peng",
+        "Hong, Kunqiao",
+        "Zhao, Zhifang",
+        "Yan, Fang",
+        "Li, Yu",
+        "Zhu, Zhong",
+        "Shi, Pengshuang",
+        "Cui, Dejun"
+      ],
+      "short_names": [
+        "Yang Q",
+        "Zhang P",
+        "Hong K",
+        "Zhao Z",
+        "Yan F",
+        "Li Y",
+        "Zhu Z",
+        "Shi P",
+        "Cui D"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3653-3058"
+      ],
+      "affiliations": [
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Urology, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, The First People's Hospital of Yunnan Province, Kunming, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Qian",
+        "short_name": "Yang Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Peng",
+        "short_name": "Zhang P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Hong, Kunqiao",
+        "short_name": "Hong K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, The First People's Hospital of Yunnan Province, Kunming, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Zhifang",
+        "short_name": "Zhao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Fang",
+        "short_name": "Yan F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yu",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Zhong",
+        "short_name": "Zhu Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Pengshuang",
+        "short_name": "Shi P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Cui, Dejun",
+        "short_name": "Cui D",
+        "identifiers": [
+          "0000-0002-3653-3058"
+        ],
+        "affiliations": [
+          "Department of Gastroenterology, Guizhou Provincial People's Hospital, Medical College of Guizhou University, Guiyang, Guizhou, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Immunity, inflammation and disease"
+    ],
+    "journal_abbrev": [
+      "Immun Inflamm Dis"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076274",
+      "42664878",
+      "39943763",
+      "39343108",
+      "24766550",
+      "27235792",
+      "40498423",
+      "38844113",
+      "39450979",
+      "43009327",
+      "39235498",
+      "18079694",
+      "39445009",
+      "29097236",
+      "31885422",
+      "34419413",
+      "19667203",
+      "40663812",
+      "35346043",
+      "41951765",
+      "20118240",
+      "39428350",
+      "36030029",
+      "31610014",
+      "25926267",
+      "16757890",
+      "38527567",
+      "23275338",
+      "42228185",
+      "39534992",
+      "39991681",
+      "40330488",
+      "41693711",
+      "41124707",
+      "42785530",
+      "38388914",
+      "20936708",
+      "25968832",
+      "37335900",
+      "33506040",
+      "41485180",
+      "35848973",
+      "40689397",
+      "41308385",
+      "41015798",
+      "28823863",
+      "26079268",
+      "38428658",
+      "15657077",
+      "40549551",
+      "14977954",
+      "27007849",
+      "22228081",
+      "26052894",
+      "29687949",
+      "40350807",
+      "12671897",
+      "40338445",
+      "39060657",
+      "39929400",
+      "23091043",
+      "40772592",
+      "41834953",
+      "17005562",
+      "29959727",
+      "38976102",
+      "17947236",
+      "21457942",
+      "23712977",
+      "42779397",
+      "30791886",
+      "33341041",
+      "19714753",
+      "17705131",
+      "38952315",
+      "36075274",
+      "27557518",
+      "33174138",
+      "19266573",
+      "30760380",
+      "42305004",
+      "41875737",
+      "33091794",
+      "27169686",
+      "40350907",
+      "28240593",
+      "40074310",
+      "42260484",
+      "33310666",
+      "39029137",
+      "37210763",
+      "36806346",
+      "40907407",
+      "29880327",
+      "23851050",
+      "42869805",
+      "34059646",
+      "31714673",
+      "35033591",
+      "39318313"
+    ],
+    "review": [
+      "43076274",
+      "42664878"
+    ],
+    "pmc": [
+      "13795108"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/ulcerativecolitis.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Ulcerative Colitis"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43076274/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/iid3.70615",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD4-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

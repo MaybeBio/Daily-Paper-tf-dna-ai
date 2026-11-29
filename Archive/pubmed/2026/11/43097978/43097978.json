@@ -1,0 +1,342 @@
+{
+  "identity": {
+    "pmid": "43097978",
+    "doi": "10.1016/j.jpet.2026.105048",
+    "title": "Design and functional characterization of ERK1/2 signaling modulators in lung fibroblasts."
+  },
+  "content": {
+    "abstract": "Asthma pathogenesis involves excessive proliferation and extracellular matrix production by lung fibroblasts (LF) and airway smooth muscle cells, leading to airway remodeling that is poorly managed by the current therapies. The extracellular signal-regulated kinases 1 and 2 (ERK1/2) are key mediators of mitogenic signaling downstream of inflammatory cytokines and growth factors, making them attractive therapeutic targets. However, global ERK1/2 inhibition has shown limited clinical efficacy and unwanted toxicities. We previously identified SF-3-030, an ERK1/2 modulator that forms a covalent adduct with a unique cysteine near a substrate docking site and selectively regulates components of the activator protein-1 transcription factor. SF-3-030 reduced airway smooth muscle cell proliferation and mitigated airway remodeling in a murine model of asthma. Here, we report the computational design of SF-3-030 analogs using site identification by ligand competitive saturation and their functional characterization in human LF. Eight of the 17 compounds inhibited platelet-derived growth factor-mediated LF proliferation and cyclin D1 expression. Active compounds differentially regulated platelet-derived growth factor induction of activator protein-1 components: 2 compounds suppressed c-FOS, FRA1, and FOSB, whereas others selectively inhibited FRA1. The active compounds did not disrupt ERK-dependent negative feedback observed with an ATP-competitive inhibitor. Transcriptomic analysis revealed downregulation of genes associated with fibroblast proliferation, connective tissue production, inflammatory cytokines, and regulatory pathways. Overlap with genes downregulated by BVD-523 supports the functional efficacy of ERK1/2 modulation without complete kinase inhibition. These findings identify a novel class of compounds with therapeutic potential to mitigate the pathological features of airway remodeling in asthma. SIGNIFICANCE STATEMENT: Airway remodeling drives disease progression and irreversible airflow obstruction in asthma, yet the current therapies are ineffective in preventing or reversing this process. We used computational modeling to design new small-molecules that modulate extracellular signal-regulated kinases 1 and 2 (ERK1/2) signaling rather than fully inhibiting kinase activity. These compounds attenuated markers of cell proliferation, extracellular matrix production, and inflammation in lung fibroblasts. This study establishes a rationale for exploring novel ERK1/2 modulators to mitigate airway remodeling in asthma.",
+    "keywords": [
+      "Airway remodeling",
+      "Asthma",
+      "Computer-aided drug design",
+      "Extracellular signal-regulated kinase"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Abate, Mahder",
+        "Pogash, Sarah",
+        "Patel, Vanshika",
+        "McClean, Nathaniel",
+        "Kavallappa, Yogendra P",
+        "Yu, Wenbo",
+        "Weldemariam, Mehari",
+        "Woo, Jongmin",
+        "Kane, Maureen A",
+        "Hasday, Jeffery D",
+        "MacKerell, Alexander D Jr",
+        "Fletcher, Steven",
+        "Deshpande, Deepak",
+        "Shapiro, Paul"
+      ],
+      "short_names": [
+        "Abate M",
+        "Pogash S",
+        "Patel V",
+        "McClean N",
+        "Kavallappa YP",
+        "Yu W",
+        "Weldemariam M",
+        "Woo J",
+        "Kane MA",
+        "Hasday JD",
+        "MacKerell AD Jr",
+        "Fletcher S",
+        "Deshpande D",
+        "Shapiro P"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Center for Translational Medicine, Jane and Leonard Korman Lung Center, Thomas Jefferson University, Philadelphia.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Medicine, University of Maryland School of Medicine, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore.",
+        "Center for Translational Medicine, Jane and Leonard Korman Lung Center, Thomas Jefferson University, Philadelphia.",
+        "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore. Electronic address: pshapiro@rx.umaryland.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Abate, Mahder",
+        "short_name": "Abate M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Pogash, Sarah",
+        "short_name": "Pogash S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Patel, Vanshika",
+        "short_name": "Patel V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "McClean, Nathaniel",
+        "short_name": "McClean N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Kavallappa, Yogendra P",
+        "short_name": "Kavallappa YP",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Translational Medicine, Jane and Leonard Korman Lung Center, Thomas Jefferson University, Philadelphia."
+        ]
+      },
+      {
+        "full_name": "Yu, Wenbo",
+        "short_name": "Yu W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Weldemariam, Mehari",
+        "short_name": "Weldemariam M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Woo, Jongmin",
+        "short_name": "Woo J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Kane, Maureen A",
+        "short_name": "Kane MA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Hasday, Jeffery D",
+        "short_name": "Hasday JD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, University of Maryland School of Medicine, Baltimore."
+        ]
+      },
+      {
+        "full_name": "MacKerell, Alexander D",
+        "short_name": "MacKerell AD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Fletcher, Steven",
+        "short_name": "Fletcher S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore."
+        ]
+      },
+      {
+        "full_name": "Deshpande, Deepak",
+        "short_name": "Deshpande D",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Translational Medicine, Jane and Leonard Korman Lung Center, Thomas Jefferson University, Philadelphia."
+        ]
+      },
+      {
+        "full_name": "Shapiro, Paul",
+        "short_name": "Shapiro P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences, University of Maryland School of Pharmacy, Baltimore. Electronic address: pshapiro@rx.umaryland.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of pharmacology and experimental therapeutics"
+    ],
+    "journal_abbrev": [
+      "J Pharmacol Exp Ther"
+    ],
+    "pub_date": "2026 Oct 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43097978",
+      "33109619",
+      "36067041",
+      "31266368",
+      "28081849",
+      "27579513",
+      "36814956",
+      "26795953",
+      "29408536",
+      "42146949",
+      "15874933",
+      "17099219",
+      "28056993",
+      "25695333",
+      "36528211",
+      "18208670",
+      "36233170",
+      "27587274",
+      "30006481",
+      "16141446",
+      "31638834",
+      "27905842",
+      "23932461",
+      "31866410",
+      "17579786",
+      "41340286",
+      "37674165",
+      "31931796",
+      "41667044",
+      "35186095",
+      "31734128",
+      "42852767",
+      "36168358",
+      "42424677",
+      "29680290",
+      "27639060",
+      "26684251",
+      "41109069",
+      "16051824",
+      "41508244",
+      "16390551",
+      "23684777",
+      "11290527",
+      "22108586",
+      "27486656",
+      "30423573",
+      "30428724",
+      "27764539",
+      "40397997",
+      "41875736",
+      "29342461",
+      "41756236",
+      "28851074",
+      "31955160",
+      "37734473",
+      "16776827",
+      "17065572",
+      "42385431",
+      "33326841",
+      "35405275",
+      "23682982",
+      "26160451",
+      "35905568",
+      "26502995",
+      "17921324",
+      "35257541",
+      "38113990",
+      "36627645",
+      "38317239",
+      "17890845",
+      "36371864",
+      "37524486",
+      "31852500",
+      "38273268",
+      "40885323",
+      "28498357",
+      "41942589",
+      "41237867",
+      "27126934",
+      "28073835",
+      "41084447",
+      "28635361",
+      "21219631",
+      "40120427",
+      "9212060",
+      "9337851",
+      "22942681",
+      "21451101",
+      "42372812",
+      "34341099",
+      "40787720",
+      "25344066",
+      "12397020",
+      "17412405",
+      "30335467",
+      "15999996",
+      "18593924",
+      "19151319",
+      "26761017",
+      "42287596"
+    ],
+    "review": [
+      "43097978",
+      "42146949",
+      "31734128",
+      "37524486"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0022-3565(26)01248-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CCND1-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1760",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

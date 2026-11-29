@@ -1,0 +1,329 @@
+{
+  "identity": {
+    "pmid": "43066242",
+    "doi": "10.1021/acsomega.6c09651",
+    "title": "Annoglabrins D-F, Three New ent-Kaurane Diterpenoids from the Annona glabra Fruit Pulp."
+  },
+  "content": {
+    "abstract": "Annona glabra L. is a tropical fruit tree distributed across the Americas and Asia, renowned for its diverse traditional therapeutic uses and rich phytochemical profile. Despite its medicinal potential, research on its fruit remains limited, with ambiguities surrounding the distinct constituents of the seeds versus the pulp. To address this gap, the present study focused on the fruit pulp of A. glabra, resulting in the isolation of two new nor-ent-kaurane diterpenoids, annoglabrin D (1) and annoglabrin F (3), and one new ent-kaurane diterpenoid, annoglabrin E (2), along with five known compounds (4-8) of the same skeletal type. Their structures were elucidated via spectroscopic analyses (1D, 2D NMR, HR-ESI-MS) and comparison with previous literature. DP4 probability and ECD spectrum were deployed to identify the absolute configuration of compounds 1-3. The in vitro nitric oxide production inhibitory assay indicated 3 (IC(50) 48.1 muM) and 8 (IC(50) 51.8 muM) as moderate inhibitors in comparison with L-NMMA (IC(50) 12.9 muM), while the others were inactive. Compound 8 demonstrated potent cytotoxicity against KB (IC(50) 19.7 muM) and HepG2 (IC(50) 16.4 muM) cancer cell lines, in comparison with ellipticine (IC(50) 1.91, 1.95 muM, respectively). These findings were corroborated by molecular docking and molecular dynamics simulations, revealing the efficient and stable binding interactions of 3 and 8 with proteins associated with key inflammatory mediators (iNOS, IL-6, TNF-alpha, COX-2, IL-1beta), transcription factors (NF-kappaB, Nrf2), and the KB and HepG2 cancer cell lines. The simulations predicted the contribution of specific functional groups in compounds 3 and 8, particularly the C-4 methyl, C-16 ketone, and acetoxymethyl carbonyl in 3, as well as the methyl ester moiety at C-16 and the carboxyl group (-COOH) at C-4 in 8, in mediating these compounds' stable and effective interactions.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Duong, Thi-Kim-Yen",
+        "Dao, Ngoc-Van-Trang",
+        "Phan, Hoang-Vinh-Truong",
+        "Huynh, Thi-Minh-Suong",
+        "Tran, Huynh-Nguyen-Khanh",
+        "Dong, Phan-Si-Nguyen",
+        "Do, Nhan-Tam",
+        "Nguyen-Si, Vu",
+        "Vo, Van-Tinh",
+        "Mai, Dinh-Tri",
+        "Nguyen, Van-Kieu"
+      ],
+      "short_names": [
+        "Duong TK",
+        "Dao NV",
+        "Phan HV",
+        "Huynh TM",
+        "Tran HN",
+        "Dong PS",
+        "Do NT",
+        "Nguyen-Si V",
+        "Vo VT",
+        "Mai DT",
+        "Nguyen VK"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7690-7424",
+        "ORCID: 0000-0003-2644-4913"
+      ],
+      "affiliations": [
+        "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam. RINGGOLD: 61797",
+        "Department of Chemistry and Biochemistry, Pham Ngoc Thach University of Medicine, Ho Chi Minh City 70000, Vietnam.",
+        "Institute of Research and Development, Duy Tan University, Da Nang 50000, Vietnam. RINGGOLD: 374802",
+        "School of Engineering & Technology, Duy Tan University, Da Nang 50000, Vietnam.",
+        "Institute of Fundamental and Applied Sciences, Duy Tan University, Ho Chi Minh City 70000, Vietnam. RINGGOLD: 374802",
+        "Faculty of Natural Sciences, Duy Tan University, Da Nang 50000, Vietnam.",
+        "University of Natural Resources and Environment Ho Chi Minh City, Ho Chi Minh City 70000, Vietnam.",
+        "Faculty of Pharmacy, University of Health Sciences, Vietnam National University, Ho Chi Minh City, 70000, Vietnam.",
+        "Institute of Fundamental and Applied Sciences, Duy Tan University, Ho Chi Minh City 70000, Vietnam. RINGGOLD: 374802",
+        "Faculty of Natural Sciences, Duy Tan University, Da Nang 50000, Vietnam.",
+        "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam. RINGGOLD: 61797",
+        "Research Laboratories of Saigon Hi-tech Park, Hi-Tech Park, Ho Chi Minh City 70000, Vietnam. RINGGOLD: 617787",
+        "Department of Physiology, Patho-Physiology and Immunology, Pham Ngoc Thach University of Medicine, Ho Chi Minh City 70000, Vietnam. RINGGOLD: 384732",
+        "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam. RINGGOLD: 61797",
+        "Institute of Advanced Technology, Vietnam Academy of Science and Technology, Ha Noi 10000, Vietnam.",
+        "Center for Hi-Tech Development, Nguyen Tat Thanh University, Saigon Hi-Tech Park, Ho Chi Minh City 70000, Vietnam. RINGGOLD: 384731",
+        "Institute of Interdisciplinary Sciences (IIS), Nguyen Tat Thanh University, Ho Chi Minh City 70000, Vietnam."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Duong, Thi-Kim-Yen",
+        "short_name": "Duong TK",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam.",
+          "Department of Chemistry and Biochemistry, Pham Ngoc Thach University of Medicine, Ho Chi Minh City 70000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Dao, Ngoc-Van-Trang",
+        "short_name": "Dao NV",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Research and Development, Duy Tan University, Da Nang 50000, Vietnam.",
+          "School of Engineering & Technology, Duy Tan University, Da Nang 50000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Phan, Hoang-Vinh-Truong",
+        "short_name": "Phan HV",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Fundamental and Applied Sciences, Duy Tan University, Ho Chi Minh City 70000, Vietnam.",
+          "Faculty of Natural Sciences, Duy Tan University, Da Nang 50000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Huynh, Thi-Minh-Suong",
+        "short_name": "Huynh TM",
+        "identifiers": [],
+        "affiliations": [
+          "University of Natural Resources and Environment Ho Chi Minh City, Ho Chi Minh City 70000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Tran, Huynh-Nguyen-Khanh",
+        "short_name": "Tran HN",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Pharmacy, University of Health Sciences, Vietnam National University, Ho Chi Minh City, 70000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Dong, Phan-Si-Nguyen",
+        "short_name": "Dong PS",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Fundamental and Applied Sciences, Duy Tan University, Ho Chi Minh City 70000, Vietnam.",
+          "Faculty of Natural Sciences, Duy Tan University, Da Nang 50000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Do, Nhan-Tam",
+        "short_name": "Do NT",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Nguyen-Si, Vu",
+        "short_name": "Nguyen-Si V",
+        "identifiers": [
+          "0000-0001-7690-7424"
+        ],
+        "affiliations": [
+          "Research Laboratories of Saigon Hi-tech Park, Hi-Tech Park, Ho Chi Minh City 70000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Vo, Van-Tinh",
+        "short_name": "Vo VT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physiology, Patho-Physiology and Immunology, Pham Ngoc Thach University of Medicine, Ho Chi Minh City 70000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Mai, Dinh-Tri",
+        "short_name": "Mai DT",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate University of Science and Technology, Vietnam Academy of Science and Technology, Hanoi 10000, Vietnam.",
+          "Institute of Advanced Technology, Vietnam Academy of Science and Technology, Ha Noi 10000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Nguyen, Van-Kieu",
+        "short_name": "Nguyen VK",
+        "identifiers": [
+          "0000-0003-2644-4913"
+        ],
+        "affiliations": [
+          "Center for Hi-Tech Development, Nguyen Tat Thanh University, Saigon Hi-Tech Park, Ho Chi Minh City 70000, Vietnam.",
+          "Institute of Interdisciplinary Sciences (IIS), Nguyen Tat Thanh University, Ho Chi Minh City 70000, Vietnam."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS omega"
+    ],
+    "journal_abbrev": [
+      "ACS Omega"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 01:18",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43066242",
+      "39397383",
+      "25499882",
+      "25632457",
+      "38157425",
+      "41881185",
+      "39143298",
+      "31927318",
+      "10924186",
+      "40999255",
+      "27531560",
+      "34303897",
+      "35114336",
+      "30835539",
+      "40551991",
+      "42302947",
+      "33892063",
+      "27681713",
+      "23939796",
+      "28035965",
+      "31607167",
+      "31136898",
+      "41264909",
+      "35744788",
+      "31197550",
+      "12398544",
+      "35542677",
+      "32993289",
+      "36985732",
+      "40752598",
+      "39952580",
+      "33301921",
+      "39159739",
+      "39778719",
+      "36752551",
+      "41475437",
+      "24231071",
+      "41520961",
+      "37236383",
+      "26461051",
+      "39500216",
+      "35217120",
+      "26713517",
+      "35749655",
+      "42475469",
+      "41234387",
+      "35785443",
+      "25128423",
+      "41900072",
+      "30500669",
+      "21162001",
+      "30763719",
+      "34989301",
+      "36199356",
+      "28891321",
+      "35944468",
+      "36050280",
+      "42819881",
+      "32348136",
+      "36933878",
+      "37234021",
+      "43035039",
+      "25856711",
+      "42626511",
+      "24859600",
+      "38936672",
+      "33007619",
+      "27298277",
+      "9584397",
+      "36356673",
+      "42451649",
+      "42031116",
+      "39638072",
+      "30518152",
+      "33341560",
+      "35983797",
+      "38517624",
+      "34781083",
+      "29957472",
+      "27000121",
+      "37012863",
+      "36893546",
+      "37971960",
+      "38904163",
+      "30156375",
+      "38543309",
+      "42815808",
+      "40306188",
+      "36309109",
+      "40966780",
+      "32400187",
+      "42763905",
+      "37599929",
+      "41147282",
+      "41932594",
+      "37820035",
+      "30730729",
+      "39454889",
+      "33639593",
+      "29667782"
+    ],
+    "review": [
+      "43066242"
+    ],
+    "pmc": [
+      "13786363"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43066242/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-PTGS2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3848",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/acsodf/article-lookup/doi/10.1021/acsomega.6c09651",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

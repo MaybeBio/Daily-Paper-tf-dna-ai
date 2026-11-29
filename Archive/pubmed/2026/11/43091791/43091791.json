@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43091791",
+    "doi": "10.3390/ijms272210164",
+    "title": "Structure-Dependent Mechanistic Divergence in Male Reproductive Toxicity Between Bisphenol A and Its Analog Bisphenol S: Integration of Network Toxicology and Molecular Docking."
+  },
+  "content": {
+    "abstract": "Bisphenol A (BPA), a widespread endocrine-disrupting chemical, has been associated with male reproductive health, yet its structural analog bisphenol S (BPS), selected as a primary alternative, may also pose similar risks. Their comparative reproductive toxic mechanisms remain poorly defined. By integrating network toxicology and molecular docking, we predicted and compared BPA- and BPS-related target and pathway profiles in male reproductive toxicity, and identified candidate hub genes potentially dysregulated in testicular pathology using public datasets. Both chemicals shared ESR1 and TP53 as overlapping targets, and enrichment analysis showed that both were enriched in ESR1/AR signaling and endocrine resistance pathways. BPA was preferentially linked to impairment of immune-barrier function with AKT1, TGFB1, TLR4, and STAT3, whereas BPS mapped to metabolic-oxidative stress processes via MDM2, EGFR, and GSTP1. Immune infiltration analysis linked BPA-related genes inversely to NK cell abundance. Transcription factor analysis identified MYCN and PGR as hub nodes with distinct downstream networks. Molecular docking predicted generally favorable binding of both chemicals to key targets, with target-dependent differences in predicted affinity. These in silico results suggest that BPA and BPS may affect male reproductive health through partly distinct mechanisms, with BPA more closely associated with immune-related pathways and BPS with metabolic-oxidative stress pathways.",
+    "keywords": [
+      "bisphenol A",
+      "bisphenol S",
+      "immune cell infiltration analysis",
+      "male reproductive toxicity",
+      "molecular docking",
+      "network toxicology",
+      "testicular toxicity"
+    ],
+    "mesh_terms": [
+      "*Phenols/toxicity/chemistry",
+      "*Benzhydryl Compounds/toxicity/chemistry",
+      "*Molecular Docking Simulation",
+      "Bisphenol S Compounds",
+      "Male",
+      "Bisphenol A Compounds",
+      "*Sulfones/toxicity/chemistry",
+      "Animals",
+      "*Endocrine Disruptors/toxicity/chemistry",
+      "Humans",
+      "*Reproduction/drug effects",
+      "Signal Transduction/drug effects",
+      "Testis/drug effects/metabolism",
+      "Oxidative Stress/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Nan",
+        "Wang, Shengda",
+        "Li, Jiaqi",
+        "Ma, Bo",
+        "Zhang, Qi"
+      ],
+      "short_names": [
+        "Zhang N",
+        "Wang S",
+        "Li J",
+        "Ma B",
+        "Zhang Q"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-7507-9645"
+      ],
+      "affiliations": [
+        "School of Chemistry and Molecular Engineering, Nanjing Tech University, Nanjing 211816, China.",
+        "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China.",
+        "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China.",
+        "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China.",
+        "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Nan",
+        "short_name": "Zhang N",
+        "identifiers": [
+          "0009-0008-7507-9645"
+        ],
+        "affiliations": [
+          "School of Chemistry and Molecular Engineering, Nanjing Tech University, Nanjing 211816, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shengda",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jiaqi",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Bo",
+        "short_name": "Ma B",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Qi",
+        "short_name": "Zhang Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmaceutical Sciences, Nanjing Tech University, Nanjing 211816, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091791",
+      "42153145",
+      "42941737",
+      "42003697",
+      "42520089",
+      "41226680",
+      "40239502",
+      "30006815",
+      "42832521",
+      "41183686",
+      "41832544",
+      "42227375",
+      "41802608",
+      "42009370",
+      "41096774",
+      "41673191",
+      "40571074",
+      "42208629",
+      "41790626",
+      "43099228",
+      "41761258",
+      "41254771",
+      "41570873",
+      "40884426",
+      "41912493",
+      "34147626",
+      "40393322",
+      "40192506",
+      "28482050",
+      "41666766",
+      "41072826",
+      "42825974",
+      "41261566",
+      "41348202",
+      "42065064",
+      "42790107",
+      "30120946",
+      "41316712",
+      "41465929",
+      "41911226",
+      "41847139",
+      "29940534",
+      "38710238",
+      "41988921",
+      "42558309",
+      "30772709",
+      "42208228",
+      "41695600",
+      "41851254",
+      "42653223",
+      "41456051",
+      "41136974",
+      "43019046",
+      "38830480",
+      "41265226",
+      "41742320",
+      "42511782",
+      "29389661",
+      "41942214",
+      "41177635",
+      "29146198",
+      "29925041",
+      "38702036",
+      "29741722",
+      "41232288",
+      "42298305",
+      "40252053",
+      "42070528",
+      "42575397",
+      "38513750",
+      "42499389",
+      "42511660",
+      "31875995",
+      "32289607",
+      "40966161",
+      "25475787",
+      "33285269",
+      "34808222",
+      "41650704",
+      "42571834",
+      "31532523",
+      "41605281",
+      "42710200",
+      "34002388",
+      "31750923",
+      "25775505",
+      "32927158",
+      "39536566",
+      "31424294",
+      "39004390",
+      "35842007",
+      "33949917",
+      "42641697",
+      "34706627",
+      "29925285",
+      "40586299",
+      "41330185",
+      "40116906",
+      "39736419",
+      "31201879"
+    ],
+    "review": [
+      "43091791",
+      "30772709",
+      "29925041",
+      "38513750",
+      "25475787",
+      "41650704",
+      "25775505",
+      "33949917",
+      "40116906"
+    ],
+    "pmc": [
+      "13802461"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210164",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-MDM2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

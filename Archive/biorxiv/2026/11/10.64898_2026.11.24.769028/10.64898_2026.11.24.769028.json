@@ -1,0 +1,402 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.24.769028",
+  "title": "Replication Protein A recognizes DNA junctions to spatially organize genome maintenance",
+  "doi": "10.64898/2026.11.24.769028",
+  "abstract": "Single-stranded DNA (ssDNA) intermediates arise during many DNA metabolic processes and are rapidly coated by the conserved ssDNA-binding protein Replication Protein A (RPA), which protects ssDNA and coordinates the recruitment of downstream DNA metabolic factors. However, how RPA directs the precise spatial recruitment of DNA metabolic proteins to RPA-coated DNA remains unclear. Here we show that RPA possesses an intrinsic preference for single-stranded/double-stranded DNA (ss/dsDNA) junctions, creating localized binding states that promote the junction-specific recruitment of incoming proteins. Junction-proximal RPA exhibits enhanced resistance to disassembly through conserved structural elements within its DNA-binding domains. RPA phosphorylation diminishes this junction preference, providing a mechanism for remodeling junction-associated complexes. We further demonstrate that RPA directly regulates the junction-specific loading and engagement of the nucleotide excision repair factor XPA. Together, these findings establish a mechanistic basis for RPA recognition of ss/dsDNA junctions and support a general framework in which RPA spatially organizes DNA metabolic factors at sites of ssDNA formation. More broadly, these findings resolve how proteins gain selective access to DNA embedded within RPA-coated intermediates and identify junction recognition as a previously unrecognized regulatory feature of RPA function.",
+  "authors": [
+    "Ayush Mistry",
+    "Rahul Chadda",
+    "Ethan Hasenoehrl",
+    "Aidan Antony",
+    "Mansha Jain",
+    "Ishika Katukum",
+    "Tania Sultana",
+    "Monika Tokmina-Lukaszewska",
+    "Brian Bothner",
+    "Edwin Antony"
+  ],
+  "published_date": "2026-11-26",
+  "updated_date": "2026-11-26T15:40:16Z",
+  "journal": "bioRxiv",
+  "category": "Biochemistry",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769028",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769028.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Biochemistry"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biochemistry",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T07:09:55Z",
+        "timestamp": 1795849795406,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "group-title": "Biochemistry",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                26
+              ]
+            ],
+            "date-time": "2026-11-26T00:00:00Z",
+            "timestamp": 1795651200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "award": [
+            "R35-GM149320"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R35-GM149320"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01cwqze88",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "R01-CA305375"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01-CA305375"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01cwqze88",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "S10-OD030343"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "S10-OD030343"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01cwqze88",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Single-stranded DNA (ssDNA) intermediates arise during many DNA metabolic processes and are rapidly coated by the conserved ssDNA-binding protein Replication Protein A (RPA), which protects ssDNA and coordinates the recruitment of downstream DNA metabolic factors. However, how RPA directs the precise spatial recruitment of DNA metabolic proteins to RPA-coated DNA remains unclear. Here we show that RPA possesses an intrinsic preference for single-stranded/double-stranded DNA (ss/dsDNA) junctions, creating localized binding states that promote the junction-specific recruitment of incoming proteins. Junction-proximal RPA exhibits enhanced resistance to disassembly through conserved structural elements within its DNA-binding domains. RPA phosphorylation diminishes this junction preference, providing a mechanism for remodeling junction-associated complexes. We further demonstrate that RPA directly regulates the junction-specific loading and engagement of the nucleotide excision repair factor XPA. Together, these findings establish a mechanistic basis for RPA recognition of ss/dsDNA junctions and support a general framework in which RPA spatially organizes DNA metabolic factors at sites of ssDNA formation. More broadly, these findings resolve how proteins gain selective access to DNA embedded within RPA-coated intermediates and identify junction recognition as a previously unrecognized regulatory feature of RPA function.</jats:p>",
+      "DOI": "10.64898/2026.11.24.769028",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2026-11-26T15:40:16Z",
+        "timestamp": 1795707616000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Replication Protein A recognizes DNA junctions to spatially organize genome maintenance"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4755-6893",
+          "authenticated-orcid": false,
+          "given": "Ayush",
+          "family": "Mistry",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Saint Louis University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6710-3985",
+          "authenticated-orcid": false,
+          "given": "Rahul",
+          "family": "Chadda",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Washington University in Saint Louis;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-1710-7337",
+          "authenticated-orcid": false,
+          "given": "Ethan",
+          "family": "Hasenoehrl",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Montana State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aidan",
+          "family": "Antony",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Ladue Horton Watkins High School;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-0593-8418",
+          "authenticated-orcid": false,
+          "given": "Mansha",
+          "family": "Jain",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Saint Louis University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ishika",
+          "family": "Katukum",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Saint Louis University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tania",
+          "family": "Sultana",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Saint Louis University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3298-8298",
+          "authenticated-orcid": false,
+          "given": "Monika",
+          "family": "Tokmina-Lukaszewska",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Montana State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1295-9609",
+          "authenticated-orcid": false,
+          "given": "Brian",
+          "family": "Bothner",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Montana State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1888-054X",
+          "authenticated-orcid": false,
+          "given": "Edwin",
+          "family": "Antony",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Saint Louis University School of Medicine"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.24.769028",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T06:15:21Z",
+        "timestamp": 1795846521000
+      },
+      "score": 69.241875,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.24.769028"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.24.769028",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            26
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

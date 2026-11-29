@@ -1,0 +1,374 @@
+{
+  "identity": {
+    "pmid": "43065896",
+    "doi": "10.1021/acsomega.6c11076",
+    "title": "Pro-Apoptotic and Autophagy-Inducing Activity of Novel 1,4-Naphthoquinone Derivatives against Oral Squamous Cell Carcinoma without ROS Generation."
+  },
+  "content": {
+    "abstract": "Oral squamous cell carcinoma (OSCC) remains a major global health burden, and current platinum-based chemotherapeutics are constrained by systemic toxicity and acquired resistance, motivating the search for novel antitumor agents. Naphthoquinones are a privileged scaffold in anticancer drug discovery. Here, we report the synthesis of 18 1,4-naphthoquinone esters (1-18), 14 of which are novel, and their first evaluation as anticancer agents against three OSCC cell lines (SCC-4, SCC-9, and SCC-25) and primary human gingival fibroblasts. Derivative 14 emerged as the lead compound, displaying a geometric mean IC(50) of 5.0 muM and a geometric mean selectivity index of 9.15, outperforming, in terms of selectivity, the chemotherapeutic standards carboplatin, lapachol, and shikonin. Mechanistically, 14 induced cell death through a combined apoptotic-autophagic pathway, evidenced by membrane blebbing, G2/M arrest, sub-G1 DNA fragmentation, caspase 3/7 activation, and LC3-puncta formation, with wortmannin-mediated rescue indicating that autophagy contributes to cell death, and without detectable induction of reactive oxygen species. This phenotype was accompanied by pronounced disorganization of the actin and tubulin cytoskeletal networks, evidenced by confocal fluorescence microscopy and reduced anisotropy of both networks. Derivative 14 induced less than 5% hemolysis at concentrations up to 1000 muM and was well tolerated in C57BL/6 mice at intraperitoneal doses up to 600 mg/kg, with no mortality or morphological alterations. In silico analyses showed no violations of Lipinski's rule of five and a topological polar surface area within the range associated with good membrane permeability, while reverse molecular docking pointed to the DNA-binding domains of topoisomerase IIalpha and IIbeta as plausible molecular targets, with binding modes and energies comparable to doxorubicin. Together, these findings establish 14 as a selective and well-tolerated 1,4-naphthoquinone derivative, with a proposed mechanism of action, warranting further preclinical development against OSCC.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "de Carvalho Meira, Joao Francisco Blaudt Virgilio",
+        "Ouverney, Gabriel",
+        "Paschoal, Caroline Reis Santiago",
+        "Rubini-Dias, Lucas",
+        "Blaudt, Anamel",
+        "Pontes, Bruno",
+        "de Carvalho, Gustavo Senra G",
+        "Pinto, Douglas C A",
+        "Simao, Raquel N",
+        "da Silva, Robson C",
+        "Nascimento, Ryann S",
+        "G Gonzaga, Daniel T",
+        "Abreu, Paula Alvarez",
+        "da Silva, Fernando de Carvalho",
+        "Robbs, Bruno Kaufmann"
+      ],
+      "short_names": [
+        "de Carvalho Meira JFBV",
+        "Ouverney G",
+        "Paschoal CRS",
+        "Rubini-Dias L",
+        "Blaudt A",
+        "Pontes B",
+        "de Carvalho GSG",
+        "Pinto DCA",
+        "Simao RN",
+        "da Silva RC",
+        "Nascimento RS",
+        "G Gonzaga DT",
+        "Abreu PA",
+        "da Silva FC",
+        "Robbs BK"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0274-4113",
+        "ORCID: 0009-0003-7636-883X",
+        "ORCID: 0009-0005-9840-3792",
+        "ORCID: 0000-0003-2204-3012",
+        "ORCID: 0000-0002-2042-3778",
+        "ORCID: 0000-0002-3972-5530"
+      ],
+      "affiliations": [
+        "Programa de Pos-Graduacao em Ciencias Morfologicas, Instituto de Ciencias Biomedicas, Universidade Federal do Rio de Janeiro, Fundao, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil. RINGGOLD: 28125",
+        "Laboratorio de Rastreamento Biologico de Novas Drogas Contra o Cancer (CancerBioScreen), Departamento de Ciencia Basica, Instituto de Saude de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil. RINGGOLD: 683244",
+        "Programa de Pos-Graduacao em Ciencias Morfologicas, Instituto de Ciencias Biomedicas, Universidade Federal do Rio de Janeiro, Fundao, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil. RINGGOLD: 28125",
+        "Laboratorio de Rastreamento Biologico de Novas Drogas Contra o Cancer (CancerBioScreen), Departamento de Ciencia Basica, Instituto de Saude de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil. RINGGOLD: 683244",
+        "Instituto de Biodiversidade e Sustentabilidade, Campus Macae, Universidade Federal do Rio de Janeiro, Macae 27965-045, Rio de Janeiro, Brazil.",
+        "Programa de Pos-Graduacao em Ciencias Morfologicas, Instituto de Ciencias Biomedicas, Universidade Federal do Rio de Janeiro, Fundao, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil. RINGGOLD: 28125",
+        "Laboratorio de Rastreamento Biologico de Novas Drogas Contra o Cancer (CancerBioScreen), Departamento de Ciencia Basica, Instituto de Saude de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil. RINGGOLD: 683244",
+        "Laboratorio de Rastreamento Biologico de Novas Drogas Contra o Cancer (CancerBioScreen), Departamento de Ciencia Basica, Instituto de Saude de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil. RINGGOLD: 683244",
+        "Instituto de Ciencias Biomedicas, Universidade Federal do Rio de Janeiro, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil.",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Instituto de Biodiversidade e Sustentabilidade, Campus Macae, Universidade Federal do Rio de Janeiro, Macae 27965-045, Rio de Janeiro, Brazil.",
+        "Departamento de Quimica Organica, Instituto de Quimica, Campus do Valonguinho, Universidade Federal Fluminense, Niteroi 24220-900, Rio de Janeiro, Brazil. RINGGOLD: 28110",
+        "Laboratorio de Rastreamento Biologico de Novas Drogas Contra o Cancer (CancerBioScreen), Departamento de Ciencia Basica, Instituto de Saude de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil. RINGGOLD: 683244"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "de Carvalho Meira, João Francisco Blaudt Virgilio",
+        "short_name": "de Carvalho Meira JFBV",
+        "identifiers": [],
+        "affiliations": [
+          "Programa de Pós-Graduação em Ciências Morfológicas, Instituto de Ciências Biomédicas, Universidade Federal do Rio de Janeiro, Fundão, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil.",
+          "Laboratório de Rastreamento Biológico de Novas Drogas Contra o Câncer (CancerBioScreen), Departamento de Ciência Básica, Instituto de Saúde de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil."
+        ]
+      },
+      {
+        "full_name": "Ouverney, Gabriel",
+        "short_name": "Ouverney G",
+        "identifiers": [],
+        "affiliations": [
+          "Programa de Pós-Graduação em Ciências Morfológicas, Instituto de Ciências Biomédicas, Universidade Federal do Rio de Janeiro, Fundão, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil.",
+          "Laboratório de Rastreamento Biológico de Novas Drogas Contra o Câncer (CancerBioScreen), Departamento de Ciência Básica, Instituto de Saúde de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil."
+        ]
+      },
+      {
+        "full_name": "Paschoal, Caroline Reis Santiago",
+        "short_name": "Paschoal CRS",
+        "identifiers": [
+          "0000-0002-0274-4113"
+        ],
+        "affiliations": [
+          "Instituto de Biodiversidade e Sustentabilidade, Campus Macaé, Universidade Federal do Rio de Janeiro, Macaé 27965-045, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Rubini-Dias, Lucas",
+        "short_name": "Rubini-Dias L",
+        "identifiers": [
+          "0009-0003-7636-883X"
+        ],
+        "affiliations": [
+          "Programa de Pós-Graduação em Ciências Morfológicas, Instituto de Ciências Biomédicas, Universidade Federal do Rio de Janeiro, Fundão, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil.",
+          "Laboratório de Rastreamento Biológico de Novas Drogas Contra o Câncer (CancerBioScreen), Departamento de Ciência Básica, Instituto de Saúde de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil."
+        ]
+      },
+      {
+        "full_name": "Blaudt, Anamel",
+        "short_name": "Blaudt A",
+        "identifiers": [
+          "0009-0005-9840-3792"
+        ],
+        "affiliations": [
+          "Laboratório de Rastreamento Biológico de Novas Drogas Contra o Câncer (CancerBioScreen), Departamento de Ciência Básica, Instituto de Saúde de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil."
+        ]
+      },
+      {
+        "full_name": "Pontes, Bruno",
+        "short_name": "Pontes B",
+        "identifiers": [],
+        "affiliations": [
+          "Instituto de Ciências Biomédicas, Universidade Federal do Rio de Janeiro, Rio de Janeiro 21941-853, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "de Carvalho, Gustavo Senra G",
+        "short_name": "de Carvalho GSG",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Pinto, Douglas C A",
+        "short_name": "Pinto DCA",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Simão, Raquel N",
+        "short_name": "Simão RN",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "da Silva, Robson C",
+        "short_name": "da Silva RC",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Nascimento, Ryann S",
+        "short_name": "Nascimento RS",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "G Gonzaga, Daniel T",
+        "short_name": "G Gonzaga DT",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Abreu, Paula Alvarez",
+        "short_name": "Abreu PA",
+        "identifiers": [
+          "0000-0003-2204-3012"
+        ],
+        "affiliations": [
+          "Instituto de Biodiversidade e Sustentabilidade, Campus Macaé, Universidade Federal do Rio de Janeiro, Macaé 27965-045, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "da Silva, Fernando de Carvalho",
+        "short_name": "da Silva FC",
+        "identifiers": [
+          "0000-0002-2042-3778"
+        ],
+        "affiliations": [
+          "Departamento de Química Orgânica, Instituto de Química, Campus do Valonguinho, Universidade Federal Fluminense, Niterói 24220-900, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Robbs, Bruno Kaufmann",
+        "short_name": "Robbs BK",
+        "identifiers": [
+          "0000-0002-3972-5530"
+        ],
+        "affiliations": [
+          "Laboratório de Rastreamento Biológico de Novas Drogas Contra o Câncer (CancerBioScreen), Departamento de Ciência Básica, Instituto de Saúde de Nova Friburgo, Universidade Federal Fluminense, Nova Friburgo, Rio de Janeiro CEP 28625-650, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS omega"
+    ],
+    "journal_abbrev": [
+      "ACS Omega"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 01:18",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43065896",
+      "36615502",
+      "42072298",
+      "38877863",
+      "36014389",
+      "40978433",
+      "32554278",
+      "41418598",
+      "41166761",
+      "42515680",
+      "43029289",
+      "34274415",
+      "42203337",
+      "35125087",
+      "29547830",
+      "42345617",
+      "27371806",
+      "42974699",
+      "40541024",
+      "41621178",
+      "41844052",
+      "30071298",
+      "39136593",
+      "28257034",
+      "27304668",
+      "35596593",
+      "24886888",
+      "41995262",
+      "29422060",
+      "26386574",
+      "25834400",
+      "42357370",
+      "41638593",
+      "37371806",
+      "29316373",
+      "36499160",
+      "42327588",
+      "30641320",
+      "42884069",
+      "41881862",
+      "41828663",
+      "30685528",
+      "36321557",
+      "42809095",
+      "28374157",
+      "42654099",
+      "41471376",
+      "25792811",
+      "42180854",
+      "42451649",
+      "29024631",
+      "41610671",
+      "15194001",
+      "40706544",
+      "36916401",
+      "41270812",
+      "42208464",
+      "39124882",
+      "29245930",
+      "38788395",
+      "39150724",
+      "30014921",
+      "40782407",
+      "42641467",
+      "40561648",
+      "35003514",
+      "37250214",
+      "35024183",
+      "33065442",
+      "38377818",
+      "23840748",
+      "23076967",
+      "42923378",
+      "29133058",
+      "25604962",
+      "40815993",
+      "35027086",
+      "24952138",
+      "24915421",
+      "32838725",
+      "41795340",
+      "33730670",
+      "42731189",
+      "42458228",
+      "40763487",
+      "34303874",
+      "32470830",
+      "32032844",
+      "15453709",
+      "33080494",
+      "42851387",
+      "28808311",
+      "42849171",
+      "30843494",
+      "31752383",
+      "36444790",
+      "41827863",
+      "26141757",
+      "41175722",
+      "40759402"
+    ],
+    "review": [
+      "43065896",
+      "36321557",
+      "41471376"
+    ],
+    "pmc": [
+      "13786296"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43065896/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-SERPINB3-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/acsodf/article-lookup/doi/10.1021/acsomega.6c11076",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

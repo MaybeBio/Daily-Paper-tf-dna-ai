@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "pmid": "43104430",
+    "doi": "10.1186/s13073-026-01752-5",
+    "title": "An in silico transcription factor perturbation simulator uncovers diverse genetic architectures of brain disorders."
+  },
+  "content": {
+    "abstract": "Determining mechanisms and developing treatments for brain disorders with complex genetic architectures remains a challenge. We developed TFdisc, an in silico transcription factor (TF) perturbation simulator that uses wild-type single-cell RNA sequencing data to emulate corresponding post-TF perturbations. TFdisc's accuracy in reconstructing gene regulatory networks, identifying differentially expressed genes, and predicting alterations in cell identity and lineage differentiation post-TF perturbations was validated across multiple perturbation datasets.Applying TFdisc to brain disorder risk factors revealed distinct molecular and cellular mechanisms. Further simulation of multiple TF simultaneous perturbations uncovered a \"jigsaw mechanism\" for schizophrenia and a \"monolithic mechanism\" for autism spectrum disorder.",
+    "keywords": [
+      "Brain disorders",
+      "Perturbation",
+      "Transcription factors"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Transcription Factors/metabolism/genetics",
+      "Gene Regulatory Networks",
+      "*Computer Simulation",
+      "*Brain Diseases/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Haiyang",
+        "Li, Qingyu",
+        "Zhu, Ying"
+      ],
+      "short_names": [
+        "Wang H",
+        "Li Q",
+        "Zhu Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China.",
+        "ENT Institute and Otorhinolaryngology Department of Eye & ENT Hospital, Fudan University, Shanghai, 200032, China.",
+        "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China.",
+        "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China. ying_zhu@fudan.edu.cn.",
+        "ENT Institute and Otorhinolaryngology Department of Eye & ENT Hospital, Fudan University, Shanghai, 200032, China. ying_zhu@fudan.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Haiyang",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China.",
+          "ENT Institute and Otorhinolaryngology Department of Eye & ENT Hospital, Fudan University, Shanghai, 200032, China."
+        ]
+      },
+      {
+        "full_name": "Li, Qingyu",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Ying",
+        "short_name": "Zhu Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Brain Function and Disorders, MOE Frontiers Center for Brain Science, Institutes of Brain Science, Department of Neurosurgery at Huashan Hospital, Fudan University, Shanghai, 200032, China. ying_zhu@fudan.edu.cn.",
+          "ENT Institute and Otorhinolaryngology Department of Eye & ENT Hospital, Fudan University, Shanghai, 200032, China. ying_zhu@fudan.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genome medicine"
+    ],
+    "journal_abbrev": [
+      "Genome Med"
+    ],
+    "pub_date": "2026 Sep 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/28 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43104430",
+      "42752548",
+      "36755098",
+      "42475469",
+      "38782963",
+      "26950747",
+      "42074165",
+      "41826830",
+      "41643202",
+      "42741841",
+      "36584685",
+      "34166361",
+      "41094040",
+      "41863598",
+      "41498638",
+      "34946850",
+      "34184026",
+      "42411605",
+      "41842930",
+      "31985403",
+      "41171131",
+      "40205447",
+      "42313807",
+      "30772379",
+      "37592036",
+      "40634286",
+      "41984780",
+      "41729360",
+      "33411239",
+      "28254369",
+      "38744843",
+      "30545964",
+      "33631799",
+      "41310370",
+      "37704762",
+      "43060182",
+      "35980567",
+      "20156358",
+      "35193937",
+      "28052084",
+      "42013480",
+      "43104291",
+      "28321286",
+      "41533020",
+      "28720872",
+      "41365655",
+      "40724930",
+      "36993726",
+      "18366607",
+      "41288963",
+      "41022541",
+      "35757392",
+      "38739758",
+      "29051499",
+      "20805189",
+      "39135102",
+      "35666184",
+      "38699303",
+      "27580035",
+      "40633682",
+      "26901438",
+      "42793003",
+      "41677026",
+      "27035433",
+      "30359306",
+      "41289830",
+      "38915580",
+      "40832854",
+      "18719386",
+      "33537074",
+      "18237429",
+      "40790242",
+      "42463696",
+      "39570626",
+      "34062105",
+      "38653489",
+      "23497388",
+      "39929970",
+      "41314178",
+      "33137083",
+      "34758318",
+      "34079046",
+      "32054475",
+      "32974985",
+      "39589130",
+      "40654758",
+      "34244796",
+      "37244909",
+      "38806476",
+      "32060051",
+      "42398561",
+      "27983596",
+      "39705007",
+      "42561152",
+      "41388523",
+      "41233338",
+      "42560939",
+      "42020718",
+      "32174324",
+      "34292930"
+    ],
+    "review": [
+      "43104430",
+      "42013480"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

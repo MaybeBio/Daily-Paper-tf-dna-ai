@@ -1,0 +1,249 @@
+{
+  "identity": {
+    "pmid": "43092056",
+    "doi": "10.3390/ijms272210438",
+    "title": "Cis-Regulatory Evolution in Plants from Cis-Trans Interactions and Regulatory Grammar to Crop Improvement."
+  },
+  "content": {
+    "abstract": "Cis-regulatory evolution provides a mechanism for generating phenotypic diversity and adaptive variation that can be exploited in crop improvement. In plants, changes in promoters and other cis-regulatory elements (CREs), together with variation in transcription factors and their interactions, can modify gene expression without necessarily altering protein-coding sequences. This review examines how cis-trans interactions, regulatory grammar, and genomic context shape regulatory innovation, environmental adaptation, and domestication. Case studies involving drought responses, nutrient acquisition, cotton fiber development, fruit quality, protective cuticular traits, photosynthetic specialization, and maize grain yield illustrate how regulatory changes contribute to agronomically relevant phenotypes. We further discuss how gene duplication, polyploidization, structural variation, transposable elements, and chromatin organization generate regulatory diversity. Advances in pangenomics, single-cell and spatial multiomics, precision genome editing, synthetic promoter design, and artificial intelligence are expanding opportunities to identify and test functional regulatory variants. We propose an evolution-guided framework that integrates regulatory discovery, mechanistic characterization, and experimental validation to connect naturally occurring variation with predictive regulatory engineering. Understanding how regulatory effects depend on genetic background, cellular state, and environmental conditions will be essential for translating these discoveries into improved crop performance and climate-adapted crops.",
+    "keywords": [
+      "cis-regulatory elements",
+      "crop domestication",
+      "gene duplication",
+      "pangenome",
+      "plant adaptation",
+      "regulatory grammar"
+    ],
+    "mesh_terms": [
+      "*Crops, Agricultural/genetics",
+      "*Gene Expression Regulation, Plant",
+      "*Evolution, Molecular",
+      "Domestication",
+      "*Regulatory Sequences, Nucleic Acid",
+      "Promoter Regions, Genetic",
+      "Genome, Plant"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guzman, Plinio"
+      ],
+      "short_names": [
+        "Guzman P"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7905-5693"
+      ],
+      "affiliations": [
+        "Center for Research and Advanced Studies of the National Polytechnic Institute, Department of Genetic Engineering, Unidad Irapuato, Irapuato 36824, Guanajuato, Mexico."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guzmán, Plinio",
+        "short_name": "Guzmán P",
+        "identifiers": [
+          "0000-0001-7905-5693"
+        ],
+        "affiliations": [
+          "Center for Research and Advanced Studies of the National Polytechnic Institute, Department of Genetic Engineering, Unidad Irapuato, Irapuato 36824, Guanajuato, Mexico."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092056",
+      "40140332",
+      "31776348",
+      "41910071",
+      "37294468",
+      "42708417",
+      "36608347",
+      "26876195",
+      "28919077",
+      "42643124",
+      "40782710",
+      "42475469",
+      "40240259",
+      "33846596",
+      "34918159",
+      "25375861",
+      "40065399",
+      "40341060",
+      "40369872",
+      "42618745",
+      "38421027",
+      "26673387",
+      "41248615",
+      "42981642",
+      "36018059",
+      "21829493",
+      "37204916",
+      "42884921",
+      "41541662",
+      "23451788",
+      "42625132",
+      "32870731",
+      "42557933",
+      "32553272",
+      "41168720",
+      "32194972",
+      "24467902",
+      "42588840",
+      "39720999",
+      "31177403",
+      "40013512",
+      "40245149",
+      "41544987",
+      "42278408",
+      "35228718",
+      "37402253",
+      "28263319",
+      "36031021",
+      "38187729",
+      "42623441",
+      "41285681",
+      "27193099",
+      "42464962",
+      "40869902",
+      "41768065",
+      "17291162",
+      "34048703",
+      "37549968",
+      "27499678",
+      "29502038",
+      "25303887",
+      "42278532",
+      "39791953",
+      "41826708",
+      "43049206",
+      "42880181",
+      "32179669",
+      "40069082",
+      "42359401",
+      "41467485",
+      "34837823",
+      "41280085",
+      "31740773",
+      "31541440",
+      "42938289",
+      "41906094",
+      "37286742",
+      "23914199",
+      "42897357",
+      "26930114",
+      "41421017",
+      "42189981",
+      "24753598",
+      "26953271",
+      "32031611",
+      "37163660",
+      "34456947",
+      "22660546",
+      "41999049",
+      "40864264",
+      "10849339",
+      "31740772",
+      "32631399",
+      "35258588",
+      "31644801",
+      "26474639",
+      "40075057",
+      "42849814",
+      "33964211",
+      "40446043"
+    ],
+    "review": [
+      "43092056",
+      "40140332",
+      "41910071",
+      "37294468",
+      "42708417",
+      "36608347",
+      "26876195",
+      "42643124",
+      "40240259",
+      "34918159",
+      "42618745",
+      "26673387",
+      "41248615",
+      "42981642",
+      "36018059",
+      "37204916",
+      "42884921",
+      "41541662",
+      "23451788",
+      "42625132",
+      "32870731",
+      "42557933",
+      "32194972",
+      "24467902",
+      "42588840",
+      "40013512",
+      "42278408",
+      "35228718",
+      "37402253",
+      "36031021",
+      "42464962",
+      "41768065",
+      "37549968",
+      "29502038",
+      "42278532",
+      "41826708",
+      "43049206",
+      "42880181",
+      "40069082",
+      "42359401",
+      "41467485",
+      "34837823",
+      "37286742",
+      "42897357",
+      "41421017",
+      "42189981",
+      "34456947",
+      "41999049",
+      "40864264",
+      "42849814"
+    ],
+    "pmc": [
+      "13804275"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210438",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "identity": {
+    "pmid": "43093341",
+    "doi": "10.3390/ph19111756",
+    "title": "Ruthenium(II)-p-Cymene/Ferrocenyl Complexes as Multifunctional Therapeutic Candidates: Integrated Biological Evaluation, Anticancer Mechanisms, Antimicrobial Activity, and Biomolecular Interactions."
+  },
+  "content": {
+    "abstract": "Background/Objectives: Two novel heteronuclear Ru(II)-p-cymene complexes bearing ferrocenyl thioether ligands were synthesized and evaluated for their anticancer and antimicrobial potential. Methods/Results: Both complexes exhibited pronounced antiproliferative activity against human cancer cell lines, with IC(50) values ranging from 8.42 to 24.62 muM after 72 h, showing activity corresponding to the level of activity of standard cisplatin treatment. Mechanistic studies in HeLa cells revealed concentration-dependent cell cycle disruption accompanied by an increased sub-G1 population and only a slight elevation in intracellular reactive oxygen species, without the potential to induce apoptosis, indicating that growth inhibition is predominantly mediated through cytostatic rather than apoptotic mechanisms. In contrast, both compounds displayed substantially lower activity in three-dimensional multicellular tumor spheroids, emphasizing the need to improve tumor penetration and efficacy in physiologically relevant models. The complexes inhibited all microorganisms included in the tested panel, with MIC values ranging from 0.16 to 10 mg/mL; Staphylococcus aureus was the most susceptible strain (MIC = 0.16 mg/mL). Biophysical studies revealed weak-to-moderate DNA binding of both complexes, consistent with a predominantly groove-associated and external binding mode rather than classical intercalation, as supported by fluorescence displacement, viscosity, and molecular docking analyses. Both complexes exhibited moderate-to-high affinity for human serum albumin, while the single-methylene spacer difference resulted in distinct albumin binding-site preferences, highlighting the sensitivity of protein recognition to subtle structural modifications without substantially affecting overall binding affinity. Conclusions: Overall, these Ru(II)-p-cymene/ferrocenyl complexes combine promising antiproliferative and antimicrobial activities with a mechanism of action distinct from cisplatin, representing attractive candidates for further structural optimization aimed at improving selectivity and efficacy in three-dimensional tumor models.",
+    "keywords": [
+      "ROS",
+      "anticancer",
+      "antimicrobial",
+      "ferrocene",
+      "ruthenium"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jankovic, Nenad",
+        "Milovic, Lazar",
+        "Stevanovic, Dragana",
+        "Gligorijevic, Nevenka",
+        "Matic, Jovana",
+        "Kosanic, Marijana",
+        "Jeremic, Svetlana",
+        "Simovic, Ana Rilak"
+      ],
+      "short_names": [
+        "Jankovic N",
+        "Milovic L",
+        "Stevanovic D",
+        "Gligorijevic N",
+        "Matic J",
+        "Kosanic M",
+        "Jeremic S",
+        "Simovic AR"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2295-9410",
+        "ORCID: 0000-0003-3199-0775",
+        "ORCID: 0000-0002-4787-8318",
+        "ORCID: 0009-0000-5410-2350",
+        "ORCID: 0000-0002-5714-7631",
+        "ORCID: 0000-0001-5571-6880",
+        "ORCID: 0000-0001-8731-3605"
+      ],
+      "affiliations": [
+        "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Knezevine Srbije 1A, 34000 Kragujevac, Serbia.",
+        "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Knezevine Srbije 1A, 34000 Kragujevac, Serbia.",
+        "Department of Chemistry, Faculty of Science, University of Kragujevac, Radoja Domanovica 12, 34000 Kragujevac, Serbia.",
+        "Department of Experimental Oncology, Institute for Oncology and Radiology of Serbia, Pasterova 14, 11000 Belgrade, Serbia.",
+        "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Knezevine Srbije 1A, 34000 Kragujevac, Serbia.",
+        "Department of Biology and Ecology, Faculty of Science, University of Kragujevac, Radoja Domanovica 12, 34000 Kragujevac, Serbia.",
+        "Department of Natural and Mathematical Sciences, State University of Novi Pazar, Vuka Karadzica 9, 36300 Novi Pazar, Serbia.",
+        "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Knezevine Srbije 1A, 34000 Kragujevac, Serbia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Janković, Nenad",
+        "short_name": "Janković N",
+        "identifiers": [
+          "0000-0002-2295-9410"
+        ],
+        "affiliations": [
+          "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Kneževine Srbije 1A, 34000 Kragujevac, Serbia."
+        ]
+      },
+      {
+        "full_name": "Milović, Lazar",
+        "short_name": "Milović L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Kneževine Srbije 1A, 34000 Kragujevac, Serbia."
+        ]
+      },
+      {
+        "full_name": "Stevanović, Dragana",
+        "short_name": "Stevanović D",
+        "identifiers": [
+          "0000-0003-3199-0775"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Faculty of Science, University of Kragujevac, Radoja Domanovića 12, 34000 Kragujevac, Serbia."
+        ]
+      },
+      {
+        "full_name": "Gligorijević, Nevenka",
+        "short_name": "Gligorijević N",
+        "identifiers": [
+          "0000-0002-4787-8318"
+        ],
+        "affiliations": [
+          "Department of Experimental Oncology, Institute for Oncology and Radiology of Serbia, Pasterova 14, 11000 Belgrade, Serbia."
+        ]
+      },
+      {
+        "full_name": "Matić, Jovana",
+        "short_name": "Matić J",
+        "identifiers": [
+          "0009-0000-5410-2350"
+        ],
+        "affiliations": [
+          "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Kneževine Srbije 1A, 34000 Kragujevac, Serbia."
+        ]
+      },
+      {
+        "full_name": "Kosanić, Marijana",
+        "short_name": "Kosanić M",
+        "identifiers": [
+          "0000-0002-5714-7631"
+        ],
+        "affiliations": [
+          "Department of Biology and Ecology, Faculty of Science, University of Kragujevac, Radoja Domanovića 12, 34000 Kragujevac, Serbia."
+        ]
+      },
+      {
+        "full_name": "Jeremić, Svetlana",
+        "short_name": "Jeremić S",
+        "identifiers": [
+          "0000-0001-5571-6880"
+        ],
+        "affiliations": [
+          "Department of Natural and Mathematical Sciences, State University of Novi Pazar, Vuka Karadžića 9, 36300 Novi Pazar, Serbia."
+        ]
+      },
+      {
+        "full_name": "Simović, Ana Rilak",
+        "short_name": "Simović AR",
+        "identifiers": [
+          "0000-0001-8731-3605"
+        ],
+        "affiliations": [
+          "Department of Science, Institute for Information Technologies Kragujevac, University of Kragujevac, Liceja Kneževine Srbije 1A, 34000 Kragujevac, Serbia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Pharmaceuticals (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Pharmaceuticals (Basel)"
+    ],
+    "pub_date": "2026 Nov 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093341",
+      "42810157",
+      "37459067",
+      "43027691",
+      "42383459",
+      "33570919",
+      "32688202",
+      "42625429",
+      "26555289",
+      "30942794",
+      "32729376",
+      "32980642",
+      "32208661",
+      "30339386",
+      "37944388",
+      "26818702",
+      "34730582",
+      "32936191",
+      "32597724",
+      "42654099",
+      "24177707",
+      "42475469",
+      "38801789",
+      "39087675",
+      "40339269",
+      "24907976",
+      "31241921",
+      "37651843",
+      "21446672",
+      "30124119",
+      "35671646",
+      "38406993",
+      "41696855",
+      "41260331",
+      "33486198",
+      "29235601",
+      "31146211",
+      "41855637",
+      "30925428",
+      "29400963",
+      "41365071",
+      "30282320",
+      "30101417",
+      "37478780",
+      "32998677",
+      "41637154",
+      "37004320",
+      "42741296",
+      "41016327",
+      "34856444",
+      "35215281",
+      "43101289",
+      "36771026",
+      "30302601",
+      "41768648",
+      "38735072",
+      "26424207",
+      "35335261",
+      "38999167",
+      "33908935",
+      "35786838",
+      "42451649",
+      "36263706",
+      "40802505",
+      "40632111",
+      "42889945",
+      "27293144",
+      "38380977",
+      "32108850",
+      "43056942",
+      "30133276",
+      "39069794",
+      "29058879",
+      "28638907",
+      "41359817",
+      "33375289",
+      "42006824",
+      "25712889",
+      "30762123",
+      "43005466",
+      "27435011",
+      "31689626",
+      "36801621",
+      "29803995",
+      "40644785",
+      "41195438",
+      "40701010",
+      "22266461",
+      "27273962",
+      "27383651",
+      "30686264",
+      "42186346",
+      "34029541",
+      "30831392",
+      "34555601",
+      "41874818",
+      "27838485",
+      "42973237",
+      "27657170",
+      "33973771"
+    ],
+    "review": [
+      "43093341",
+      "29058879"
+    ],
+    "pmc": [
+      "13807357"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ph19111756",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

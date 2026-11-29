@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "pmid": "43066817",
+    "doi": "10.1007/s00894-026-07068-w",
+    "title": "ChEMBL-referenced benchmarking and long-timescale molecular dynamics prioritization of KDM5B-binding candidates."
+  },
+  "content": {
+    "abstract": "CONTEXT: KDM5B is an Fe(II)- and 2-oxoglutarate-dependent Jumonji C-domain histone demethylase implicated in tumor progression, cellular plasticity, drug-tolerant persistence, and resistance to anticancer therapies. Development of selective KDM5B inhibitors remains challenging because the catalytic metal- and cofactor-binding regions are highly conserved among KDM5 paralogs and related 2-oxoglutarate-dependent enzymes. In this study, a ChEMBL-referenced structure-based screening and long-timescale molecular dynamics workflow was used to prioritize compounds targeting the 2-oxoglutarate-binding pocket of KDM5B. Approximately 185.000 compounds were screened, including epigenetic-focused commercial libraries and KDM-associated compounds retrieved from ChEMBL. Nine top-ranked candidates showed substantially more favorable docking scores than the crystallographic ligand N-oxalylglycine (NOG) and adopted predicted bidentate metal-binding geometries. Following ADME assessment, 50 ns molecular dynamics simulations, and MM-GBSA analysis, Z17917085 (Z85) showed the most favorable binding-energy estimate (-42.11 +/- 3.58 kcal/mol), whereas Z56945632 (Z32) and the reference inhibitor CHEMBL5409100 (C00) yielded comparable estimates of -22.36 +/- 6.34 and -22.05 +/- 6.65 kcal/mol, respectively. During 500 ns simulations, C00 most effectively preserved its initial binding geometry and hydrogen-bond network. Z32 displayed greater positional variability but retained high-occupancy protein interactions and transient Mn(II) re-engagement, whereas Z85 underwent substantial reorientation, with weaker hydrogen-bond persistence and minimal metal contact. These results prioritize Z32 and Z85 as computational candidates for experimental evaluation and demonstrate that long-timescale trajectory analysis can distinguish binding behaviors that are not evident from docking scores or endpoint binding-energy estimates alone. METHODS: The crystal structure of the KDM5B catalytic domain bound to NOG (PDB ID: 5A1F), containing Mn(II) as the crystallographic surrogate for Fe(II), was prepared using the Protein Preparation Wizard and Prime in the Schrodinger Suite 2026-2 with the OPLS4 force field. Ligands were prepared using LigPrep and Epik, and hierarchical virtual screening was performed with Glide using HTVS, SP, and XP docking. The docking protocol was validated by redocking NOG, yielding a heavy-atom RMSD of 0.93 A. ADME properties were predicted using QikProp. Molecular dynamics simulations were performed with GROMACS 2021.3. Systems were constructed using CHARMM-GUI, with the CHARMM36m force field for KDM5B, CGenFF parameters for the ligands, and TIP3P water at 0.15 M NaCl. After energy minimization and NVT/NPT equilibration at 310 K and 1 bar, prioritized complexes were subjected to initial 50 ns simulations followed by 500 ns production simulations for selected compounds. MM-GBSA binding-energy estimates were calculated from the final 10 ns of the 50 ns trajectories using gmx_MMPBSA. Protein and ligand RMSD and Mn(II)-ligand minimum-distance profiles were analyzed using GROMACS, while protein-ligand hydrogen-bond occupancies were evaluated using VMD.",
+    "keywords": [
+      "Histone demethylase",
+      "KDM5B",
+      "MM-GBSA",
+      "Molecular docking",
+      "Molecular dynamics simulations",
+      "Structure-based virtual screening"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Jumonji Domain-Containing Histone Demethylases/chemistry/antagonists & inhibitors/metabolism",
+      "Protein Binding",
+      "*Repressor Proteins/chemistry/antagonists & inhibitors/metabolism",
+      "Binding Sites",
+      "Humans",
+      "Molecular Docking Simulation",
+      "*Nuclear Proteins/chemistry/antagonists & inhibitors/metabolism",
+      "Ligands",
+      "Benchmarking",
+      "*Enzyme Inhibitors/chemistry/pharmacology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bostancioglu, Safiye Merve",
+        "Acar, Ahmet"
+      ],
+      "short_names": [
+        "Bostancioglu SM",
+        "Acar A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0239-3966",
+        "ORCID: 0000-0002-2478-8029"
+      ],
+      "affiliations": [
+        "Department of Biological Sciences, Middle East Technical University, Universiteler Mah. Dumlupinar Bulvari 1, Cankaya, Ankara, 06800, Turkey. mervebos@metu.edu.tr.",
+        "Department of Biological Sciences, Middle East Technical University, Universiteler Mah. Dumlupinar Bulvari 1, Cankaya, Ankara, 06800, Turkey. acara@metu.edu.tr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bostancioglu, Safiye Merve",
+        "short_name": "Bostancioglu SM",
+        "identifiers": [
+          "0000-0002-0239-3966"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Middle East Technical University, Universiteler Mah. Dumlupınar Bulvarı 1, Çankaya, Ankara, 06800, Turkey. mervebos@metu.edu.tr."
+        ]
+      },
+      {
+        "full_name": "Acar, Ahmet",
+        "short_name": "Acar A",
+        "identifiers": [
+          "0000-0002-2478-8029"
+        ],
+        "affiliations": [
+          "Department of Biological Sciences, Middle East Technical University, Universiteler Mah. Dumlupınar Bulvarı 1, Çankaya, Ankara, 06800, Turkey. acara@metu.edu.tr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular modeling"
+    ],
+    "journal_abbrev": [
+      "J Mol Model"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 01:18",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43066817",
+      "42371179",
+      "43056942",
+      "42804025",
+      "42747587",
+      "26645689",
+      "42721895",
+      "41045314",
+      "42043606",
+      "41505486",
+      "42927678",
+      "42448416",
+      "42868195",
+      "42412272",
+      "29334340",
+      "43062548",
+      "42584524",
+      "38084766",
+      "42614575",
+      "31805991",
+      "42106528",
+      "27214403",
+      "28827149",
+      "42561603",
+      "42470472",
+      "42785137",
+      "32883639",
+      "33164832",
+      "43037747",
+      "42836876",
+      "40973684",
+      "30324898",
+      "29718775",
+      "42418067",
+      "42357552",
+      "42118388",
+      "41442824",
+      "42011130",
+      "42742834",
+      "42356587",
+      "42413396",
+      "41621295",
+      "41097339",
+      "40737296",
+      "38385447",
+      "28393677",
+      "27494802",
+      "39703994",
+      "39101505",
+      "37549730",
+      "41483315",
+      "40126695",
+      "41780347",
+      "30557817",
+      "40033499",
+      "42794684",
+      "39480515",
+      "41465468",
+      "42708318",
+      "29156380",
+      "28605994",
+      "27145135",
+      "42941974",
+      "42390567",
+      "32120300",
+      "42241776",
+      "37698347",
+      "38204222",
+      "38954072",
+      "42732698",
+      "42714666",
+      "41084624",
+      "41544341",
+      "33954055",
+      "39163297",
+      "41817950",
+      "39604351",
+      "42703730",
+      "41493642",
+      "42515804",
+      "30411639",
+      "29557724",
+      "38149858",
+      "37120484",
+      "24875451",
+      "42936911",
+      "41253052",
+      "41447508",
+      "41934829",
+      "42976567",
+      "29883916",
+      "32471245",
+      "42714811",
+      "36745307",
+      "42753515",
+      "40996455",
+      "38775995",
+      "42344112",
+      "42732699",
+      "22420752"
+    ],
+    "review": [
+      "43066817",
+      "32883639"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s00894-026-07068-w",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

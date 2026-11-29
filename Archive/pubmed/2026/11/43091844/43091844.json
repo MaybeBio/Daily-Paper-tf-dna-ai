@@ -1,0 +1,300 @@
+{
+  "identity": {
+    "pmid": "43091844",
+    "doi": "10.3390/ijms272210216",
+    "title": "Genome-Wide CRISPR Screening Identifies NAPRT as a Key Regulator of Human Adipogenesis."
+  },
+  "content": {
+    "abstract": "Adipocyte differentiation is central to adipose-tissue homeostasis, but its regulatory landscape remains incompletely defined in human cells. Here, we perform a genome-wide CRISPR/Cas9 knockout screen in oleic acid-differentiated human SW872 preadipocytes to identify functional regulators of white adipogenesis. The screens nominate hundreds of adipogenesis-regulating genes, and integration with human genetic evidence prioritizes nicotinate phosphoribosyltransferase (NAPRT) as a prominent player. NAPRT loss increases lipid accumulation and PPARgamma abundance, reduces intracellular nicotinamide adenine dinucleotide (NAD(+)), and diminishes cytosolic beta-catenin. Supplementation with nicotinamide mononucleotide restored NAD(+) and partially reversed the signaling and adipogenic phenotypes, linking NAPRT-dependent NAD(+) biosynthesis to WNT/beta-catenin activity. Finally, deep learning-guided virtual screening nominates quinacrine as a candidate NAPRT inhibitor, and a lysate-based thermal shift assay shows quinacrine-dependent destabilization of NAPRT. These findings identify NAPRT as a metabolic regulator of human adipogenesis and connect NAD(+) availability to WNT-dependent adipocyte fate control.",
+    "keywords": [
+      "CRISPR",
+      "NAD+",
+      "NAPRT",
+      "WNT",
+      "adipogenesis",
+      "quinacrine"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Adipogenesis/genetics",
+      "NAD/metabolism",
+      "Adipocytes/metabolism/cytology",
+      "Wnt Signaling Pathway",
+      "*CRISPR-Cas Systems",
+      "PPAR gamma/metabolism",
+      "Cell Differentiation/genetics",
+      "beta Catenin/metabolism",
+      "Cell Line",
+      "Pentosyltransferases"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liang, Ruipu",
+        "Fan, Shuangshuang",
+        "Ma, Shuwen",
+        "Ma, Wenqing",
+        "Zuo, Zhuo",
+        "Zhong, Chunge",
+        "Fei, Teng"
+      ],
+      "short_names": [
+        "Liang R",
+        "Fan S",
+        "Ma S",
+        "Ma W",
+        "Zuo Z",
+        "Zhong C",
+        "Fei T"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9620-0450"
+      ],
+      "affiliations": [
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+        "School of Science, Liaodong University, Dandong 118003, China.",
+        "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+        "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+        "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liang, Ruipu",
+        "short_name": "Liang R",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Shuangshuang",
+        "short_name": "Fan S",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Shuwen",
+        "short_name": "Ma S",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Wenqing",
+        "short_name": "Ma W",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      },
+      {
+        "full_name": "Zuo, Zhuo",
+        "short_name": "Zuo Z",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      },
+      {
+        "full_name": "Zhong, Chunge",
+        "short_name": "Zhong C",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China.",
+          "School of Science, Liaodong University, Dandong 118003, China."
+        ]
+      },
+      {
+        "full_name": "Fei, Teng",
+        "short_name": "Fei T",
+        "identifiers": [
+          "0000-0001-9620-0450"
+        ],
+        "affiliations": [
+          "Interdisciplinary Research Center for Brain-Computer Interface, Key Laboratory of Bioresource Research and Development of Liaoning Province, College of Life and Health Sciences, Northeastern University, Shenyang 110819, China.",
+          "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang 110819, China.",
+          "Key Laboratory of Data Analytics and Optimization for Smart Industry, Northeastern University, Ministry of Education, Shenyang 110819, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091844",
+      "38632591",
+      "24982018",
+      "40113573",
+      "32919095",
+      "27592552",
+      "31936603",
+      "32326181",
+      "24850830",
+      "43078442",
+      "18203713",
+      "31152927",
+      "26109067",
+      "23689589",
+      "27864366",
+      "26313919",
+      "38367915",
+      "24798646",
+      "42788471",
+      "24530909",
+      "37429144",
+      "25986621",
+      "26383960",
+      "15308623",
+      "20851881",
+      "26780430",
+      "27295344",
+      "36770640",
+      "18174026",
+      "17464333",
+      "40769964",
+      "19558791",
+      "19577541",
+      "32970728",
+      "25847080",
+      "36380113",
+      "23497794",
+      "22729939",
+      "21459326",
+      "19141617",
+      "32720112",
+      "31752244",
+      "26595172",
+      "18584948",
+      "21760632",
+      "40746960",
+      "38185452",
+      "36197339",
+      "40446748",
+      "23314288",
+      "25943560",
+      "25911323",
+      "35263629",
+      "39337708",
+      "36152739",
+      "24300824",
+      "33712067",
+      "23943621",
+      "31013762",
+      "33743412",
+      "28779110",
+      "29158057",
+      "23887690",
+      "41723276",
+      "33021719",
+      "28420144",
+      "39847995",
+      "30597201",
+      "35921899",
+      "42511811",
+      "26498061",
+      "29579399",
+      "23792141",
+      "26333491",
+      "33228780",
+      "32601291",
+      "27653985",
+      "41896947",
+      "24232498",
+      "25979161",
+      "22818712",
+      "21135128",
+      "23280878",
+      "37259338",
+      "28242765",
+      "26675378",
+      "23583383",
+      "26201865",
+      "23517917",
+      "42860190",
+      "23605563",
+      "20368440",
+      "27504979",
+      "42925766",
+      "42455636",
+      "39289148",
+      "28496206",
+      "27733019",
+      "21798269",
+      "25548260"
+    ],
+    "review": [
+      "43091844",
+      "25986621",
+      "36152739"
+    ],
+    "pmc": [
+      "13802401"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210216",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

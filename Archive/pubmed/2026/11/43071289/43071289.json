@@ -1,0 +1,276 @@
+{
+  "identity": {
+    "pmid": "43071289",
+    "doi": "10.1007/s12015-026-11286-3",
+    "title": "Molecular Targets of MSC Osteogenic Differentiation: Calcium Phosphates Versus Calcium Chelidonate (Comparative Review with In Silico Simulation)."
+  },
+  "content": {
+    "abstract": "Calcium phosphates (CPs) are small molecules traditionally used in bone tissue engineering as implants, coatings, and drug-delivery systems. They act locally on mesenchymal stromal/stem cells by releasing calcium and inorganic phosphate ions, activating well-characterized osteogenesis-related target genes and signaling pathways. CPs up-regulate canonical osteogenic factors, including bone morphogenetic proteins (BMPs), the transcription factors RUNX2 and SOX9, and osteogenic markers ALPL, COL1A1, OPN, OCN, OPG. In contrast, other small molecules, such as calcium chelidonate (ChCa), have demonstrated osteoinductive properties in vitro and in vivo, yet their molecular-genetic mechanisms remain unknown. Here, we present a comparative analysis combining a literature review for CPs with in silico gene-expression predictions for ChCa. Candidate genes were compiled from three functional groups (osteogenesis, calcium transport, and inflammation) based on GeneCards and PubMed searches, with the direction of CP-mediated regulation classified according to experimental evidence. For ChCa, transcriptional modulation was predicted using DIGEP-Pred2.0. The regulatory profiles were compared using Gwet AC1 coefficient. The comparison is methodologically asymmetric, and our findings should therefore be viewed as hypothesis-generating rather than conclusive. Unlike CPs, the predicted regulatory profile of ChCa reveals a distinct pattern: it maintains up-regulation of BMP2, up-regulates SP7, SATB2, SPP1, and SPARC, but simultaneously drives down-regulation of other canonical osteogenic markers (RUNX2, ALPL, COL1A1, OCN, OPG, and SOX9). Notably, for calcium transport genes, the predictions for ChCa overlap with those previously reported for chelidonic acid, suggesting a possible link to calcium ion handling. This distinct regulatory signature is consistent with the hypothesis that CPs and ChCa may exert their osteogenic effects through different molecular mechanisms, possibly redundant, that converge on the same functional outcome. If such predictions are confirmed experimentally, ChCa could emerge as a promising candidate for treating bone disorders.",
+    "keywords": [
+      "In silico analysis",
+      "Bone tissue engineering",
+      "Calcium chelidonate",
+      "Calcium phosphate biomaterials",
+      "Mesenchymal stromal/stem cells",
+      "Small molecules"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Humans",
+      "*Calcium Phosphates/pharmacology",
+      "*Cell Differentiation/drug effects/genetics",
+      "Computer Simulation",
+      "*Mesenchymal Stem Cells/cytology/drug effects/metabolism",
+      "*Osteogenesis/drug effects/genetics",
+      "Pyrans"
+    ],
+    "pub_types": [
+      "Comparative Study",
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gorokhova, Anna",
+        "Nasibov, Temur",
+        "Khlusov, Igor",
+        "Litvinova, Larisa",
+        "Sharkeev, Yurii"
+      ],
+      "short_names": [
+        "Gorokhova A",
+        "Nasibov T",
+        "Khlusov I",
+        "Litvinova L",
+        "Sharkeev Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8401-7181",
+        "ORCID: 0000-0002-8056-3967",
+        "ORCID: 0000-0003-3465-8452",
+        "ORCID: 0000-0001-5231-6910",
+        "ORCID: 0000-0001-5037-245X"
+      ],
+      "affiliations": [
+        "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia.",
+        "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia.",
+        "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia.",
+        "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia. khlusov.ia@ssmu.ru.",
+        "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia. khlusov.ia@ssmu.ru.",
+        "Center for Immunology and Cellular Biotechnologies, Immanuel Kant Baltic Federal University, 236041, Kaliningrad, Russia.",
+        "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gorokhova, Anna",
+        "short_name": "Gorokhova A",
+        "identifiers": [
+          "0000-0001-8401-7181"
+        ],
+        "affiliations": [
+          "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia."
+        ]
+      },
+      {
+        "full_name": "Nasibov, Temur",
+        "short_name": "Nasibov T",
+        "identifiers": [
+          "0000-0002-8056-3967"
+        ],
+        "affiliations": [
+          "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia.",
+          "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia."
+        ]
+      },
+      {
+        "full_name": "Khlusov, Igor",
+        "short_name": "Khlusov I",
+        "identifiers": [
+          "0000-0003-3465-8452"
+        ],
+        "affiliations": [
+          "Department of Morphology and General Pathology, Siberian State Medical University, 634050, Tomsk, Russia. khlusov.ia@ssmu.ru.",
+          "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia. khlusov.ia@ssmu.ru."
+        ]
+      },
+      {
+        "full_name": "Litvinova, Larisa",
+        "short_name": "Litvinova L",
+        "identifiers": [
+          "0000-0001-5231-6910"
+        ],
+        "affiliations": [
+          "Center for Immunology and Cellular Biotechnologies, Immanuel Kant Baltic Federal University, 236041, Kaliningrad, Russia."
+        ]
+      },
+      {
+        "full_name": "Sharkeev, Yurii",
+        "short_name": "Sharkeev Y",
+        "identifiers": [
+          "0000-0001-5037-245X"
+        ],
+        "affiliations": [
+          "Laboratory of Physics of Nanostructured Biocomposites, Panin Institute of Strength Physics and Materials Science of Siberian Branch of Russian Academy of Sciences, 634055, Tomsk, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Stem cell reviews and reports"
+    ],
+    "journal_abbrev": [
+      "Stem Cell Rev Rep"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Comparative Study",
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 17:32",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43071289",
+      "39614929",
+      "26828589",
+      "20362069",
+      "31926336",
+      "31742679",
+      "41720464",
+      "32484035",
+      "23827457",
+      "24666017",
+      "31752206",
+      "30991228",
+      "28402265",
+      "27650895",
+      "41797242",
+      "28222767",
+      "42278535",
+      "40948014",
+      "38500202",
+      "31857257",
+      "18557767",
+      "23935395",
+      "18832592",
+      "33419255",
+      "23752904",
+      "28486190",
+      "27607236",
+      "40062549",
+      "27287253",
+      "17290432",
+      "23038605",
+      "42811710",
+      "23891395",
+      "32204349",
+      "35672672",
+      "24279868",
+      "41088057",
+      "26478571",
+      "41184110",
+      "40724884",
+      "20196644",
+      "21810479",
+      "37530537",
+      "42002781",
+      "31269454",
+      "31052494",
+      "24998670",
+      "28202997",
+      "31896066",
+      "39851564",
+      "32684523",
+      "30443989",
+      "33798004",
+      "39093007",
+      "21743293",
+      "34783166",
+      "25379789",
+      "30010216",
+      "33086948",
+      "24625139",
+      "39561180",
+      "30362184",
+      "41291922",
+      "35987514",
+      "20822481",
+      "35817340",
+      "41258401",
+      "29882479",
+      "28494141",
+      "24498882",
+      "25187572",
+      "31744386",
+      "23074475",
+      "28595186",
+      "31485621",
+      "41559455",
+      "28456657",
+      "42378842",
+      "40653464",
+      "31632013",
+      "32410261",
+      "31465298",
+      "29677546",
+      "30267882",
+      "23150386",
+      "30844570",
+      "23092172",
+      "28351289",
+      "41865109",
+      "33846764",
+      "33946412",
+      "33770338",
+      "22733430",
+      "35663324",
+      "29386057",
+      "23897753",
+      "28395271",
+      "33173996",
+      "23517179",
+      "23473758"
+    ],
+    "review": [
+      "43071289",
+      "31926336"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1007/s12015-026-11286-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-SOX9-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3568",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

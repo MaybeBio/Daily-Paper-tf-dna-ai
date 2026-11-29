@@ -1,0 +1,255 @@
+{
+  "identity": {
+    "pmid": "43072981",
+    "doi": "10.1016/S1875-5364(26)61118-1",
+    "title": "Hydrolyzed ginsenosides of Panax notoginseng flowers attenuate alcoholic liver disease by inhibiting oxidative stress and lipid accumulation."
+  },
+  "content": {
+    "abstract": "Alcoholic liver disease (ALD) remains a major health burden with limited therapeutic options. Although the roots and leaves of Panax notoginseng show hepatoprotection, the potential of P. notoginseng flowers (PNF) against ALD remains unclear. Notably, PNF exhibits solvent-dependent chemical profiles, with predominant ginsenosides undergoing significant hydrolysis at the C-3 position when extracted with water rather than methanol. This study evaluated the influence of ginsenoside hydrolysis on the protective efficacy of PNF against ALD by comparing water-extracted PNF saponins (WPNFS) and methanolic extracts (MPNFS). HPLC-UV was used to characterize the chemical profiles. In vitro models, including oleic acid-induced hepatic steatosis and H(2)O(2)-induced oxidative stress, were utilized to assess their bioactivity, while a chronic-binge ethanol feeding animal model was employed to evaluate in vivo efficacy. Network pharmacology and molecular docking identified potential targets, which were further validated through functional assays. The results indicated that WPNFS more effectively reduced lipid accumulation and mitochondrial ROS generation than MPNFS in vitro, and attenuated ethanol-induced hepatic inflammation, oxidative stress, and hepatic steatosis in the chronic-binge mouse model. Mechanistically, WPNFS activated the AMP-activated protein kinase (AMPK) pathway to promote lipid catabolism and upregulated the nuclear factor erythroid 2-related factor 2 (NRF2) pathway to enhance antioxidant defenses. Compound C (an AMPK inhibitor) and ML385 (an NRF2 inhibitor) abolished the benefits of WPNFS, confirming the involvement of these pathways. Structural analyses indicated that hydrolyzed ginsenosides in WPNFS have enhanced bioactivity. In conclusion, hydrolyzed ginsenosides from PNF mitigate alcohol-induced liver injury via dual activation of the AMPK and NRF2 pathways, offering a promising phytotherapeutic strategy for managing ALD.",
+    "keywords": [
+      "Alcoholic liver disease",
+      "Hydrolyzed ginsenosides",
+      "Oxidative stress",
+      "Panax notoginseng flowers",
+      "Steatosis"
+    ],
+    "mesh_terms": [
+      "*Oxidative Stress/drug effects",
+      "Animals",
+      "Flowers/chemistry",
+      "*Panax notoginseng/chemistry",
+      "*Ginsenosides/chemistry/pharmacology/administration & dosage",
+      "*Liver Diseases, Alcoholic/drug therapy/metabolism",
+      "Mice",
+      "*Lipid Metabolism/drug effects",
+      "Hydrolysis",
+      "Male",
+      "NF-E2-Related Factor 2/metabolism",
+      "Humans",
+      "Mice, Inbred C57BL",
+      "*Drugs, Chinese Herbal/chemistry/administration & dosage",
+      "AMP-Activated Protein Kinases/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shen, Hong",
+        "Ma, Lijuan",
+        "Wang, Kanghui",
+        "Zhou, Junyi",
+        "Liu, Jiayue",
+        "Wan, Jianbo"
+      ],
+      "short_names": [
+        "Shen H",
+        "Ma L",
+        "Wang K",
+        "Zhou J",
+        "Liu J",
+        "Wan J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China; First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China.",
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Macau University of Science and Technology, Macao SAR, China; The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China.",
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China.",
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China.",
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China.",
+        "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China; Guangdong-Hong Kong-Macao Joint Laboratory for New Drug Screening, University of Macau, Macao SAR, China. Electronic address: jbwan@um.edu.mo."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shen, Hong",
+        "short_name": "Shen H",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China; First Affiliated Hospital of Gannan Medical University, Ganzhou 341000, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Lijuan",
+        "short_name": "Ma L",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Macau University of Science and Technology, Macao SAR, China; The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Kanghui",
+        "short_name": "Wang K",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Junyi",
+        "short_name": "Zhou J",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Jiayue",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China."
+        ]
+      },
+      {
+        "full_name": "Wan, Jianbo",
+        "short_name": "Wan J",
+        "identifiers": [],
+        "affiliations": [
+          "The State Key Laboratory of Mechanism and Quality of Chinese Medicine, Institute of Chinese Medical Sciences, University of Macau, Macao SAR, China; Guangdong-Hong Kong-Macao Joint Laboratory for New Drug Screening, University of Macau, Macao SAR, China. Electronic address: jbwan@um.edu.mo."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chinese journal of natural medicines"
+    ],
+    "journal_abbrev": [
+      "Chin J Nat Med"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 23:31",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43072981",
+      "37321425",
+      "39388920",
+      "36300841",
+      "39551284",
+      "42431285",
+      "31906014",
+      "27620662",
+      "38458086",
+      "41809881",
+      "33406386",
+      "32526241",
+      "41320674",
+      "39862944",
+      "40243734",
+      "39929419",
+      "25665731",
+      "41683226",
+      "41110354",
+      "41455169",
+      "24170703",
+      "41690038",
+      "26305715",
+      "41172784",
+      "38588984",
+      "41373985",
+      "41308396",
+      "42868833",
+      "28534819",
+      "41139042",
+      "42501550",
+      "40885093",
+      "27229011",
+      "30580553",
+      "34527173",
+      "26477799",
+      "34041517",
+      "38981149",
+      "41016299",
+      "33353102",
+      "29068139",
+      "39298826",
+      "41692775",
+      "39216301",
+      "31678598",
+      "39179055",
+      "40347464",
+      "39091710",
+      "30630510",
+      "37634749",
+      "41974644",
+      "38445528",
+      "42167556",
+      "33977953",
+      "41980338",
+      "41353882",
+      "33204402",
+      "24272968",
+      "29964319",
+      "41365192",
+      "41302431",
+      "37217972",
+      "42811436",
+      "38072293",
+      "34999396",
+      "40368273",
+      "36235592",
+      "26634892",
+      "40975041",
+      "37455138",
+      "41197410",
+      "38244950",
+      "36870291",
+      "41636749",
+      "38906339",
+      "32965675",
+      "39270893",
+      "30030101",
+      "38823872",
+      "43031540",
+      "42392743",
+      "30037014",
+      "26341692",
+      "33719895",
+      "41199365",
+      "32630596",
+      "30235447",
+      "38796918",
+      "41990925",
+      "38833791",
+      "41907553",
+      "41162781",
+      "39221774",
+      "36773597",
+      "40362898",
+      "25362106",
+      "42586276",
+      "30826410",
+      "34116071",
+      "28677809"
+    ],
+    "review": [
+      "43072981",
+      "30580553"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1105",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

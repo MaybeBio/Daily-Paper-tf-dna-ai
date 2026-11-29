@@ -1,0 +1,445 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.26.769524",
+  "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+  "doi": "10.64898/2026.11.26.769524",
+  "abstract": "Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks. Results: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3 Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under the receiver operating characteristic curve (AUROC) of 0.875. It performed comparably to Evo 2, a generalist model with about 15 times more parameters, and better than Nucleotide Transformer v3. The model also recognized mutations that disrupt start codons or introduce premature stop codons in S. cerevisiae and the blast fungus Pyricularia oryzae. Its scores for missense variants, computed from DNA alone, correlated with those of protein language models in S. cerevisiae and two Fusarium species (Pearson correlation 0.57-0.75). After fine-tuning, FunDLM-Small-1024bp identified supernumerary chromosome sequences in four Pyricularia isolates not used for training (average precision 0.884), and FunDLM-Medium-1024bp recognized centromeres on a chromosome withheld from training (AUROC 0.908). Fine-tuned models also predicted three histone modifications in an isolate and on chromosomes not used for training (AUROC 0.910-0.996). Conclusions: FunDLM provides reusable sequence representations for assessing functional impacts of fungal variants as well as annotation of genomic and epigenomic features. The released models, data, code, and benchmarks support applications across fungal species.",
+  "authors": [
+    "Nikesh Gyawali",
+    "Azam Moradi",
+    "Ravi Bika",
+    "Lidia Calderon",
+    "Hui Liu",
+    "Jose C. Huguet-Tapia",
+    "Carson Andorf",
+    "HyeSeon Kim",
+    "David E. Cook",
+    "Frank White",
+    "Doina Caragea",
+    "Sanzhen Liu"
+  ],
+  "published_date": "2026-11-27",
+  "updated_date": "2026-11-27T23:10:11Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T00:09:54Z",
+        "timestamp": 1795824594007,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                27
+              ]
+            ],
+            "date-time": "2026-11-27T00:00:00Z",
+            "timestamp": 1795737600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Institute of Food and Agriculture (USDA NIFA)",
+          "award": [
+            "2021-67013-35724"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2021-67013-35724"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/05qx3fv49",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "U.S. National Science Foundation",
+          "award": [
+            "2011500"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2011500"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/021nxhr62",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "U.S. National Science Foundation",
+          "award": [
+            "2311738"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2311738"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/021nxhr62",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "U.S. National Science Foundation",
+          "award": [
+            "2603366"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2603366"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/021nxhr62",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks.\n\nResults: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3 Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under the receiver operating characteristic curve (AUROC) of 0.875. It performed comparably to Evo 2, a generalist model with about 15 times more parameters, and better than Nucleotide Transformer v3. The model also recognized mutations that disrupt start codons or introduce premature stop codons in S. cerevisiae and the blast fungus Pyricularia oryzae. Its scores for missense variants, computed from DNA alone, correlated with those of protein language models in S. cerevisiae and two Fusarium species (Pearson correlation 0.57-0.75). After fine-tuning, FunDLM-Small-1024bp identified supernumerary chromosome sequences in four Pyricularia isolates not used for training (average precision 0.884), and FunDLM-Medium-1024bp recognized centromeres on a chromosome withheld from training (AUROC 0.908). Fine-tuned models also predicted three histone modifications in an isolate and on chromosomes not used for training (AUROC 0.910-0.996).\n\nConclusions: FunDLM provides reusable sequence representations for assessing functional impacts of fungal variants as well as annotation of genomic and epigenomic features. The released models, data, code, and benchmarks support applications across fungal species.</jats:p>",
+      "DOI": "10.64898/2026.11.26.769524",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T23:10:11Z",
+        "timestamp": 1795821011000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "FunDLM: A Foundation DNA Language Model for Fungi"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Nikesh",
+          "family": "Gyawali",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Azam",
+          "family": "Moradi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ravi",
+          "family": "Bika",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lidia",
+          "family": "Calderon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hui",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jose C.",
+          "family": "Huguet-Tapia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Florida;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Carson",
+          "family": "Andorf",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United States Department of Agriculture, Agricultural Research Service"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "HyeSeon",
+          "family": "Kim",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "United States Department of Agriculture, Agricultural Research Service"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David E.",
+          "family": "Cook",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Frank",
+          "family": "White",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Florida;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Doina",
+          "family": "Caragea",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sanzhen",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kansas State University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.26.769524",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T23:10:11Z",
+        "timestamp": 1795821011000
+      },
+      "score": 70.88273,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.26.769524"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.26.769524",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

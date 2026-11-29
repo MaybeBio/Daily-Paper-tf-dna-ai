@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "pmid": "43070929",
+    "doi": "10.1002/cphc.70632",
+    "title": "DNA Mechanics Encodes the Functional Identity of Bound Proteins."
+  },
+  "content": {
+    "abstract": "The mechanical deformation of DNA by bound proteins encodes functional information beyond direct sequence readout, yet a systematic thermodynamic comparison across protein functional classes has been lacking. We interpret 3411 RCSB crystal structures of protein-DNA complexes as an empirical structural ensemble within a statistical-mechanical framework, and extract, without simulation, class-specific stiffness tensors, free-energy landscapes, and anharmonic twist-potential expansions from 58,875 base-pair step vectors obtained with reference-frame parameter extraction. The six major functional classes impose statistically distinguishable mechanical states, with bending persistence lengths spanning 35-77 nm. Twist-bend coupling is not universal but scales with function-weakest in polymerases and strongest in the topoisomerases and restriction enzymes that physically wind and cleave DNA-and this ordering survives matching for local sequence composition. A random forest trained on these mechanical descriptors recovers the bound protein's functional class at balanced accuracy 0.66 after correcting for protein-level redundancy in the crystallographic ensemble; the mechanical signal is largely redundant with, rather than dominant over, local sequence composition, so the class signatures encode function in directly interpretable physical units rather than merely restating sequence. A quartic expansion of the per-class twist landscape is single-welled throughout and yields class-specific torsional stiffnesses that are statistically resolved between polymerases and restriction enzymes.",
+    "keywords": [
+      "DNA mechanics",
+      "DNA recognition",
+      "elasticity",
+      "statistical mechanics",
+      "twist-bend coupling"
+    ],
+    "mesh_terms": [
+      "*DNA/chemistry/metabolism",
+      "Thermodynamics",
+      "Nucleic Acid Conformation",
+      "*DNA-Binding Proteins/chemistry/metabolism",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Choudhary, Shrawan Kumar",
+        "Bhattacherjee, Arnab"
+      ],
+      "short_names": [
+        "Choudhary SK",
+        "Bhattacherjee A"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-9016-0275",
+        "ORCID: 0000-0002-7714-2619"
+      ],
+      "affiliations": [
+        "School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi, India.",
+        "School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Choudhary, Shrawan Kumar",
+        "short_name": "Choudhary SK",
+        "identifiers": [
+          "0000-0001-9016-0275"
+        ],
+        "affiliations": [
+          "School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi, India."
+        ]
+      },
+      {
+        "full_name": "Bhattacherjee, Arnab",
+        "short_name": "Bhattacherjee A",
+        "identifiers": [
+          "0000-0002-7714-2619"
+        ],
+        "affiliations": [
+          "School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chemphyschem : a European journal of chemical physics and physical chemistry"
+    ],
+    "journal_abbrev": [
+      "Chemphyschem"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070929",
+      "26638896",
+      "19932116",
+      "10891271",
+      "17277419",
+      "9518483",
+      "7632878",
+      "30999490",
+      "11724532",
+      "26244743",
+      "19368891",
+      "18764298",
+      "15306458",
+      "16361335",
+      "30192578",
+      "34005944",
+      "16236314",
+      "10966775",
+      "10222198",
+      "12217688",
+      "20334529",
+      "17930081",
+      "15165850",
+      "10733977",
+      "11350169",
+      "8303294",
+      "25313048",
+      "40673435",
+      "10373369",
+      "25026169",
+      "11563911",
+      "15663934",
+      "17900341",
+      "16427082",
+      "28598642",
+      "33876759",
+      "9782776",
+      "9551098",
+      "9736707",
+      "20858430",
+      "8735272",
+      "39177087",
+      "21090816",
+      "30368746",
+      "14571384",
+      "8075070",
+      "9545372",
+      "11846562",
+      "11724529",
+      "11742344",
+      "11724533",
+      "34847218",
+      "10096873",
+      "12867987",
+      "10064699",
+      "10669612",
+      "34792150",
+      "15342239",
+      "42475469",
+      "30933978",
+      "16698780",
+      "21386590",
+      "7563085",
+      "12935174",
+      "16513133",
+      "27309278",
+      "19433506",
+      "12744707",
+      "3233199",
+      "17947319",
+      "11812262",
+      "21230499",
+      "15306459",
+      "42988856",
+      "10843851",
+      "15326602",
+      "11183776",
+      "15003447",
+      "10946233",
+      "22618872",
+      "20600128",
+      "11563909",
+      "11563334",
+      "9169453",
+      "10891272",
+      "15823403",
+      "11024163",
+      "12169527",
+      "10801483",
+      "15903892",
+      "16844974",
+      "15554181",
+      "11391015",
+      "9860945",
+      "26285121",
+      "21106075",
+      "29064703",
+      "10919995",
+      "23368161",
+      "33164531"
+    ],
+    "review": [
+      "43070929",
+      "20334529",
+      "25026169",
+      "8735272",
+      "30368746",
+      "15306459",
+      "10946233",
+      "10801483"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/cphc.70632",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

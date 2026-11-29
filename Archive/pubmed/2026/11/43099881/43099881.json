@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43099881",
+    "doi": "10.1002/iid3.70616",
+    "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Osteoporosis (OP) is a chronic skeletal disorder characterized by decreased bone mass and microarchitectural deterioration, leading to an increased risk of fractures. Mitochondria-associated endoplasmic reticulum membranes (MAMs) are critical hubs for inter-organelle communication, regulating calcium homeostasis, lipid metabolism, and apoptosis; however, their role in OP remains largely unexplored. This study aimed to investigate the potential mechanisms of MAMs in OP using bioinformatics approaches. METHODS: Publicly available low- and high-BMD monocyte datasets (GSE56815 and GSE56814) and MAM-related genes were analyzed. DEGs between low- and high-BMD groups and between MAM-related clusters were intersected to obtain candidate genes. The Boruta algorithm and expression validation were used to screen for potential biomarkers. A back-propagation (BP) neural network was constructed to distinguish low- from high-BMD samples. Additionally, functional enrichment analysis, immune cell infiltration profiling, molecular regulatory network construction, and compound prediction were performed. The expression levels of candidate biomarkers were validated by reverse transcription quantitative polymerase chain reaction (RT-qPCR). In addition, an ovariectomy-induced osteoporosis model was established in female C57BL/6 J mice, and tibial NBEAL2 and TNIP1 expression was assessed by immunohistochemistry (IHC). RESULTS: NBEAL2 and TNIP1 were retained as candidate biomarkers and showed lower expression in the low-BMD group than in the high-BMD group. The BP neural network showed discriminative ability across the training and validation datasets. Pathways co-enriched by NBEAL2 and TNIP1 included the ribosome, chemokine signaling pathway, and regulation of the actin cytoskeleton. xCell analysis identified five differential cell-type signatures, including a CD8 + T-cell signature. Transcription factors (TFs) shared by both biomarkers in the TF-mRNA regulatory network included JUN, GATA2, and SRF. CTD analysis identified two compounds associated with NBEAL2 upregulation and six associated with TNIP1 upregulation. RT-qPCR results confirmed that both biomarkers were significantly downregulated in the OP group. IHC showed significantly lower NBEAL2 expression in OVX bone tissue than in sham controls (p < 0.05), whereas TNIP1 expression did not differ significantly between the groups. CONCLUSION: NBEAL2 and TNIP1 were identified as candidate biomarkers associated with low BMD and OP, providing hypotheses for further mechanistic investigation. Animal-model validation further supported the tissue-level relevance of NBEAL2 in OP.",
+    "keywords": [
+      "NBEAL2",
+      "TNIP1",
+      "biomarkers",
+      "drug forecasting",
+      "mitochondrial-associated endoplasmic reticulum membrane",
+      "osteoporosis"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Osteoporosis/metabolism/genetics",
+      "Biomarkers/metabolism",
+      "Female",
+      "Computational Biology/methods",
+      "Mice",
+      "*DNA-Binding Proteins/genetics/metabolism",
+      "Humans",
+      "Mitochondria Associated Membranes/metabolism",
+      "Mice, Inbred C57BL",
+      "Gene Expression Profiling",
+      "Disease Models, Animal",
+      "Gene Regulatory Networks"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Zhitao",
+        "Tang, Yuquan",
+        "Tang, Jia",
+        "Zhang, Zhen",
+        "Hai, Yuanping",
+        "Huang, Heqing",
+        "Meng, Kaishun"
+      ],
+      "short_names": [
+        "Liu Z",
+        "Tang Y",
+        "Tang J",
+        "Zhang Z",
+        "Hai Y",
+        "Huang H",
+        "Meng K"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-3410-3989",
+        "ORCID: 0009-0004-6827-7652",
+        "ORCID: 0009-0006-9472-1467",
+        "ORCID: 0009-0004-8275-9148",
+        "ORCID: 0000-0003-1709-6996",
+        "ORCID: 0009-0002-5497-8365",
+        "ORCID: 0009-0005-7384-4890"
+      ],
+      "affiliations": [
+        "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China.",
+        "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China.",
+        "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China.",
+        "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China.",
+        "Department of Endocrinology and Metabolism, The Eighth Affiliated Hospital of Southern Medical University (The First People's Hospital of Shunde Foshan), Foshan, Guangdong, China.",
+        "Department of Orthopedic Trauma Repair, The Affiliated Nanhua Hospital, Hengyang Medical School, University of South China, Hengyang, Hunan, China.",
+        "Department of Geriatrics, Sanya People's Hospital, West China Hospital, Sichuan University, Sanya, Hainan, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Zhitao",
+        "short_name": "Liu Z",
+        "identifiers": [
+          "0009-0000-3410-3989"
+        ],
+        "affiliations": [
+          "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Yuquan",
+        "short_name": "Tang Y",
+        "identifiers": [
+          "0009-0004-6827-7652"
+        ],
+        "affiliations": [
+          "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Jia",
+        "short_name": "Tang J",
+        "identifiers": [
+          "0009-0006-9472-1467"
+        ],
+        "affiliations": [
+          "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zhen",
+        "short_name": "Zhang Z",
+        "identifiers": [
+          "0009-0004-8275-9148"
+        ],
+        "affiliations": [
+          "Department of Orthopedics, People's Hospital of Ningxiang City, Hunan University of Chinese Medicine, Changsha, China."
+        ]
+      },
+      {
+        "full_name": "Hai, Yuanping",
+        "short_name": "Hai Y",
+        "identifiers": [
+          "0000-0003-1709-6996"
+        ],
+        "affiliations": [
+          "Department of Endocrinology and Metabolism, The Eighth Affiliated Hospital of Southern Medical University (The First People's Hospital of Shunde Foshan), Foshan, Guangdong, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Heqing",
+        "short_name": "Huang H",
+        "identifiers": [
+          "0009-0002-5497-8365"
+        ],
+        "affiliations": [
+          "Department of Orthopedic Trauma Repair, The Affiliated Nanhua Hospital, Hengyang Medical School, University of South China, Hengyang, Hunan, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Kaishun",
+        "short_name": "Meng K",
+        "identifiers": [
+          "0009-0005-7384-4890"
+        ],
+        "affiliations": [
+          "Department of Geriatrics, Sanya People's Hospital, West China Hospital, Sichuan University, Sanya, Hainan, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Immunity, inflammation and disease"
+    ],
+    "journal_abbrev": [
+      "Immun Inflamm Dis"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099881",
+      "40918403",
+      "41905994",
+      "40927289",
+      "42081554",
+      "40241169",
+      "42465770",
+      "38650009",
+      "39791175",
+      "42992195",
+      "38637425",
+      "41195206",
+      "42981373",
+      "41459514",
+      "35757392",
+      "38260098",
+      "41221285",
+      "42225708",
+      "42565562",
+      "42059276",
+      "36311708",
+      "38728482",
+      "42502801",
+      "36034449",
+      "41378129",
+      "41139197",
+      "41044520",
+      "35620387",
+      "42024670",
+      "42984500",
+      "42706545",
+      "41731716",
+      "40211501",
+      "42947101",
+      "40885831",
+      "41177794",
+      "42562173",
+      "40634559",
+      "41630199",
+      "41444522",
+      "38734758",
+      "41896290",
+      "42509823",
+      "42265416",
+      "42871134",
+      "41833346",
+      "39953608",
+      "42123445",
+      "40628511",
+      "39069636",
+      "37977205",
+      "41536676",
+      "39026250",
+      "42306043",
+      "41424725",
+      "38977961",
+      "42976568",
+      "40374840",
+      "41438105",
+      "41052072",
+      "40760141",
+      "41350331",
+      "42176029",
+      "41214111",
+      "39920860",
+      "41340627",
+      "38166541",
+      "41858783",
+      "39762477",
+      "41013856",
+      "40496861",
+      "41094572",
+      "39118036",
+      "42553137",
+      "40425742",
+      "38062833",
+      "40165133",
+      "41962331",
+      "40603950",
+      "40927188",
+      "42985952",
+      "41479901",
+      "42128965",
+      "40781725",
+      "40613560",
+      "42584099",
+      "40953006",
+      "38863714",
+      "42464325",
+      "42471019",
+      "40374866",
+      "40854963",
+      "39916955",
+      "41120603",
+      "42741185",
+      "41013727",
+      "42292400",
+      "41816342",
+      "41402885",
+      "41212810"
+    ],
+    "review": [
+      "43099881"
+    ],
+    "pmc": [
+      "13812639"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

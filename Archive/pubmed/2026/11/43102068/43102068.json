@@ -1,0 +1,246 @@
+{
+  "identity": {
+    "pmid": "43102068",
+    "doi": "10.3892/mmr.2026.14087",
+    "title": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion via the p53/PD‑L1 axis: A study integrating machine learning identification and methapyrilene repurposing."
+  },
+  "content": {
+    "abstract": "Primary non‑response and acquired resistance limit immunotherapy efficacy in melanoma. Tumor‑cell transcriptional programs influence immune‑checkpoint signaling and susceptibility to T cell‑mediated killing. The present study aimed to identify actionable tumor‑intrinsic regulators of immune escape and evaluate their therapeutic tractability. Transcriptomic data from four melanoma immunotherapy datasets were integrated for differential expression analysis. Candidate genes were selected using three machine learning (ML) approaches. Subsequently, eight ML models and the SHapley Additive exPlanations analysis were used to prioritize response‑associated features. Pathway enrichment analysis explored biological pathways associated with the top‑ranked candidate gene. Drug‑gene interaction analysis, molecular docking and molecular dynamics simulations identified therapeutic candidates. Gene overexpression and knockdown models were established by plasmid and short hairpin RNA transfection, respectively. Colony‑formation, Transwell, western blotting, cellular thermal shift, drug affinity‑responsive target stability and T‑cell co‑culture assays were performed. Six feature genes were identified. Particularly, bromodomain plant homeodomain finger transcription factor (BPTF) ranked highest and was negatively associated with immune therapy response. BPTF‑high samples demonstrated negative enrichment of the p53 pathway. In vitro, BPTF overexpression notably promoted melanoma clonogenic growth and invasion, suppressed p53 signaling, increased mouse double minute 2 (MDM2) and programmed death‑ligand 1 (PD‑L1) expression, and impaired CD8(+) T‑cell activation and cytotoxicity. BPTF knockdown produced reciprocal effects. Chromatin immunoprecipitation‑quantitative PCR and dual‑luciferase assays supported BPTF‑mediated repression of TP53 and activation of CD274. Methapyrilene demonstrated stable predicted binding to BPTF, increased BPTF thermal and proteolytic stability, and attenuated BPTF‑associated malignant and immune‑evasive phenotypes. The combination with PD‑L1 blockade enhanced tumor‑cell killing and T‑cell effector responses compared with either treatment alone. In conclusion, BPTF associates melanoma progression with immune escape through the p53/PD‑L1 axis. Methapyrilene interacts with BPTF and provides a lead scaffold for developing BPTF‑directed agents in combination with PD‑L1 blockade to overcome immunotherapy resistance in the future.",
+    "keywords": [
+      "BPTF",
+      "ML",
+      "immune escape",
+      "melanoma",
+      "methapyrilene"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Tumor Suppressor Protein p53/metabolism/genetics",
+      "*Melanoma/immunology/genetics/drug therapy/pathology/metabolism",
+      "*Transcription Factors/metabolism/genetics/antagonists & inhibitors",
+      "*B7-H1 Antigen/metabolism/genetics",
+      "Cell Line, Tumor",
+      "Gene Expression Regulation, Neoplastic/drug effects",
+      "Molecular Docking Simulation",
+      "Signal Transduction/drug effects",
+      "Bromodomain Containing Proteins",
+      "*Tumor Escape/drug effects",
+      "Animals",
+      "Molecular Dynamics Simulation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kang, Xia",
+        "He, Jiang",
+        "Yao, Xiaoying",
+        "Zhang, Xiaowan",
+        "Shen, Biyu",
+        "Yang, Jing"
+      ],
+      "short_names": [
+        "Kang X",
+        "He J",
+        "Yao X",
+        "Zhang X",
+        "Shen B",
+        "Yang J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Oncology, West China Hospital Sichuan University Jintang Hospital/Jintang First People's Hospital, Chengdu, Sichuan 610400, P.R. China.",
+        "Department of Internal Medicine, Central Medical Center of Sichuan Provincial Prison Administration, Chengdu, Sichuan 610400, P.R. China.",
+        "Department of Ultrasound, The General Hospital of Western Theater Command, Chengdu, Sichuan 610400, P.R. China.",
+        "Department of The First Cadre, The General Hospital of Western Theater Command, Chengdu, Sichuan 610400, P.R. China.",
+        "Department of Oncology, West China Hospital Sichuan University Jintang Hospital/Jintang First People's Hospital, Chengdu, Sichuan 610400, P.R. China.",
+        "Experimental Teaching Center of Biotechnology, School of Bioscience and Technology, Chengdu Medical College, Chengdu, Sichuan 610500, P.R. China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kang, Xia",
+        "short_name": "Kang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, West China Hospital Sichuan University Jintang Hospital/Jintang First People's Hospital, Chengdu, Sichuan 610400, P.R. China."
+        ]
+      },
+      {
+        "full_name": "He, Jiang",
+        "short_name": "He J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Internal Medicine, Central Medical Center of Sichuan Provincial Prison Administration, Chengdu, Sichuan 610400, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Yao, Xiaoying",
+        "short_name": "Yao X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ultrasound, The General Hospital of Western Theater Command, Chengdu, Sichuan 610400, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xiaowan",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of The First Cadre, The General Hospital of Western Theater Command, Chengdu, Sichuan 610400, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Shen, Biyu",
+        "short_name": "Shen B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology, West China Hospital Sichuan University Jintang Hospital/Jintang First People's Hospital, Chengdu, Sichuan 610400, P.R. China."
+        ]
+      },
+      {
+        "full_name": "Yang, Jing",
+        "short_name": "Yang J",
+        "identifiers": [],
+        "affiliations": [
+          "Experimental Teaching Center of Biotechnology, School of Bioscience and Technology, Chengdu Medical College, Chengdu, Sichuan 610500, P.R. China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular medicine reports"
+    ],
+    "journal_abbrev": [
+      "Mol Med Rep"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43102068",
+      "31506076",
+      "39237877",
+      "27185926",
+      "38683257",
+      "41502516",
+      "42135764",
+      "25713167",
+      "43059383",
+      "41716413",
+      "42486346",
+      "41656832",
+      "43076194",
+      "39380995",
+      "33052224",
+      "41167420",
+      "33000204",
+      "38898604",
+      "29235570",
+      "26577528",
+      "23365201",
+      "41075009",
+      "33537094",
+      "38253900",
+      "42464405",
+      "33158915",
+      "41798950",
+      "38583649",
+      "39736644",
+      "42947477",
+      "42791538",
+      "38781935",
+      "35288462",
+      "40703029",
+      "42583735",
+      "41006685",
+      "41932527",
+      "42361760",
+      "35836797",
+      "41691059",
+      "41360913",
+      "25944800",
+      "28724663",
+      "34011528",
+      "34416901",
+      "40976049",
+      "39321709",
+      "39835132",
+      "40498401",
+      "42633802",
+      "40603761",
+      "42377012",
+      "42079653",
+      "33675276",
+      "42050706",
+      "42236612",
+      "41034991",
+      "42310652",
+      "41868885",
+      "40921759",
+      "30419422",
+      "42399829",
+      "42032729",
+      "41293954",
+      "42963035",
+      "29693186",
+      "41041864",
+      "33664855",
+      "34278452",
+      "43060454",
+      "39418735",
+      "42321658",
+      "41455917",
+      "41322418",
+      "41436831",
+      "41371106",
+      "41526166",
+      "37646893",
+      "30940655",
+      "42975694",
+      "41613147",
+      "35069587",
+      "40514069",
+      "42541492",
+      "39864779",
+      "33771844",
+      "39080693",
+      "41573582",
+      "42809798",
+      "27935862",
+      "34103468",
+      "42217559",
+      "42944555",
+      "41070618",
+      "41998706",
+      "41063153",
+      "41896539",
+      "41188900",
+      "34887871",
+      "32874188"
+    ],
+    "review": [
+      "43102068",
+      "38683257",
+      "33052224"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

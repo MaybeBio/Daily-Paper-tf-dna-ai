@@ -1,0 +1,288 @@
+{
+  "identity": {
+    "pmid": "43079626",
+    "doi": "10.1186/s13062-026-00958-2",
+    "title": "Comprehensive single-cell and spatial transcriptome landscapes of ferroptosis regulators in ccRCC reveal intercellular interactions within malignant cells and DERL3 + plasma cells via JAK2/STAT3/GPX4 axis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Clear cell renal cell carcinoma (ccRCC) ranks among the most common malignant tumors affecting the urinary tract. However, the role of ferroptosis mediated by plasma cells in ccRCC remains poorly understood. METHODS: In this study, we combined single-cell RNA sequencing (scRNA-seq), spatial transcriptomic RNA sequencing (spRNA-seq), bulk RNA sequencing (RNA-seq) analysis to investigate the comprehensive landscapes of ferroptosis regulators within ccRCC. Expression profiles of ferroptosis markers, drivers and suppressors were depicted in scRNA-seq data via Addmodule Score and Percentage Feature Set algorithms. The marker genes and RNA-seq data were utilized to construct the Plasma Signature (Plasma.Sig), predicting overall survival (OS) of ccRCC patients with machine learning (ML) algorithms. In vitro and in vivo experiments were conducted to validate our bioinformatics findings. RESULTS: Through scRNA-seq and spRNA-seq analyses, we identified a subpopulation of DERL3 + plasma cells with close intercellular interactions with malignant cells, which is also correlated with ferroptosis suppressors in ccRCC. Utilizing marker genes of DERL3 + plasma cells, we developed the Plasma.Sig to predict OS of ccRCC patients accurately and specifically. By bulk RNA-seq analysis, we demonstrated that high DERL3 expression was associated with poor prognosis in ccRCC. Co-culture experiments revealed that knockdown of DERL3 in plasma cells decreased GPX4 expression in ccRCC tumor cells at both mRNA and protein levels. Furthermore, DERL3 knockdown impaired tumor cell proliferation, enhanced lipid peroxidation, and significantly induced ferroptosis in ccRCC tumor cells through the JAK2/STAT3 signaling pathway. Notably, combining DERL3 targeting with anti-PD-1 therapy enhanced the efficacy of immunotherapy in subcutaneous tumor model of ccRCC. CONCLUSION: Using multi-omics approaches, we identify that targeting DERL3 in plasma cells modulates tumor ferroptosis via the JAK2/STAT3 axis and potentiates immunotherapy response in ccRCC. Our findings highlight ferroptosis-targeting strategies combined with immunotherapy as a promising therapeutic approach for ccRCC. CLINICAL TRIAL NUMBER: Not applicable.",
+    "keywords": [
+      "Clear cell renal cell carcinoma",
+      "Ferroptosis",
+      "In silico and in vitro/in vivo analysis",
+      "Machine learning",
+      "Multi-omics analysis"
+    ],
+    "mesh_terms": [
+      "*Ferroptosis/genetics",
+      "*Carcinoma, Renal Cell/genetics/metabolism",
+      "Humans",
+      "*Kidney Neoplasms/genetics/metabolism",
+      "STAT3 Transcription Factor/metabolism/genetics",
+      "Janus Kinase 2/metabolism/genetics",
+      "*Transcriptome",
+      "Phospholipid Hydroperoxide Glutathione Peroxidase/metabolism/genetics",
+      "Animals",
+      "*Plasma Cells/metabolism",
+      "Mice",
+      "Cell Line, Tumor",
+      "*Membrane Proteins/metabolism/genetics",
+      "Gene Expression Regulation, Neoplastic",
+      "Spatial Transcriptomics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Jinyu",
+        "Li, Jing",
+        "Li, Xin",
+        "Chen, Xiaobao",
+        "Xie, Ruoyun",
+        "Yan, Leye",
+        "Weng, Kangqiang"
+      ],
+      "short_names": [
+        "Liu J",
+        "Li J",
+        "Li X",
+        "Chen X",
+        "Xie R",
+        "Yan L",
+        "Weng K"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Urology, The Affiliated Hospital of Putian University, Putian, Fujian, 351100, China.",
+        "Department of Respiratory and Critical Care Medicine, The Affiliated Hospital of Putian University, Putian, Fujian, 351100, China.",
+        "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China.",
+        "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China.",
+        "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China.",
+        "Department of Interventional Radiology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China. iyanly@163.com.",
+        "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China. docwkq@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Jinyu",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Affiliated Hospital of Putian University, Putian, Fujian, 351100, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jing",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Respiratory and Critical Care Medicine, The Affiliated Hospital of Putian University, Putian, Fujian, 351100, China."
+        ]
+      },
+      {
+        "full_name": "Li, Xin",
+        "short_name": "Li X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xiaobao",
+        "short_name": "Chen X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Ruoyun",
+        "short_name": "Xie R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Leye",
+        "short_name": "Yan L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Interventional Radiology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China. iyanly@163.com."
+        ]
+      },
+      {
+        "full_name": "Weng, Kangqiang",
+        "short_name": "Weng K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Fujian Medical University Union Hospital, 29 Xinquan Road, Fuzhou, Fujian, 350001, China. docwkq@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biology direct"
+    ],
+    "journal_abbrev": [
+      "Biol Direct"
+    ],
+    "pub_date": "2026 Sep 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079626",
+      "42609449",
+      "42565568",
+      "37863123",
+      "40375605",
+      "42449425",
+      "40642093",
+      "42469699",
+      "40299934",
+      "39684640",
+      "42032729",
+      "40220129",
+      "42253948",
+      "41716413",
+      "40539074",
+      "39299601",
+      "42985440",
+      "38768682",
+      "42612346",
+      "38951255",
+      "41425595",
+      "41054261",
+      "40200786",
+      "34795663",
+      "39748364",
+      "42324555",
+      "40308576",
+      "41189569",
+      "38940027",
+      "41962205",
+      "42702836",
+      "41843361",
+      "42147811",
+      "41967697",
+      "38684798",
+      "40506611",
+      "42251352",
+      "40607252",
+      "42367801",
+      "37642832",
+      "35422048",
+      "39614426",
+      "41350704",
+      "41999263",
+      "40016772",
+      "41663022",
+      "32051393",
+      "38944814",
+      "41341590",
+      "41526921",
+      "31747963",
+      "41540415",
+      "41888110",
+      "34522206",
+      "42334666",
+      "42112332",
+      "42999620",
+      "38440906",
+      "37503331",
+      "42706534",
+      "39789627",
+      "37275552",
+      "38885819",
+      "42625671",
+      "43010063",
+      "42975913",
+      "42205867",
+      "42671726",
+      "39840068",
+      "38994370",
+      "42723025",
+      "40723891",
+      "43095013",
+      "41946263",
+      "41459503",
+      "42230821",
+      "41230160",
+      "41920257",
+      "41029360",
+      "42105605",
+      "43078819",
+      "41082386",
+      "42502300",
+      "40341358",
+      "41939867",
+      "41877380",
+      "42257998",
+      "39831843",
+      "40892111",
+      "39815239",
+      "37727789",
+      "39367493",
+      "34520818",
+      "39818256",
+      "38553613",
+      "42619539",
+      "42492799",
+      "42587209",
+      "37977044",
+      "42038475"
+    ],
+    "review": [
+      "43079626"
+    ],
+    "pmc": [
+      "13798813"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://biologydirect.biomedcentral.com/articles/10.1186/s13062-026-00958-2",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/kidneycancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Kidney Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43079626/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1275",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "identity": {
+    "pmid": "43100331",
+    "doi": "10.64898/2026.11.12.766050",
+    "title": "An apicomplexan-specific foundation model improves prediction of regulatory genomic signals in Plasmodium falciparum."
+  },
+  "content": {
+    "abstract": "Genomic foundation models learn transferable sequence representations through self-supervision, yet their practical value is contested. In data-rich mammalian genomes, task-specific models trained from scratch can match or exceed pretrained models on many regulatory prediction tasks. Whether self-supervised pretraining provides an advantage in small, data-sparse genomes has not been directly tested. We address this in the compact, 23Mbp, A/T-rich genome of the malaria parasite, Plasmodium falciparum . We trained a Genomic Pretrained Network (GPN) via masked-nucleotide reconstruction on 455 genome assemblies spanning 76 apicomplexan species. We then fine-tuned the model to predict a variety of epigenomic features in a held-out chromosome, including transcription factor binding sites, chromatin-accessibility, histone modifications, and 10 chromatin states. Pretraining followed by fine tuning improved prediction of most features, with most of the benefit concentrated on datasets with relatively little labeled data (fewer than 3,000 training examples). In contrast, a human-pretrained model transferred poorly, indicating that phylogenetically relevant pretraining, not foundation-model status alone, drives beneficial performance. Self-supervised pretraining on clade-specific assemblies is thus a practical route to data-efficient regulatory modeling in small genomes where training data is scarce.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Brown, Alan S",
+        "Yang, Jianyu",
+        "Llinas, Manuel",
+        "Mahony, Shaun"
+      ],
+      "short_names": [
+        "Brown AS",
+        "Yang J",
+        "Llinas M",
+        "Mahony S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6173-5882",
+        "ORCID: 0000-0002-2641-1807"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Brown, Alan S",
+        "short_name": "Brown AS",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yang, Jianyu",
+        "short_name": "Yang J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Llinás, Manuel",
+        "short_name": "Llinás M",
+        "identifiers": [
+          "0000-0002-6173-5882"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mahony, Shaun",
+        "short_name": "Mahony S",
+        "identifiers": [
+          "0000-0002-2641-1807"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100331",
+      "39636237",
+      "40894638",
+      "41872014",
+      "42845650",
+      "41008314",
+      "42854721",
+      "42135287",
+      "42843763",
+      "39913993",
+      "42856481",
+      "42990489",
+      "41699958",
+      "38971887",
+      "43031527",
+      "40941280",
+      "42465317",
+      "39831171",
+      "41594154",
+      "42475469",
+      "41319624",
+      "40241982",
+      "40465350",
+      "41632593",
+      "42239143",
+      "42996031",
+      "42680677",
+      "40315689",
+      "42926575",
+      "42806624",
+      "42969856",
+      "41676719",
+      "40855255",
+      "42342250",
+      "41258300",
+      "42239130",
+      "41514301",
+      "42313599",
+      "36321557",
+      "42368259",
+      "42492189",
+      "40161460",
+      "33538820",
+      "37818308",
+      "41046013",
+      "40156370",
+      "42402205",
+      "39536386",
+      "38966997",
+      "38605640",
+      "41310253",
+      "42673935",
+      "41162646",
+      "41712191",
+      "37426456",
+      "38778388",
+      "42564134",
+      "43069377",
+      "41069408",
+      "40027656",
+      "40092527",
+      "43079279",
+      "42860077",
+      "42465336",
+      "38937550",
+      "41060255",
+      "37055475",
+      "42158023",
+      "41279458",
+      "43060414",
+      "42481786",
+      "40662829",
+      "42856291",
+      "39636094",
+      "41343867",
+      "41639429",
+      "43084932",
+      "43017418",
+      "37729826",
+      "18257930",
+      "39049110",
+      "39173410",
+      "42317857",
+      "37961713",
+      "41446031",
+      "42990234",
+      "42007520",
+      "34579793",
+      "25359557",
+      "42665469",
+      "41702178",
+      "42938289",
+      "40950025",
+      "39532853",
+      "38515052",
+      "39529658",
+      "40016793",
+      "43001926",
+      "38627290",
+      "38196751"
+    ],
+    "review": [
+      "43100331",
+      "43031527",
+      "36321557",
+      "42492189"
+    ],
+    "pmc": [
+      "13802598"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.19.767935",
+  "title": "Structural analysis of DNA binding and flexibility of the homohexameric AAA+ helicase SaPIbov1 Rep",
+  "doi": "10.64898/2026.11.19.767935",
+  "abstract": "The replication initiation proteins (Reps) encoded by Staphylococcus aureus pathogenicity islands (SaPIs) are helicases that recognize their own origins of replication (oris). Despite their ability to melt the cognate ori without accessory proteins, the nature of the transition from origin-loaded to actively unwinding states remains poorly understood. Here, we report crystal and cryo-EM structures of the SaPIbov1 Rep, a homohexameric superfamily 6 (SF6) helicase, in apo and nucleotide plus duplex DNA-bound states. Comparison to superfamily 3 (SF3) SaPI Reps and archaeal/eukaryotic MCMs reveals differing structural adaptations for DNA engagement. Notably, SaPIbov1 Rep retains pore-loop 1 (PL1) and the pre-sensor 1 β-hairpin (PS1) for DNA-binding, but lacks the Helix-2 insertion (H2i) conserved in MCM helicases and instead possesses an elongated PS1 providing extended DNA contact. 3D variability analysis (3DVA) resolved multiple ring-open conformational intermediate states, with ring asymmetry correlating to DNA binding. The duplex-bound single hexamer captured here likely represents a pre-replicative intermediate preceding double hexamer assembly. We also show that the disordered N-terminus of SaPIbov1 Rep binds its cognate primase and predict that the primase recruits the host DNA polymerase III.",
+  "authors": [
+    "Heewhan Shin",
+    "Ignacio Mir-Sanchis",
+    "Ying Pigli",
+    "Phoebe A. Rice"
+  ],
+  "published_date": "2026-11-23",
+  "updated_date": "2026-11-23T09:55:14Z",
+  "journal": "bioRxiv",
+  "category": "Molecular Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767935",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767935.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Molecular Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Molecular Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T22:10:39Z",
+        "timestamp": 1795644639998,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            23
+          ]
+        ]
+      },
+      "group-title": "Molecular Biology",
+      "reference-count": 74,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                23
+              ]
+            ],
+            "date-time": "2026-11-23T00:00:00Z",
+            "timestamp": 1795392000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Institutes of Health",
+          "award": [
+            "R01GM121655"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01GM121655"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Institutes of Health",
+          "award": [
+            "R35GM149586"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R35GM149586"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            22
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  The replication initiation proteins (Reps) encoded by\n                  <jats:italic>Staphylococcus aureus</jats:italic>\n                  pathogenicity islands (SaPIs) are helicases that recognize their own origins of replication (oris). Despite their ability to melt the cognate ori without accessory proteins, the nature of the transition from origin-loaded to actively unwinding states remains poorly understood. Here, we report crystal and cryo-EM structures of the SaPIbov1 Rep, a homohexameric superfamily 6 (SF6) helicase, in apo and nucleotide plus duplex DNA-bound states. Comparison to superfamily 3 (SF3) SaPI Reps and archaeal/eukaryotic MCMs reveals differing structural adaptations for DNA engagement. Notably, SaPIbov1 Rep retains pore-loop 1 (PL1) and the pre-sensor 1 β-hairpin (PS1) for DNA-binding, but lacks the Helix-2 insertion (H2i) conserved in MCM helicases and instead possesses an elongated PS1 providing extended DNA contact. 3D variability analysis (3DVA) resolved multiple ring-open conformational intermediate states, with ring asymmetry correlating to DNA binding. The duplex-bound single hexamer captured here likely represents a pre-replicative intermediate preceding double hexamer assembly. We also show that the disordered N-terminus of SaPIbov1 Rep binds its cognate primase and predict that the primase recruits the host DNA polymerase III.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.19.767935",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            23
+          ]
+        ],
+        "date-time": "2026-11-23T09:55:14Z",
+        "timestamp": 1795427714000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Structural analysis of DNA binding and flexibility of the homohexameric AAA+ helicase SaPIbov1 Rep"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9656-6639",
+          "authenticated-orcid": false,
+          "given": "Heewhan",
+          "family": "Shin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry & Molecular Biology, The University of Chicago; Chicago IL, 60637, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6536-0045",
+          "authenticated-orcid": false,
+          "given": "Ignacio",
+          "family": "Mir-Sanchis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry & Molecular Biology, The University of Chicago; Chicago IL, 60637, USA"
+            },
+            {
+              "name": "Institute for Bioengineering of Catalonia (IBEC), The Barcelona Institute of Science and Technology (BIST), Baldiri i Reixac 10-12, Barcelona 08028, Spain"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ying",
+          "family": "Pigli",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry & Molecular Biology, The University of Chicago; Chicago IL, 60637, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3467-341X",
+          "authenticated-orcid": false,
+          "given": "Phoebe A.",
+          "family": "Rice",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry & Molecular Biology, The University of Chicago; Chicago IL, 60637, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/10409238.2021.1954597"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1155/2016/7316725"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.3",
+          "doi-asserted-by": "crossref",
+          "first-page": "2",
+          "DOI": "10.1016/j.bbamcr.2011.06.014",
+          "article-title": "Structure and function of the AAA+ nucleotide binding pocket",
+          "volume": "1823",
+          "year": "2012",
+          "journal-title": "Biochimica et Biophysica Acta (BBA) - Molecular Cell Research"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev.biophys.35.040405.101933"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrm1684"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jsb.2003.11.008"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sbi.2020.10.027"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature04943"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.3743"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2019.01.023"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2012.09.014"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-08766-w"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-021-25843-6"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-019-11074-3"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7554/eLife.03433"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nsmb.3374"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nsmb.3372"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-017-02389-0"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.19",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Georgescu, R. , Yuan, Z. , Bai, L. , et al. (2017) Structure of eukaryotic CMG helicase at a replication fork and implications to replisome architecture and origin initiation. Proc. Natl. Acad. Sci. U.S.A., 114.",
+          "DOI": "10.1073/pnas.1620500114"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.20",
+          "doi-asserted-by": "crossref",
+          "first-page": "4681",
+          "DOI": "10.1038/s41467-026-70961-8",
+          "article-title": "Archaeal and eukaryotic MCM rings sequentially melt DNA for replication initiation",
+          "volume": "17",
+          "year": "2026",
+          "journal-title": "Nat Commun"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2009.08.043"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2010.08.018"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/jacs.6b10744"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.24",
+          "doi-asserted-by": "crossref",
+          "first-page": "215",
+          "DOI": "10.1016/0005-2728(93)90063-L",
+          "article-title": "The binding change mechanism for ATP synthase — Some probabilities and possibilities",
+          "volume": "1140",
+          "year": "1993",
+          "journal-title": "Biochimica et Biophysica Acta (BBA) - Bioenergetics"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.25",
+          "doi-asserted-by": "crossref",
+          "first-page": "e52158",
+          "DOI": "10.7554/eLife.52158",
+          "article-title": "A processive rotary mechanism couples substrate unfolding and proteolysis in the ClpXP degradation machinery",
+          "volume": "9",
+          "year": "2020",
+          "journal-title": "eLife"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41594-019-0304-0"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7554/eLife.61496"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/10409238.2021.1979461"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.29",
+          "doi-asserted-by": "crossref",
+          "first-page": "e52774",
+          "DOI": "10.7554/eLife.52774",
+          "article-title": "Structures of the ATP-fueled ClpXP proteolytic machine bound to protein substrate",
+          "volume": "9",
+          "year": "2020",
+          "journal-title": "eLife"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-025-65232-x"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.31",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Batra, S. , Allwein, B. , Wang, Y.L. , et al. (2026) DNA translocation by the CMG helicase: the helical inchworm model. Biochemical Society Transactions, 54, BST20250145.",
+          "DOI": "10.1042/BST20250145"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.32",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Batra, S. , Allwein, B. , Kumar, C. , et al. (2025) G-quadruplex–stalled eukaryotic replisome structure reveals helical inchworm DNA translocation. Science, 387, eadt1978.",
+          "DOI": "10.1126/science.adt1978"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.33",
+          "doi-asserted-by": "crossref",
+          "first-page": "2673",
+          "DOI": "10.1016/j.celrep.2019.07.104",
+          "article-title": "Molecular Basis for ATP-Hydrolysis-Driven DNA Translocation by the CMG Helicase of the Eukaryotic Replisome",
+          "volume": "28",
+          "year": "2019",
+          "journal-title": "Cell Reports"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2009.12.030"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-14577-6"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.36",
+          "doi-asserted-by": "crossref",
+          "first-page": "68",
+          "DOI": "10.1038/s41594-023-01142-0",
+          "article-title": "Structural insight into the assembly and working mechanism of helicase-primase D5 from Mpox virus",
+          "volume": "31",
+          "year": "2024",
+          "journal-title": "Nat Struct Mol Biol"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-53745-w"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2022.12.008"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.39",
+          "doi-asserted-by": "crossref",
+          "first-page": "1396",
+          "DOI": "10.1038/s41467-022-29070-5",
+          "article-title": "Structural Insight into the MCM double hexamer activation by Dbf4-Cdc7 kinase",
+          "volume": "13",
+          "year": "2022",
+          "journal-title": "Nat Commun"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-04145-3"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-08263-6"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-019-1768-0"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2015.03.012"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.aan0063"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature11920"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1046/j.1365-2958.1998.00947.x"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/JB.183.1.63-70.2001"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0705994104"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.plasmid.2012.01.006"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev.biochem.71.110601.135425"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nrmicro2393"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.52",
+          "doi-asserted-by": "crossref",
+          "first-page": "8349",
+          "DOI": "10.1093/nar/gkac625",
+          "article-title": "Staphylococcal self-loading helicases couple the staircase mechanism with inter domain high flexibility",
+          "volume": "50",
+          "year": "2022",
+          "journal-title": "Nucleic Acids Research"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.53",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nsmb.3286"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev.biochem.76.052305.115300"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkv120"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jsb.2021.107702"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.57",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00197809"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S0907444909052925"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.59",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S0907444904019158"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S0907444909042073"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.61",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nmeth.4169"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-019-0575-8"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/jcc.20084"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/PRO.3943"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-024-07487-W"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.66",
+          "doi-asserted-by": "crossref",
+          "first-page": "519",
+          "DOI": "10.1107/S2059798318002425",
+          "article-title": "ISOLDE : a physically realistic environment for model building into low-resolution electron-density maps",
+          "volume": "74",
+          "year": "2018",
+          "journal-title": "Acta Crystallogr D Struct Biol"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S2059798318006551"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.68",
+          "unstructured": "Schrödinger, LLC The PyMOL Molecular Graphics System, Version 3.1.3."
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.69",
+          "doi-asserted-by": "crossref",
+          "first-page": "3732",
+          "DOI": "10.1038/s41467-018-06096-2",
+          "article-title": "Crystal structure of TcpK in complex with oriT DNA of the antibiotic resistance plasmid pCW3",
+          "volume": "9",
+          "year": "2018",
+          "journal-title": "Nat Commun"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.70",
+          "doi-asserted-by": "crossref",
+          "first-page": "8449",
+          "DOI": "10.1021/acs.jpcb.6b02155",
+          "article-title": "Transitions of Double-Stranded DNA Between the A- and B-Forms",
+          "volume": "120",
+          "year": "2016",
+          "journal-title": "J. Phys. Chem. B"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.71",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nsmb1078"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2014.06.033"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2014.06.034"
+        },
+        {
+          "key": "2026112513150478000_2026.11.19.767935v1.74",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7554/eLife.01456"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.19.767935",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T21:15:14Z",
+        "timestamp": 1795641314000
+      },
+      "score": 130.73479,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.19.767935"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            23
+          ]
+        ]
+      },
+      "references-count": 74,
+      "URL": "https://doi.org/10.64898/2026.11.19.767935",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            23
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

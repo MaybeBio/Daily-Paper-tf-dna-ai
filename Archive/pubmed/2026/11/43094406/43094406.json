@@ -1,0 +1,308 @@
+{
+  "identity": {
+    "pmid": "43094406",
+    "doi": "10.1002/iid3.70620",
+    "title": "Yiqi Daozhi Decoction Ameliorates Postoperative Ileus via Modulation of Inflammatory Responses via the PI3K/AKT/NF-kappaB Axis."
+  },
+  "content": {
+    "abstract": "OBJECTIVE: To explore the therapeutic potential of Yiqi Daozhi Decoction (YQDZ) in postoperative ileus (POI) therapy via network pharmacological analysis, bioinformatical tools, molecular docking, as well as experiments. METHODS: The main bioactive ingredients of YQDZ and their matching targets, potential targets for POI were separately mined from TCMSP, GeneCards as well as OMIM. Venn diagrams, along with Cytoscape 3.8.0 software was used to recognize and visualize the intersection targets between YQDZ and POI in a PPI network. The function of the intersection targets was evaluated through pathway enrichment analysis. Molecular docking was implemented using AutoDockTools and PyMOL to explore the binding between the key ingredients of YQDZ and the hub targets of POI, prior to experimental validation. RESULTS: YQDZ contained 156 bioactive ingredients matching 2234 targets, while POI had 265 targets, with 182 overlapped targets. Five hub genes and six functional clusters were identified. These targets were predominantly relevant to the PI3K/AKT/NF-kappaB axis. The core ingredients of YQDZ significantly bound to the core targets of POI. Experimental results indicated that YQDZ could effectively alleviate the symptoms of POI and relieve inflammation via the blockade of PI3K/AKT/NF-kappaB axis, thus preventing and treating POI. CONCLUSION: YQDZ may effectively protect against inflammation to treat POI through the activation of the cholinergic anti-inflammatory pathway and the inhibition of PI3K/AKT and NF-kappaB axes, hinting the first attempt to illustrate its underlying regulatory mode. As a complex herbal medicine formulation, YQDZ holds promise as a novel treatment approach for human POI dependent on the therapeutic advantages of multi-component, multi-target, as well as multi-pathway intervention.",
+    "keywords": [
+      "Yiqi Daozhi decoction",
+      "gastrointestinal motility",
+      "inflammation",
+      "molecular docking",
+      "network pharmacology",
+      "postoperative ileus"
+    ],
+    "mesh_terms": [
+      "*Drugs, Chinese Herbal/pharmacology/therapeutic use/chemistry",
+      "*NF-kappa B/metabolism",
+      "*Phosphatidylinositol 3-Kinases/metabolism",
+      "Animals",
+      "*Proto-Oncogene Proteins c-akt/metabolism",
+      "Molecular Docking Simulation",
+      "Signal Transduction/drug effects",
+      "*Ileus/drug therapy/etiology/metabolism",
+      "*Postoperative Complications/drug therapy",
+      "Inflammation/drug therapy",
+      "Humans",
+      "Rats",
+      "*Anti-Inflammatory Agents/pharmacology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gang, Wang",
+        "Jing, Yu",
+        "Tianle, Zhang",
+        "Ye, Wang",
+        "Chen, Yi",
+        "Xuan, Zhao",
+        "Mingyue, Shao",
+        "Yuewei, Tao",
+        "Zhiwei, Jiang"
+      ],
+      "short_names": [
+        "Gang W",
+        "Jing Y",
+        "Tianle Z",
+        "Ye W",
+        "Chen Y",
+        "Xuan Z",
+        "Mingyue S",
+        "Yuewei T",
+        "Zhiwei J"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2756-6373",
+        "ORCID: 0009-0004-6713-7498",
+        "ORCID: 0000-0002-8059-8000",
+        "ORCID: 0009-0007-7064-5444"
+      ],
+      "affiliations": [
+        "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China.",
+        "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China.",
+        "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China.",
+        "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China.",
+        "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China.",
+        "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China.",
+        "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China.",
+        "School of Medicine, University of Dundee, Ninewells Hospital, Dundee, UK.",
+        "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gang, Wang",
+        "short_name": "Gang W",
+        "identifiers": [
+          "0000-0003-2756-6373"
+        ],
+        "affiliations": [
+          "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Jing, Yu",
+        "short_name": "Jing Y",
+        "identifiers": [],
+        "affiliations": [
+          "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Tianle, Zhang",
+        "short_name": "Tianle Z",
+        "identifiers": [
+          "0009-0004-6713-7498"
+        ],
+        "affiliations": [
+          "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Wang",
+        "short_name": "Ye W",
+        "identifiers": [],
+        "affiliations": [
+          "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yi",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Xuan, Zhao",
+        "short_name": "Xuan Z",
+        "identifiers": [],
+        "affiliations": [
+          "First Clinical Medical College, Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Mingyue, Shao",
+        "short_name": "Mingyue S",
+        "identifiers": [],
+        "affiliations": [
+          "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      },
+      {
+        "full_name": "Yuewei, Tao",
+        "short_name": "Yuewei T",
+        "identifiers": [
+          "0000-0002-8059-8000"
+        ],
+        "affiliations": [
+          "School of Medicine, University of Dundee, Ninewells Hospital, Dundee, UK."
+        ]
+      },
+      {
+        "full_name": "Zhiwei, Jiang",
+        "short_name": "Zhiwei J",
+        "identifiers": [
+          "0009-0007-7064-5444"
+        ],
+        "affiliations": [
+          "Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Immunity, inflammation and disease"
+    ],
+    "journal_abbrev": [
+      "Immun Inflamm Dis"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43094406",
+      "42570804",
+      "39343107",
+      "42421348",
+      "36280016",
+      "34864624",
+      "42333553",
+      "41724286",
+      "40412730",
+      "39490433",
+      "41031496",
+      "39577223",
+      "42435523",
+      "41684127",
+      "36403742",
+      "43095751",
+      "37799727",
+      "38301984",
+      "36411615",
+      "39051076",
+      "40850653",
+      "38757315",
+      "40849737",
+      "41083062",
+      "41944069",
+      "37976694",
+      "39399124",
+      "40466880",
+      "39374878",
+      "39615771",
+      "40013962",
+      "37879505",
+      "38081397",
+      "41360503",
+      "42431285",
+      "39610125",
+      "42669032",
+      "36604893",
+      "39140079",
+      "39004032",
+      "35837376",
+      "39874850",
+      "40805991",
+      "42004947",
+      "37080367",
+      "40186900",
+      "35580771",
+      "42957106",
+      "40020626",
+      "40676786",
+      "38580999",
+      "38964628",
+      "41974236",
+      "40886867",
+      "41814740",
+      "35528155",
+      "35926779",
+      "38640713",
+      "37369336",
+      "40345270",
+      "40659144",
+      "39075002",
+      "39952005",
+      "39395768",
+      "38814209",
+      "40388786",
+      "39038503",
+      "40065054",
+      "39520962",
+      "40452077",
+      "39810933",
+      "39307810",
+      "41418734",
+      "40673303",
+      "39851100",
+      "40516294",
+      "35899176",
+      "41775785",
+      "41814798",
+      "37480968",
+      "39326136",
+      "40553825",
+      "41454343",
+      "37833363",
+      "40725959",
+      "42335406",
+      "35970314",
+      "35616676",
+      "40570565",
+      "38364259",
+      "39490646",
+      "41736432",
+      "34560213",
+      "40129983",
+      "39041101",
+      "41489113",
+      "42276391",
+      "37056062",
+      "35287559",
+      "41316260"
+    ],
+    "review": [
+      "43094406"
+    ],
+    "pmc": [
+      "13810154"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/aftersurgery.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "After Surgery"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/iid3.70620",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

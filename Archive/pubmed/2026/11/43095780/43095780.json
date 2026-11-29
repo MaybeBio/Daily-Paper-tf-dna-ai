@@ -1,0 +1,277 @@
+{
+  "identity": {
+    "pmid": "43095780",
+    "doi": "10.1093/nar/gkag1248",
+    "title": "TFRegDB v2.0: an integrated database of human transcription factor effector domains."
+  },
+  "content": {
+    "abstract": "Transcription factors (TFs) recognize DNA through well-defined DNA-binding domains, but their regulatory output depends on effector domains that activate or repress transcription. Most effector domains have been mapped one protein at a time in low-throughput reporter assays, and the resulting annotations remain scattered across decades of literature. We present TFRegDB v2.0, a curated database of experimentally supported transcriptional effector domains resolved at the level of individual protein isoforms. By combining language-model-assisted screening of the published literature with manual verification of every record, and merging these annotations with high-throughput domain-mapping screens, we consolidated 5277 experimentally supported domain reports across 1268 human TFs from 64 families, curated from 1072 publications and representing an 8.7-fold expansion over our previous compendium. Every activation and repression domain annotation is delivered together with precomputed AlphaFold structural models, per-residue conservation at amino acid and nucleotide resolution, computational predictions, short linear motifs, biophysical and disorder profiles, post-translational modifications, germline variants, and the exon-intron structure encoding the domain, allowing users to evaluate how alternative isoforms and genetic variation compromise effector-domain integrity. TFRegDB v2.0 is freely accessible through an interactive portal, a public REST API and bulk downloads at https://tfregdb.com, and accepts community-submitted annotations for future releases.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Carmen-Sifuentes, Sheyla",
+        "Munoz-Esquivel, George",
+        "Hualpa-Rodriguez, Paola Fabiola",
+        "Plaza, Edgardo",
+        "Andaluz, Almudena",
+        "Medico, Jack Aldhair",
+        "Fuxman Bass, Juan Ignacio",
+        "Soto-Ugaldi, Luis Fernando"
+      ],
+      "short_names": [
+        "Carmen-Sifuentes S",
+        "Munoz-Esquivel G",
+        "Hualpa-Rodriguez PF",
+        "Plaza E",
+        "Andaluz A",
+        "Medico JA",
+        "Fuxman Bass JI",
+        "Soto-Ugaldi LF"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6280-3146",
+        "ORCID: 0000-0001-9457-1207",
+        "ORCID: 0000-0002-6348-6437"
+      ],
+      "affiliations": [
+        "Escuela Profesional de Genetica y Biotecnologia, Facultad de Ciencias Biologicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru.",
+        "Escuela Profesional de Genetica y Biotecnologia, Facultad de Ciencias Biologicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru.",
+        "Escuela Profesional de Ingenieria Biotecnologica, Facultad de Ciencias Farmaceuticas, Bioquimicas y Biotecnologicas, Universidad Catolica de Santa Maria, Arequipa 04000, Peru.",
+        "Escuela Profesional de Genetica y Biotecnologia, Facultad de Ciencias Biologicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru.",
+        "Escuela Profesional de Genetica y Biotecnologia, Facultad de Ciencias Biologicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru.",
+        "The Vertebrate Genome Laboratory, The Rockefeller University, New York, NY 10065, United States.",
+        "Biology Department, Boston University, Boston, MA 02215, United States.",
+        "Bioinformatics Program, Boston University, Boston, MA 02215, United States.",
+        "Biological Design Center, Boston University, Boston, MA 02215, United States.",
+        "Laboratory of Mammalian Cell Biology and Development, The Rockefeller University, New York, NY 10065, United States.",
+        "Tri-institutional Program, Computational Biology and Medicine, New York, NY 10065, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Carmen-Sifuentes, Sheyla",
+        "short_name": "Carmen-Sifuentes S",
+        "identifiers": [
+          "0000-0002-6280-3146"
+        ],
+        "affiliations": [
+          "Escuela Profesional de Genética y Biotecnología, Facultad de Ciencias Biológicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru."
+        ]
+      },
+      {
+        "full_name": "Munoz-Esquivel, George",
+        "short_name": "Munoz-Esquivel G",
+        "identifiers": [],
+        "affiliations": [
+          "Escuela Profesional de Genética y Biotecnología, Facultad de Ciencias Biológicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru."
+        ]
+      },
+      {
+        "full_name": "Hualpa-Rodriguez, Paola Fabiola",
+        "short_name": "Hualpa-Rodriguez PF",
+        "identifiers": [],
+        "affiliations": [
+          "Escuela Profesional de Ingeniería Biotecnológica, Facultad de Ciencias Farmacéuticas, Bioquímicas y Biotecnológicas, Universidad Católica de Santa María, Arequipa 04000, Peru."
+        ]
+      },
+      {
+        "full_name": "Plaza, Edgardo",
+        "short_name": "Plaza E",
+        "identifiers": [],
+        "affiliations": [
+          "Escuela Profesional de Genética y Biotecnología, Facultad de Ciencias Biológicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru."
+        ]
+      },
+      {
+        "full_name": "Andaluz, Almudena",
+        "short_name": "Andaluz A",
+        "identifiers": [],
+        "affiliations": [
+          "Escuela Profesional de Genética y Biotecnología, Facultad de Ciencias Biológicas, Universidad Nacional Mayor de San Marcos, Lima 15081, Peru."
+        ]
+      },
+      {
+        "full_name": "Medico, Jack Aldhair",
+        "short_name": "Medico JA",
+        "identifiers": [],
+        "affiliations": [
+          "The Vertebrate Genome Laboratory, The Rockefeller University, New York, NY 10065, United States."
+        ]
+      },
+      {
+        "full_name": "Fuxman Bass, Juan Ignacio",
+        "short_name": "Fuxman Bass JI",
+        "identifiers": [
+          "0000-0001-9457-1207"
+        ],
+        "affiliations": [
+          "Biology Department, Boston University, Boston, MA 02215, United States.",
+          "Bioinformatics Program, Boston University, Boston, MA 02215, United States.",
+          "Biological Design Center, Boston University, Boston, MA 02215, United States."
+        ]
+      },
+      {
+        "full_name": "Soto-Ugaldi, Luis Fernando",
+        "short_name": "Soto-Ugaldi LF",
+        "identifiers": [
+          "0000-0002-6348-6437"
+        ],
+        "affiliations": [
+          "Laboratory of Mammalian Cell Biology and Development, The Rockefeller University, New York, NY 10065, United States.",
+          "Tri-institutional Program, Computational Biology and Medicine, New York, NY 10065, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095780",
+      "36321557",
+      "42475469",
+      "15478601",
+      "34863368",
+      "37020022",
+      "42201463",
+      "43052745",
+      "18221524",
+      "33904398",
+      "39012591",
+      "41536793",
+      "40672152",
+      "41017823",
+      "9271371",
+      "41511382",
+      "22434827",
+      "42196261",
+      "11713274",
+      "38585983",
+      "31742324",
+      "19884168",
+      "37543039",
+      "39888268",
+      "41325984",
+      "15969093",
+      "24234003",
+      "42574376",
+      "32293014",
+      "37462277",
+      "16381970",
+      "42028635",
+      "36745138",
+      "37745555",
+      "42508035",
+      "27129402",
+      "23153078",
+      "33070389",
+      "39322280",
+      "22080564",
+      "39487265",
+      "35685361",
+      "9425125",
+      "37348463",
+      "27567672",
+      "16169010",
+      "26531826",
+      "41427331",
+      "21695268",
+      "11925432",
+      "30006452",
+      "42359198",
+      "23180783",
+      "37236184",
+      "22186017",
+      "42723602",
+      "22548871",
+      "31116477",
+      "16984964",
+      "11897024",
+      "15733064",
+      "22189060",
+      "10597226",
+      "23610594",
+      "37851522",
+      "41633121",
+      "8639829",
+      "9524210",
+      "42912463",
+      "24369421",
+      "32692749",
+      "43070074",
+      "7699720",
+      "27453771",
+      "37810457",
+      "12507482",
+      "41233739",
+      "11703459",
+      "31358471",
+      "21557087",
+      "15496828",
+      "29614096",
+      "36539305",
+      "42894967",
+      "17439663",
+      "21789225",
+      "21423752",
+      "39150724",
+      "20011068",
+      "23912807",
+      "12446784",
+      "15225881",
+      "41412489",
+      "10229671",
+      "39796242",
+      "38617209",
+      "16351747",
+      "26842767",
+      "34788852",
+      "38160287"
+    ],
+    "review": [
+      "43095780",
+      "36321557",
+      "34863368",
+      "31742324",
+      "39888268",
+      "36745138",
+      "27453771",
+      "31358471"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1248",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

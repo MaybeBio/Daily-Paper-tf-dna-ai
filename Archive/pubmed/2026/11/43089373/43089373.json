@@ -1,0 +1,228 @@
+{
+  "identity": {
+    "pmid": "43089373",
+    "doi": "10.3390/genes17111377",
+    "title": "DiSCGRN: Sparse Nonstationary Gene Regulatory Network Inference with Continuous-Time Propagation and Discrete Switching."
+  },
+  "content": {
+    "abstract": "Background: Reconstructing time-varying gene regulatory networks is difficult when observations are sparse, sampling intervals differ, and the timing of network changes is unknown. We aimed to jointly estimate stage-specific networks and determine whether expression time courses support a regulatory change. Methods: We developed DiSCGRN to estimate sparse stage-specific networks using an affine differential-equation model with matrix-exponential propagation over the actual sampling intervals. Stage boundaries were selected by penalized comparison of single- and two-stage models, with thresholds calibrated on independent stationary simulations. We evaluated network recovery using model-matched affine simulations, six BEELINE topologies, nonlinear Hill simulations, and original DREAM4 time series, and applied the method to mouse lung development expression data from GSE74243. Results: On model-matched affine simulations, DiSCGRN had higher mean network-recovery F1 than both full-series and split fits of four comparators, while threshold calibration reduced false segmentations in stationary test systems. In the other benchmarks, DiSCGRN achieved the highest mean F1 on four of six BEELINE topologies and the highest or tied-highest F1 in all six ten-gene Hill and DREAM4 cases. In mouse lung development, data-specific calibration supported two stages, with E18.5 selected for subsequent analysis and Meis1 and Gata2 contributing the most outgoing connections in the first and second stages, respectively. Conclusions: DiSCGRN integrates continuous-time network estimation and discrete boundary selection, allowing stage-specific regulatory differences to be examined under the conditions studied. Inferred regulatory relationships from transcription factors (TFs) to target genes in lung development provide candidates for independent experimental validation.",
+    "keywords": [
+      "change point",
+      "continuous-time dynamics",
+      "gene regulatory network",
+      "matrix exponential",
+      "sparse estimation"
+    ],
+    "mesh_terms": [
+      "*Gene Regulatory Networks/genetics",
+      "Animals",
+      "Mice",
+      "Lung/growth & development/metabolism",
+      "Algorithms",
+      "Computer Simulation",
+      "*Software",
+      "*Computational Biology/methods",
+      "Gene Expression Regulation, Developmental"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wu, Yan",
+        "Wang, Jiahe",
+        "Li, Yang"
+      ],
+      "short_names": [
+        "Wu Y",
+        "Wang J",
+        "Li Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9552-3677",
+        "ORCID: 0009-0005-5890-7953",
+        "ORCID: 0000-0002-7677-9028"
+      ],
+      "affiliations": [
+        "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China.",
+        "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China.",
+        "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wu, Yan",
+        "short_name": "Wu Y",
+        "identifiers": [
+          "0000-0002-9552-3677"
+        ],
+        "affiliations": [
+          "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jiahe",
+        "short_name": "Wang J",
+        "identifiers": [
+          "0009-0005-5890-7953"
+        ],
+        "affiliations": [
+          "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yang",
+        "short_name": "Li Y",
+        "identifiers": [
+          "0000-0002-7677-9028"
+        ],
+        "affiliations": [
+          "Institute of Operations Research and Information Engineering, School of Mathematics, Statistics and Mechanics, Beijing University of Technology, Beijing 100124, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genes"
+    ],
+    "journal_abbrev": [
+      "Genes (Basel)"
+    ],
+    "pub_date": "2026 Oct 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43089373",
+      "42475469",
+      "30547796",
+      "21548810",
+      "42379340",
+      "23717196",
+      "21545720",
+      "20030818",
+      "18769717",
+      "33939795",
+      "38309959",
+      "41310253",
+      "41248170",
+      "17951819",
+      "30961611",
+      "24564939",
+      "17761000",
+      "31647444",
+      "29222512",
+      "20338053",
+      "28178334",
+      "39766797",
+      "22369122",
+      "23499821",
+      "31046666",
+      "42989552",
+      "34398763",
+      "39030497",
+      "26207991",
+      "22369509",
+      "37085776",
+      "26862054",
+      "20942926",
+      "19292896",
+      "34962963",
+      "25480376",
+      "22807664",
+      "29297370",
+      "34963205",
+      "31653243",
+      "18426580",
+      "30547400",
+      "29246163",
+      "27760135",
+      "22350207",
+      "17319944",
+      "24397936",
+      "24564886",
+      "19381531",
+      "25952938",
+      "29467401",
+      "21188141",
+      "29560827",
+      "26864687",
+      "22081598",
+      "43071757",
+      "36321557",
+      "38886006",
+      "26823190",
+      "27556418",
+      "41300707",
+      "31263873",
+      "19930695",
+      "31964336",
+      "28579401",
+      "18399072",
+      "22784627",
+      "31990443",
+      "20650703",
+      "36182867",
+      "21496241",
+      "22734688",
+      "21771321",
+      "36434499",
+      "25162401",
+      "25244077",
+      "28155637",
+      "27510319",
+      "22260205",
+      "29914350",
+      "22570688",
+      "26278974",
+      "35863700",
+      "42316003",
+      "22456606",
+      "31185246",
+      "39934680",
+      "42458246",
+      "34181549",
+      "19112081",
+      "19082142",
+      "24067414",
+      "19348639",
+      "34986805",
+      "41107706",
+      "15951103",
+      "24967515",
+      "29219084",
+      "27923054",
+      "37079737"
+    ],
+    "review": [
+      "43089373",
+      "19381531"
+    ],
+    "pmc": [
+      "13803201"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=genes17111377",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

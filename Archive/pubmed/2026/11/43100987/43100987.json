@@ -1,0 +1,244 @@
+{
+  "identity": {
+    "pmid": "43100987",
+    "doi": "10.62347/SCNL8061",
+    "title": "Uncovering potential pharmacological actions of puerarin against cystitis glandularis via bioinformatics assay."
+  },
+  "content": {
+    "abstract": "OBJECTIVES: Puerarin, rich in Pueraria radix, is a functional isoflavone compound that exerts the antioxidant and anti-inflammatory effects for potential application. Cystitis glandularis (CG), a cell proliferative disorder, refers to the pathological changes from mucosa and submucosa of bladder epithelium. Current available chemo-treatment is few in clinical prescription. METHODS: This report aimed to evaluate that puerarin exhibits anti-CG benefit based on its promising pharmacological activity. Methodologically, network pharmacology analysis of puerarin against CG was determined, and molecular docking approach was used to reveal and characterize potential anti-CG targets of puerarin. RESULTS: Bioinformatics analysis data indicated that 332 puerarin's and 852 CG's genes were screened entirely, and 83 overlapped genes between puerarin and CG were identified. Additionally, the core targets of puerarin against CG were identified, and an interrelationship network of puerarin acting on CG was characterized. Biological function enrichment data indicated that puerarin mediated transcription factor binding effect, functional enzyme activity, and regulation of key gene expression for exerting anti-inflammatory, anti-oxidative stress actions. Enrichment pathway data disclosed that puerarin-mediated anti-CG activity might be mainly involved in direct regulation of inflammation- and oxidative stress-related molecular pathways. In molecular docking analysis, puerarin directly bound to protein kinase B (AKT1), estrogen receptor 1 (ESR1), epidermal growth factor receptor (EGFR) target proteins. CONCLUSIONS: Overall, those in-silico data imply that puerarin is a naturally-derived compound that may be used for adjuvant therapy with CG.",
+    "keywords": [
+      "Puerarin",
+      "bioinformatics analysis",
+      "cystitis glandularis",
+      "mechanism",
+      "potential target"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qin, Bin",
+        "Zhao, Feilan",
+        "Wei, Chaohe",
+        "Mo, Jie",
+        "Yang, Yang",
+        "Wu, Ka",
+        "Guo, Chao"
+      ],
+      "short_names": [
+        "Qin B",
+        "Zhao F",
+        "Wei C",
+        "Mo J",
+        "Yang Y",
+        "Wu K",
+        "Guo C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Urology, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China.",
+        "School of Basic Medicine, Guangxi University of Chinese Medicine Nanning, Guangxi Zhuang Autonomous Region, China.",
+        "Department of Clinical Pharmacy, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China.",
+        "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China.",
+        "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China.",
+        "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China.",
+        "Department of Clinical Pharmacy, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qin, Bin",
+        "short_name": "Qin B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Feilan",
+        "short_name": "Zhao F",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medicine, Guangxi University of Chinese Medicine Nanning, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Chaohe",
+        "short_name": "Wei C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Pharmacy, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Mo, Jie",
+        "short_name": "Mo J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Yang",
+        "short_name": "Yang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Ka",
+        "short_name": "Wu K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, The Third Affiliated Hospital of Guangxi Medical University, The Second People's Hospital of Nanning City Nanning, Guangxi Zhuang Autonomous Region, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Chao",
+        "short_name": "Guo C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Pharmacy, Guigang City People's Hospital, The Eighth Affiliated Hospital of Guangxi Medical University Guigang, Guangxi Zhuang Autonomous Region, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "American journal of clinical and experimental urology"
+    ],
+    "journal_abbrev": [
+      "Am J Clin Exp Urol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100987",
+      "33893687",
+      "39873885",
+      "39723046",
+      "37548663",
+      "39002442",
+      "33164393",
+      "42653779",
+      "31469455",
+      "36299877",
+      "35242859",
+      "42863366",
+      "42421348",
+      "40992269",
+      "42973309",
+      "43098463",
+      "40676786",
+      "39911447",
+      "39222242",
+      "41795298",
+      "42220119",
+      "33241658",
+      "37900162",
+      "41963573",
+      "37229244",
+      "37287284",
+      "36401485",
+      "42520680",
+      "42913962",
+      "42262188",
+      "41189264",
+      "37801894",
+      "35355274",
+      "39154668",
+      "36193154",
+      "33082858",
+      "38782311",
+      "42278645",
+      "40126755",
+      "37469733",
+      "38822913",
+      "37990309",
+      "43068578",
+      "40615101",
+      "41504045",
+      "42163610",
+      "36990011",
+      "36820318",
+      "38982456",
+      "42487596",
+      "39664589",
+      "43004240",
+      "38941043",
+      "41405724",
+      "41492010",
+      "40331191",
+      "33998855",
+      "42477744",
+      "42165866",
+      "42475469",
+      "39072916",
+      "38364259",
+      "42595923",
+      "35024051",
+      "42405402",
+      "42054876",
+      "41064833",
+      "40499803",
+      "37109624",
+      "34941025",
+      "40728954",
+      "37155147",
+      "40331978",
+      "31352466",
+      "39251712",
+      "35430443",
+      "42372596",
+      "39108110",
+      "42693307",
+      "37799727",
+      "36451445",
+      "41534756",
+      "39192219",
+      "43095751",
+      "39041167",
+      "42302946",
+      "41150817",
+      "35071465",
+      "35754492",
+      "42864797",
+      "36937833",
+      "41204032",
+      "40388786",
+      "31233753",
+      "42262669",
+      "30530052",
+      "40547857",
+      "41261616",
+      "42152268",
+      "18845176"
+    ],
+    "review": [
+      "43100987",
+      "39002442"
+    ],
+    "pmc": [
+      "13809609"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

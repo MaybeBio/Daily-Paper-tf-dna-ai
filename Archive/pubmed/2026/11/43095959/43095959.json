@@ -1,0 +1,311 @@
+{
+  "identity": {
+    "pmid": "43095959",
+    "doi": "10.1021/acs.jmedchem.6c01825",
+    "title": "Discovery and SAR Studies of Viral Processivity Factor 8 (PF-8) Inhibitors as Anti-Kaposi's Sarcoma-Associated Herpesvirus (KSHV) Agents."
+  },
+  "content": {
+    "abstract": "Kaposi's sarcoma-associated herpesvirus (KSHV) causes several malignancies, while current antivirals targeting viral DNA polymerase provide limited clinical benefit. Here, we explored the viral processivity factor PF-8, an essential cofactor of the viral DNA polymerase, as an alternative antiviral target. Guided by similarities between PF-8 and the bacterial beta-clamp (DnaN), we synthesized and evaluated 54 derivatives of a hit compound. Screening in reactivated KSHV-infected cells identified several inhibitors with low-micromolar antiviral activity. Selected compounds directly interacted with recombinant PF-8, as demonstrated by SPR and MST, and induced its thermal destabilization. STD NMR and docking studies provided insight into the binding epitope and putative binding mode. The most promising compounds, 1 and 38, inhibited viral DNA replication and reduced ORF45 protein expression. SAR analysis identified the 4-tert-butylbenzenesulfonamide and N-benzylpiperazine motifs as important for activity. These results support the investigation of PF-8 as an antiviral target and provide starting points for further optimization.",
+    "keywords": [
+      "STD NMR spectroscopy",
+      "antivirals",
+      "aryl sulfonamides",
+      "herpesvirus DNA replication",
+      "ligand-based drug design",
+      "molecular docking",
+      "target similarity",
+      "viral processivity factor PF-8"
+    ],
+    "mesh_terms": [
+      "*Herpesvirus 8, Human/drug effects",
+      "*Antiviral Agents/pharmacology/chemistry/chemical synthesis",
+      "Structure-Activity Relationship",
+      "Humans",
+      "*Drug Discovery",
+      "Sulfonamides/pharmacology/chemistry",
+      "Molecular Docking Simulation",
+      "*Viral Proteins/antagonists & inhibitors/metabolism",
+      "Virus Replication/drug effects",
+      "*DNA-Binding Proteins/antagonists & inhibitors/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Selakovic, Zivota",
+        "Schulze, Marie-Sophie",
+        "Chan, Alex H Y",
+        "Zulu, Ayanda",
+        "Elgaher, Walid A M",
+        "Schulz, Thomas F",
+        "Hirsch, Anna K H"
+      ],
+      "short_names": [
+        "Selakovic Z",
+        "Schulze MS",
+        "Chan AHY",
+        "Zulu A",
+        "Elgaher WAM",
+        "Schulz TF",
+        "Hirsch AKH"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0322-6884",
+        "ORCID: 0009-0006-7897-4560",
+        "ORCID: 0000-0002-8766-4568",
+        "ORCID: 0000-0001-8734-4663"
+      ],
+      "affiliations": [
+        "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrucken, Germany.",
+        "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+        "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+        "Institut fur Virologie, Medizinische Hochschule Hannover, Carl-Neuberg-Str. 1, 30625Hannover, Germany.",
+        "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrucken, Germany.",
+        "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrucken, Germany.",
+        "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrucken, Germany.",
+        "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+        "Department of Pharmacy and PharmaScienceHub, Saarland University, Campus E2.1, 66123Saarbrucken, Germany.",
+        "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+        "Institut fur Virologie, Medizinische Hochschule Hannover, Carl-Neuberg-Str. 1, 30625Hannover, Germany.",
+        "German Center for Infection Research, Hannover Braunschweig Site, Inhoffenstrasse 7, 38124Braunschweig, Germany.",
+        "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrucken, Germany.",
+        "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+        "Department of Pharmacy and PharmaScienceHub, Saarland University, Campus E2.1, 66123Saarbrucken, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Selaković, Života",
+        "short_name": "Selaković Ž",
+        "identifiers": [
+          "0000-0003-0322-6884"
+        ],
+        "affiliations": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrücken, Germany.",
+          "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany."
+        ]
+      },
+      {
+        "full_name": "Schulze, Marie-Sophie",
+        "short_name": "Schulze MS",
+        "identifiers": [],
+        "affiliations": [
+          "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+          "Institut für Virologie, Medizinische Hochschule Hannover, Carl-Neuberg-Str. 1, 30625Hannover, Germany."
+        ]
+      },
+      {
+        "full_name": "Chan, Alex H Y",
+        "short_name": "Chan AHY",
+        "identifiers": [
+          "0009-0006-7897-4560"
+        ],
+        "affiliations": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrücken, Germany."
+        ]
+      },
+      {
+        "full_name": "Zulu, Ayanda",
+        "short_name": "Zulu A",
+        "identifiers": [],
+        "affiliations": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrücken, Germany."
+        ]
+      },
+      {
+        "full_name": "Elgaher, Walid A M",
+        "short_name": "Elgaher WAM",
+        "identifiers": [
+          "0000-0002-8766-4568"
+        ],
+        "affiliations": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrücken, Germany.",
+          "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+          "Department of Pharmacy and PharmaScienceHub, Saarland University, Campus E2.1, 66123Saarbrücken, Germany."
+        ]
+      },
+      {
+        "full_name": "Schulz, Thomas F",
+        "short_name": "Schulz TF",
+        "identifiers": [],
+        "affiliations": [
+          "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+          "Institut für Virologie, Medizinische Hochschule Hannover, Carl-Neuberg-Str. 1, 30625Hannover, Germany.",
+          "German Center for Infection Research, Hannover Braunschweig Site, Inhoffenstraße 7, 38124Braunschweig, Germany."
+        ]
+      },
+      {
+        "full_name": "Hirsch, Anna K H",
+        "short_name": "Hirsch AKH",
+        "identifiers": [
+          "0000-0001-8734-4663"
+        ],
+        "affiliations": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland (HIPS) - Helmholtz Centre for Infection Research (HZI), Campus E8.1, 66123Saarbrücken, Germany.",
+          "Cluster of Excellence RESIST (EXC 2155), Hannover Medical School, 30625Hannover, Germany.",
+          "Department of Pharmacy and PharmaScienceHub, Saarland University, Campus E2.1, 66123Saarbrücken, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of medicinal chemistry"
+    ],
+    "journal_abbrev": [
+      "J Med Chem"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095959",
+      "39370884",
+      "32634628",
+      "33361421",
+      "10960709",
+      "30728255",
+      "40006945",
+      "16337284",
+      "39214388",
+      "31790497",
+      "26157130",
+      "22106228",
+      "25421895",
+      "33508027",
+      "24295975",
+      "29875246",
+      "30651359",
+      "31826996",
+      "39494902",
+      "27512077",
+      "31944659",
+      "27807232",
+      "30606932",
+      "27147746",
+      "30888817",
+      "11069986",
+      "29739902",
+      "30610257",
+      "27099309",
+      "34106579",
+      "29950425",
+      "36377873",
+      "15564474",
+      "11152521",
+      "26587836",
+      "30842327",
+      "27736870",
+      "9302441",
+      "31801863",
+      "27852859",
+      "26537687",
+      "12634379",
+      "40801543",
+      "28855246",
+      "32461120",
+      "28275189",
+      "17671191",
+      "16051824",
+      "26524334",
+      "41252598",
+      "25694600",
+      "31969437",
+      "25552714",
+      "11967335",
+      "26109721",
+      "34578378",
+      "24518064",
+      "22926574",
+      "9621095",
+      "34065234",
+      "28331082",
+      "19759157",
+      "39431897",
+      "12414958",
+      "31666380",
+      "20515658",
+      "15075322",
+      "34105998",
+      "16304159",
+      "27521848",
+      "31801855",
+      "40446581",
+      "39154751",
+      "32290261",
+      "24672028",
+      "16842866",
+      "36326276",
+      "32847853",
+      "25410858",
+      "22377676",
+      "31694948",
+      "21289111",
+      "37506283",
+      "16775340",
+      "27009954",
+      "24696491",
+      "36815831",
+      "10400794",
+      "25320298",
+      "30404794",
+      "22746102",
+      "28978712",
+      "24335298",
+      "9151779",
+      "27795414",
+      "37272800",
+      "29321307",
+      "28053098",
+      "30811506",
+      "26491160"
+    ],
+    "review": [
+      "43095959",
+      "39370884",
+      "25421895",
+      "30606932",
+      "26524334",
+      "34578378"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-ZAP70-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3877",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jmcmar/article-lookup/doi/10.1021/acs.jmedchem.6c01825",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

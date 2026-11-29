@@ -1,0 +1,299 @@
+{
+  "identity": {
+    "pmid": "43068489",
+    "doi": "10.1002/cplu.70297",
+    "title": "Cyano-Substituted alpha-Diimine Ligands for Electronic Tuning of Bis-Cyclometallated Rhodium(III) Complexes: Synthesis, Structure, Electrochemical and Photophysical Properties, and Interactions With DNA."
+  },
+  "content": {
+    "abstract": "A series of new cationic bis-cyclometallated Rh(III) complexes containing the cyclometallating ligands 1-phenyl-1H-pyrazole (ppz) or 1-(2,4-difluorophenyl)-1H-pyrazole (dfppz) and the cyano-substituted alpha-diimine ligands 6,7-dicyanodipyrido[2,2-d:2',3'-f]quinoxaline (dpq-o-CN), and 11,12-dicyanodipyrido[3,2-a:2',3'-c]phenazine (dppz-o-CN) have been synthesized and investigated. Spectroscopic characterization and single-crystal X-ray diffraction show that the cyano substitution leaves the distorted octahedral coordination geometry while modifying the electronic properties of the ancillary alpha-diimine ligands. Compared with the corresponding dpq- and dppz-based analogs, the cyano-substituted complexes display redshifted absorption and low-temperature emission due to stabilization of the ligand pi* orbitals. DFT and TD-DFT calculations reproduce the experimental electronic structures and support the assignment of the lowest excited states. Electrochemical studies reveal systematic modulation of the frontier orbital energies by cyano substitution and fluorination, resulting in strongly photo-oxidizing complexes. DNA-binding studies, supported by molecular docking and QM/MM calculations, show that the dppz-o-CN complexes exhibit higher affinity for CT-DNA than the dpq-o-CN analogs owing to their larger pi-conjugated aromatic surface and favorable electrostatic interactions. These findings reveal how electronic modification of extended alpha-diimine ligands influences the photophysical, electrochemical, and biomolecular properties of cyclometallated Rh(III) complexes and provides new insight into the rational design of photoactive rhodium(III) coordination compounds.",
+    "keywords": [
+      "DNA-binding",
+      "electrochemistry",
+      "photophysical properties",
+      "pyrazole ligands",
+      "rhodium(III)",
+      "alpha-diimine ligands"
+    ],
+    "mesh_terms": [
+      "*Rhodium/chemistry",
+      "Ligands",
+      "*DNA/chemistry/metabolism",
+      "*Coordination Complexes/chemistry/chemical synthesis",
+      "*Imines/chemistry",
+      "Electrochemical Techniques",
+      "Pyrazoles/chemistry",
+      "Crystallography, X-Ray",
+      "Models, Molecular",
+      "Molecular Structure"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wojcik, Patryk",
+        "Latouche, Camille",
+        "Suwinska, Kinga",
+        "Lanoe, Pierre-Henri",
+        "Molton, Florian",
+        "Jamet, Helene",
+        "Kamecka, Anna"
+      ],
+      "short_names": [
+        "Wojcik P",
+        "Latouche C",
+        "Suwinska K",
+        "Lanoe PH",
+        "Molton F",
+        "Jamet H",
+        "Kamecka A"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-2091-5829",
+        "ORCID: 0000-0002-3541-3417",
+        "ORCID: 0000-0002-6702-0773",
+        "ORCID: 0000-0003-2596-2305",
+        "ORCID: 0000-0001-6675-5551",
+        "ORCID: 0000-0003-3439-8320",
+        "ORCID: 0000-0003-2221-5646"
+      ],
+      "affiliations": [
+        "Faculty of Natural Sciences, University of Siedlce, Siedlce, Poland.",
+        "Institut des Materiaux de Nantes Jean Rouxel (IMN), Nantes Universite, CNRS, Nantes, France.",
+        "Institut Universitaire de France, Paris, France.",
+        "Faculty of Mathematics and Natural Sciences, Cardinal Stefan Wyszynski University in Warsaw, Warszawa, Poland.",
+        "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France.",
+        "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France.",
+        "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France.",
+        "Faculty of Natural Sciences, University of Siedlce, Siedlce, Poland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wójcik, Patryk",
+        "short_name": "Wójcik P",
+        "identifiers": [
+          "0009-0008-2091-5829"
+        ],
+        "affiliations": [
+          "Faculty of Natural Sciences, University of Siedlce, Siedlce, Poland."
+        ]
+      },
+      {
+        "full_name": "Latouche, Camille",
+        "short_name": "Latouche C",
+        "identifiers": [
+          "0000-0002-3541-3417"
+        ],
+        "affiliations": [
+          "Institut des Matériaux de Nantes Jean Rouxel (IMN), Nantes Université, CNRS, Nantes, France.",
+          "Institut Universitaire de France, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Suwińska, Kinga",
+        "short_name": "Suwińska K",
+        "identifiers": [
+          "0000-0002-6702-0773"
+        ],
+        "affiliations": [
+          "Faculty of Mathematics and Natural Sciences, Cardinal Stefan Wyszyński University in Warsaw, Warszawa, Poland."
+        ]
+      },
+      {
+        "full_name": "Lanoë, Pierre-Henri",
+        "short_name": "Lanoë PH",
+        "identifiers": [
+          "0000-0003-2596-2305"
+        ],
+        "affiliations": [
+          "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Molton, Florian",
+        "short_name": "Molton F",
+        "identifiers": [
+          "0000-0001-6675-5551"
+        ],
+        "affiliations": [
+          "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Jamet, Helene",
+        "short_name": "Jamet H",
+        "identifiers": [
+          "0000-0003-3439-8320"
+        ],
+        "affiliations": [
+          "Univ. Grenoble Alpes, CNRS, DCM, Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Kamecka, Anna",
+        "short_name": "Kamecka A",
+        "identifiers": [
+          "0000-0003-2221-5646"
+        ],
+        "affiliations": [
+          "Faculty of Natural Sciences, University of Siedlce, Siedlce, Poland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ChemPlusChem"
+    ],
+    "journal_abbrev": [
+      "Chempluschem"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/22 23:30",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43068489",
+      "41395969",
+      "21359327",
+      "18033698",
+      "22559171",
+      "18398542",
+      "26507987",
+      "42371010",
+      "30565467",
+      "18399241",
+      "12562203",
+      "27722449",
+      "41670665",
+      "18629409",
+      "39708856",
+      "22841366",
+      "22482509",
+      "24599509",
+      "27155593",
+      "25354359",
+      "37341481",
+      "24595529",
+      "21671566",
+      "16722733",
+      "33855849",
+      "42383459",
+      "24914469",
+      "23114723",
+      "22515216",
+      "16833853",
+      "23098289",
+      "36838893",
+      "28482217",
+      "20372706",
+      "17084459",
+      "40391450",
+      "19140687",
+      "19789784",
+      "42663427",
+      "19105752",
+      "19050783",
+      "31760235",
+      "18031033",
+      "20039692",
+      "20820607",
+      "40690285",
+      "18442239",
+      "22085200",
+      "15762698",
+      "40836471",
+      "16711705",
+      "17173464",
+      "39143927",
+      "16296843",
+      "20717588",
+      "21127806",
+      "36500309",
+      "12620688",
+      "33673411",
+      "16406550",
+      "42101184",
+      "25150434",
+      "33203056",
+      "33617233",
+      "22017327",
+      "41586777",
+      "19818511",
+      "20162209",
+      "18393346",
+      "19875175",
+      "41815405",
+      "24771667",
+      "21359338",
+      "23208020",
+      "38084878",
+      "24325318",
+      "22280476",
+      "41216850",
+      "24792571",
+      "20496907",
+      "19462384",
+      "20148229",
+      "16878924",
+      "19368370",
+      "27836194",
+      "20465281",
+      "23962338",
+      "22663151",
+      "22145812",
+      "24482364",
+      "27236046",
+      "20039725",
+      "25988838",
+      "24513648",
+      "20715814",
+      "19235952",
+      "19021163",
+      "38714060",
+      "28263079",
+      "42962312"
+    ],
+    "review": [
+      "43068489"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/cplu.70297",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-GSTP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-651",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

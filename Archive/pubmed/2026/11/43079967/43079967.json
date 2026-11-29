@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "pmid": "43079967",
+    "doi": "10.1142/S0219720026500149",
+    "title": "Locating resolution-dependent behavioral correspondence in qualitative DNA-damage response models."
+  },
+  "content": {
+    "abstract": "Models with the same stable-fate predictions can differ in whether a response persists after a signal is withdrawn. We compare the published Calzone death-receptor model with its documented CASP3-to-CASP8 feedback-deletion variant, using one fixed interface observing NFkB, CASP3 and mitochondrial permeability transition. Both variants reach survival, apoptosis and necrosis under sustained TNF. An automatically extracted shared state follows 8 asynchronous updates and the visible history CASP3 activation. From that state, sustained-stimulation continuations have the same exact observable language. Allowing TNF withdrawal breaks correspondence: the feedback-positive continuation preserves CASP3 and has only an apoptotic terminal fate, whereas the feedback-negative continuation permits CASP3 deactivation and has only the model's naive terminal signature. Exact simulation certificates and an independent model checker verify this conditioned comparison. A verified 12-action counterexample also refutes global sustained trace equivalence; the reverse trace inclusion remains undecided. Thus, branching alone does not separate globally trace-equivalent biological models in this case. A secondary DNA-damage example illustrates correspondence changes across three declared interfaces. The study provides a reproducible relational reconstruction of a published commitment phenomenon, not a newly discovered mechanism or wet-lab validation.",
+    "keywords": [
+      "Cell-fate commitment",
+      "death-receptor signaling",
+      "qualitative models",
+      "signal withdrawal",
+      "weak bisimulation"
+    ],
+    "mesh_terms": [
+      "*DNA Damage",
+      "*Models, Biological",
+      "Apoptosis",
+      "Caspase 3/metabolism",
+      "Computer Simulation",
+      "Caspase 8/metabolism",
+      "Animals",
+      "Humans",
+      "Signal Transduction",
+      "NF-kappa B/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ovalle, Carlos Ramirez"
+      ],
+      "short_names": [
+        "Ovalle CR"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4254-5610"
+      ],
+      "affiliations": [
+        "Department of Natural Sciences and Mathematics, Pontificia Universidad Javeriana Cali, Calle 18 No. 118-250, Via a Pance, Cali, Valle del Cauca, Colombia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ovalle, Carlos Ramirez",
+        "short_name": "Ovalle CR",
+        "identifiers": [
+          "0000-0002-4254-5610"
+        ],
+        "affiliations": [
+          "Department of Natural Sciences and Mathematics, Pontificia Universidad Javeriana Cali, Calle 18 No. 118-250, Via a Pance, Cali, Valle del Cauca, Colombia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of bioinformatics and computational biology"
+    ],
+    "journal_abbrev": [
+      "J Bioinform Comput Biol"
+    ],
+    "pub_date": "2026 Oct",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079967",
+      "42475469",
+      "22204418",
+      "33539010",
+      "17369282",
+      "21525013",
+      "22728466",
+      "17989734",
+      "25470234",
+      "18726189",
+      "18591962",
+      "11095643",
+      "20203691",
+      "21126053",
+      "23517194",
+      "11971008",
+      "27062399",
+      "11880365",
+      "12447876",
+      "16978046",
+      "12887920",
+      "20154269",
+      "19053173",
+      "12206715",
+      "21458669",
+      "12721308",
+      "11420300",
+      "23185580",
+      "25551609",
+      "22743059",
+      "23193206",
+      "15722350",
+      "20136500",
+      "21620750",
+      "27685625",
+      "26943323",
+      "21689472",
+      "32598967",
+      "21291535",
+      "33310816",
+      "10827087",
+      "12920112",
+      "32719328",
+      "22289626",
+      "22801217",
+      "17171720",
+      "11517251",
+      "15117953",
+      "11466617",
+      "38873940",
+      "28186502",
+      "16581782",
+      "21060745",
+      "15542843",
+      "12813034",
+      "21354845",
+      "35965124",
+      "17983518",
+      "42869399",
+      "11500509",
+      "17321637",
+      "22261045",
+      "24398693",
+      "22815735",
+      "26972597",
+      "20882347",
+      "16715133",
+      "17414734",
+      "26433055",
+      "21454681",
+      "15155767",
+      "17532319",
+      "19619456",
+      "21433042",
+      "11101870",
+      "37055935",
+      "27241100",
+      "22956347",
+      "23096115",
+      "27780234",
+      "22095280",
+      "23708311",
+      "24867094",
+      "37748585",
+      "15688415",
+      "26344099",
+      "12887914",
+      "22275359",
+      "11002422",
+      "25695505",
+      "22194343",
+      "14734776",
+      "25861989",
+      "30256782",
+      "41508081",
+      "11266388",
+      "17430892",
+      "37006242",
+      "42458071",
+      "24810056"
+    ],
+    "review": [
+      "43079967",
+      "37055935"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.worldscientific.com/doi/10.1142/S0219720026500149?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CASP3-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-972",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

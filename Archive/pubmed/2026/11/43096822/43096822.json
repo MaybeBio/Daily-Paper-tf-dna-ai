@@ -1,0 +1,252 @@
+{
+  "identity": {
+    "pmid": "43096822",
+    "doi": "10.1021/acs.jpcb.6c06529",
+    "title": "Cationic Gemini Surfactants with Cleavable Spacer and Tails as Multifunctional Bioactive Platforms: Self-Assembly, DNA Binding, Gene Transfection, and Antibacterial Activity Studies."
+  },
+  "content": {
+    "abstract": "Cleavable surfactants have gained significant interest in surfactant science due to their controlled degradation, improved biocompatibility, and potential applications in biomedical and industrial fields. The development of cleavable Gemini surfactants, which offer superior surface activity and self-assembly behavior compared with conventional single-chain surfactants, provides a promising approach toward multifunctional and biodegradable surfactant systems. Herein, we report the design and synthesis of two novel cationic Gemini surfactants, C14E-EE-EC14 and C14E-AA-EC14, featuring strategically engineered cleavable spacer architectures containing diester and diamide functionalities, respectively. In addition to the cleavable bonds incorporated within the spacer, both surfactants contain ester linkages connecting the hydrophobic tails, resulting in four hydrolytically cleavable functionalities within the molecular framework, which enhance biodegradability and reduce potential toxicity. Their physicochemical properties were systematically investigated using surface tension, conductivity, isothermal titration calorimetry, and fluorescence probe studies. Both surfactants exhibited excellent surface activity and spontaneous self-assembly, while the chemical nature of the spacer linkage strongly influenced their aggregation thermodynamics and microenvironmental properties. Transmission electron microscopic analysis revealed distinct morphology governed by spacer rigidity, where the diester-linked surfactant formed smaller micellar aggregates along with vesicular structures, whereas the corresponding diamide-linked derivative generated elongated aggregates and smaller vesicular assemblies. The cationic Geminis showed efficient DNA interaction, confirmed by ethidium bromide exclusion assays and molecular docking studies. This improved complexation ability resulted in effective gene delivery, with both surfactants demonstrating comparable transfection efficiency to TurboFect in RAW 264.7 cells. Additionally, their surface-active characteristics translated into remarkable antibacterial activity against both Gram-negative and Gram-positive bacteria, comparable to kanamycin and ampicillin. Overall, these cleavable Gemini surfactants represent promising multifunctional platforms combining biodegradability, tunable self-assembly, gene delivery capability, and antimicrobial activity.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Surface-Active Agents/chemistry/pharmacology/chemical synthesis",
+      "*Anti-Bacterial Agents/pharmacology/chemistry/chemical synthesis",
+      "*DNA/chemistry/metabolism",
+      "Cations/chemistry/pharmacology",
+      "Transfection",
+      "Animals",
+      "Microbial Sensitivity Tests",
+      "Escherichia coli/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Dahal, Homen",
+        "Roy, Sadhana",
+        "Kumar, Shashi",
+        "Dey, Joykrishna",
+        "Bose Dasgupta, Somdeb"
+      ],
+      "short_names": [
+        "Dahal H",
+        "Roy S",
+        "Kumar S",
+        "Dey J",
+        "Bose Dasgupta S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3703-4488",
+        "ORCID: 0000-0001-8357-5560"
+      ],
+      "affiliations": [
+        "Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur721302, India.",
+        "Department of Biotechnology, Indian Institute of Technology Kharagpur, Kharagpur721302, India.",
+        "Department of Chemical Engineering, National Institute of Technology Rourkela, Rourkela769008, India.",
+        "Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur721302, India.",
+        "Department of Biotechnology, Indian Institute of Technology Kharagpur, Kharagpur721302, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Dahal, Homen",
+        "short_name": "Dahal H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur721302, India."
+        ]
+      },
+      {
+        "full_name": "Roy, Sadhana",
+        "short_name": "Roy S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Indian Institute of Technology Kharagpur, Kharagpur721302, India."
+        ]
+      },
+      {
+        "full_name": "Kumar, Shashi",
+        "short_name": "Kumar S",
+        "identifiers": [
+          "0000-0002-3703-4488"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering, National Institute of Technology Rourkela, Rourkela769008, India."
+        ]
+      },
+      {
+        "full_name": "Dey, Joykrishna",
+        "short_name": "Dey J",
+        "identifiers": [
+          "0000-0001-8357-5560"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur721302, India."
+        ]
+      },
+      {
+        "full_name": "Bose Dasgupta, Somdeb",
+        "short_name": "Bose Dasgupta S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Indian Institute of Technology Kharagpur, Kharagpur721302, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 10:06:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096822",
+      "38221732",
+      "39976535",
+      "40572611",
+      "31801214",
+      "43077263",
+      "31247406",
+      "33255401",
+      "40728132",
+      "22838496",
+      "34891074",
+      "26651596",
+      "17425360",
+      "40111145",
+      "24377350",
+      "25199581",
+      "31698783",
+      "26764110",
+      "42505072",
+      "41547795",
+      "26820106",
+      "32045842",
+      "37513340",
+      "25513958",
+      "31843548",
+      "23106958",
+      "41824921",
+      "25446957",
+      "17637001",
+      "38882484",
+      "39984070",
+      "22907528",
+      "30991746",
+      "22004288",
+      "39339281",
+      "20428564",
+      "21099142",
+      "26784450",
+      "22809410",
+      "31348855",
+      "24407701",
+      "32805811",
+      "18391479",
+      "30849564",
+      "30118833",
+      "40539631",
+      "23130552",
+      "25342304",
+      "26785905",
+      "22475325",
+      "34923244",
+      "26474336",
+      "25969417",
+      "22296763",
+      "42970881",
+      "39817699",
+      "30169953",
+      "39795220",
+      "42269847",
+      "24781007",
+      "29128838",
+      "40409017",
+      "26606647",
+      "17287881",
+      "16290792",
+      "41717368",
+      "11101373",
+      "28800974",
+      "20981388",
+      "17654656",
+      "32898623",
+      "43029282",
+      "31377609",
+      "29292439",
+      "19788223",
+      "15341858",
+      "33954315",
+      "39194661",
+      "22261268",
+      "38925239",
+      "26792016",
+      "33804887",
+      "29065563",
+      "22515995",
+      "15261036",
+      "38675545",
+      "34802935",
+      "35802484",
+      "34922554",
+      "26820390",
+      "32693319",
+      "12568615",
+      "37454394",
+      "24907585",
+      "24200953",
+      "17631886",
+      "25340646",
+      "23194898",
+      "17207986",
+      "41670665"
+    ],
+    "review": [
+      "43096822",
+      "34891074",
+      "31698783",
+      "41824921",
+      "22907528",
+      "26784450",
+      "26785905",
+      "28800974",
+      "26792016"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Antibiotics"
+      },
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c06529",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

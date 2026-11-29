@@ -1,0 +1,245 @@
+{
+  "identity": {
+    "pmid": "43073590",
+    "doi": "10.1007/s10735-026-11062-0",
+    "title": "Buyuan decoction attenuates COPD-associated skeletal muscle atrophy: insights from network pharmacology, molecular docking, and in vivo validation."
+  },
+  "content": {
+    "abstract": "Sarcopenia, a clinical syndrome defined by reduced muscle strength and mass, frequently complicates chronic obstructive pulmonary disease (COPD) and impairs physical performance. Buyuan Decoction (BYD) has shown protective effects against COPD-associated skeletal muscle atrophy, but its mechanisms beyond previously reported oxidative-stress regulation remain incompletely understood. We integrated network pharmacology, molecular docking, and in vivo experiments to explore the mechanisms of BYD against COPD-associated skeletal muscle atrophy. A rat COPD model was induced by cigarette smoke and LPS. Muscle function and molecular changes were evaluated by grip strength, muscle weight, histopathology, and biochemical assays. Network pharmacology indicated 121 overlapping targets between BYD-related targets and a sarcopenia-related target set used for disease-target retrieval, with enrichment in inflammation, metabolism, hypoxia, and apoptosis pathways. Molecular docking predicted favorable binding affinities, with the quercetin-SIRT1 complex exhibiting the lowest binding energy. In vivo, BYD improved grip strength and muscle mass, attenuated lung and muscle histopathology, reduced TNF-alpha and IL-6 levels, increased SOD activity and ATP content, reduced STAT3 phosphorylation at Tyr705, downregulated MuRF1 expression, and increased the expression of SIRT1, PGC-1alpha, OPA1, and HDAC2. These changes were accompanied by concordant mRNA levels and enhanced SIRT1 deacetylase activity. Collectively, these findings suggest that BYD may protect against COPD-associated skeletal muscle atrophy, an effect associated with changes in SIRT1/PGC-1alpha-related mitochondrial regulatory markers and STAT3-related inflammatory signaling.",
+    "keywords": [
+      "Buyuan Decoction",
+      "COPD",
+      "Network pharmacology",
+      "SIRT1",
+      "STAT3",
+      "Skeletal muscle atrophy"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Pulmonary Disease, Chronic Obstructive/complications/drug therapy",
+      "*Molecular Docking Simulation",
+      "*Network Pharmacology",
+      "*Muscular Atrophy/drug therapy/etiology",
+      "*Muscle, Skeletal/pathology/drug effects/metabolism",
+      "Rats",
+      "*Drugs, Chinese Herbal/pharmacology/therapeutic use",
+      "Male",
+      "Sirtuin 1/metabolism",
+      "Rats, Sprague-Dawley",
+      "Disease Models, Animal",
+      "STAT3 Transcription Factor/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cheng, Hui",
+        "Hu, Qingcheng",
+        "Zhang, Fenfen",
+        "Huang, Chunyan"
+      ],
+      "short_names": [
+        "Cheng H",
+        "Hu Q",
+        "Zhang F",
+        "Huang C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Jiangxi University of Chinese Medicine, 330000, Nanchang, China.",
+        "Jiangxi University of Chinese Medicine, 330000, Nanchang, China.",
+        "Jiangxi University of Chinese Medicine, 330000, Nanchang, China.",
+        "Department of Respiration, Affiliated Hospital of Jiangxi University of Traditional Chinese Medicine, Nanchang, Jiangxi, China. huangchunyan1@jxutcm.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cheng, Hui",
+        "short_name": "Cheng H",
+        "identifiers": [],
+        "affiliations": [
+          "Jiangxi University of Chinese Medicine, 330000, Nanchang, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Qingcheng",
+        "short_name": "Hu Q",
+        "identifiers": [],
+        "affiliations": [
+          "Jiangxi University of Chinese Medicine, 330000, Nanchang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Fenfen",
+        "short_name": "Zhang F",
+        "identifiers": [],
+        "affiliations": [
+          "Jiangxi University of Chinese Medicine, 330000, Nanchang, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Chunyan",
+        "short_name": "Huang C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Respiration, Affiliated Hospital of Jiangxi University of Traditional Chinese Medicine, Nanchang, Jiangxi, China. huangchunyan1@jxutcm.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular histology"
+    ],
+    "journal_abbrev": [
+      "J Mol Histol"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43073590",
+      "40460921",
+      "42068872",
+      "40259353",
+      "39066538",
+      "42302946",
+      "40397998",
+      "42173417",
+      "41456077",
+      "36905132",
+      "38342020",
+      "38024534",
+      "40466880",
+      "42543269",
+      "42706337",
+      "41508216",
+      "40350871",
+      "30793539",
+      "41791616",
+      "41672117",
+      "42758427",
+      "40784525",
+      "41184109",
+      "35074456",
+      "40886473",
+      "42931867",
+      "41344517",
+      "40885503",
+      "42815069",
+      "37827295",
+      "41383117",
+      "42637237",
+      "28951138",
+      "42838301",
+      "39140079",
+      "39279134",
+      "39395766",
+      "42011617",
+      "42693307",
+      "40023967",
+      "32293377",
+      "40985203",
+      "39610125",
+      "42421348",
+      "39075002",
+      "42365409",
+      "39004032",
+      "41031496",
+      "36828194",
+      "40250033",
+      "40415428",
+      "41204487",
+      "40316154",
+      "39154821",
+      "38757315",
+      "42085848",
+      "41448367",
+      "38750989",
+      "42241977",
+      "40139578",
+      "38696100",
+      "42556488",
+      "31702007",
+      "40250635",
+      "41533160",
+      "40164657",
+      "42973309",
+      "38449348",
+      "41489113",
+      "39278295",
+      "40316151",
+      "39089660",
+      "41865095",
+      "40086050",
+      "40483791",
+      "40676786",
+      "40850661",
+      "38180061",
+      "42562056",
+      "42447459",
+      "38812235",
+      "24103208",
+      "40641910",
+      "41448498",
+      "42677280",
+      "41365320",
+      "40141269",
+      "41985642",
+      "42998392",
+      "33689672",
+      "42901065",
+      "40915283",
+      "41871911",
+      "40324701",
+      "42570804",
+      "39041101",
+      "38636398",
+      "41554446",
+      "42913963",
+      "40615099"
+    ],
+    "review": [
+      "43073590"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/copd.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "COPD"
+      },
+      {
+        "url": "https://doi.org/10.1007/s10735-026-11062-0",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1275",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "identity": {
+    "pmid": "43075015",
+    "doi": "10.3389/fbioe.2026.1984052",
+    "title": "Reprogramming neural repair through the convergence of gene editing and bioelectronic scaffolds."
+  },
+  "content": {
+    "abstract": "Neural repair research increasingly combines molecular interventions with engineered environments that support axonal growth and circuit function. This narrative review examines neuronal growth pathways, direct cellular reprogramming, conductive scaffolds, extracellular-vesicle delivery, and neuroimmune and neurovascular interactions. Genetic studies of PTEN/mTOR, SOCS3/STAT3, and growth-associated transcription factors provide a biological foundation for investigating targeted gene regulation. CRISPR-based editing and transcriptional control offer distinct tools for exploring these pathways. Conductive and stimulus-responsive materials provide experimental interfaces for structural guidance, electrical stimulation, and local molecular delivery. Their integration with gene-regulatory systems is presented as a conceptual strategy for coordinating molecular and biophysical interventions. Organoids, single-cell and spatial profiling, and electrophysiological measurements offer complementary approaches to characterizing cell identity and network responses. Clinical studies targeting axon-growth inhibition provide a separate translational evidence stream, with outcomes interpreted according to intervention, injury characteristics, and trial design. Priorities for integrated repair systems include cell-specific delivery, material stability, durable circuit function, and longitudinal safety assessment. A prospective digital-twin workflow is proposed to connect biological measurements with computational predictions and experimentally evaluated intervention choices. Together, these research directions support a framework for studying programmable neural repair across molecular, cellular, and systems levels.",
+    "keywords": [
+      "bioelectronic scaffolds",
+      "digital twins",
+      "extracellular vesicles",
+      "gene editing",
+      "glymphatic transport",
+      "graph neural networks",
+      "neural regeneration",
+      "neurovascular coupling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Ying",
+        "Cai, Kaizhi",
+        "Zhao, Lei",
+        "Liu, Yu",
+        "Li, Guowang",
+        "Xing, Wenli",
+        "Yu, Ming"
+      ],
+      "short_names": [
+        "Li Y",
+        "Cai K",
+        "Zhao L",
+        "Liu Y",
+        "Li G",
+        "Xing W",
+        "Yu M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Neurology, Suining Central Hospital, Suining, China.",
+        "Department of Stomatology, Suining Central Hospital, Suining, China.",
+        "Department of Neurology, Suining Central Hospital, Suining, China.",
+        "Department of Neurology, Suining Central Hospital, Suining, China.",
+        "Department of Neurology, The Second Affiliated Hospital of Zunyi Medical University, Zunyi, China.",
+        "Department of Neurosurgery, Suining Central Hospital, Suining, China.",
+        "Department of Neurology, Suining Central Hospital, Suining, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Ying",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Suining Central Hospital, Suining, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Kaizhi",
+        "short_name": "Cai K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Stomatology, Suining Central Hospital, Suining, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Lei",
+        "short_name": "Zhao L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Suining Central Hospital, Suining, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yu",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Suining Central Hospital, Suining, China."
+        ]
+      },
+      {
+        "full_name": "Li, Guowang",
+        "short_name": "Li G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, The Second Affiliated Hospital of Zunyi Medical University, Zunyi, China."
+        ]
+      },
+      {
+        "full_name": "Xing, Wenli",
+        "short_name": "Xing W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurosurgery, Suining Central Hospital, Suining, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Ming",
+        "short_name": "Yu M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, Suining Central Hospital, Suining, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in bioengineering and biotechnology"
+    ],
+    "journal_abbrev": [
+      "Front Bioeng Biotechnol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:34",
+    "fetched_at": "2026-11-29 10:06:56"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43075015",
+      "42475469",
+      "42798200",
+      "36321557",
+      "41516001",
+      "40957302",
+      "23912807",
+      "42587733",
+      "42468381",
+      "42559365",
+      "41982329",
+      "42567241",
+      "42264448",
+      "41096677",
+      "42036282",
+      "42480912",
+      "41931258",
+      "42570810",
+      "41975601",
+      "42425423",
+      "42699780",
+      "42315813",
+      "42751945",
+      "42782748",
+      "41634808",
+      "42692228",
+      "43055974",
+      "42840907",
+      "43045659",
+      "40806513",
+      "26844322",
+      "42411605",
+      "41898703",
+      "42679927",
+      "42164816",
+      "43009024",
+      "21882439",
+      "42355420",
+      "41621105",
+      "43052845",
+      "42052128",
+      "43045661",
+      "41659011",
+      "42777603",
+      "41346706",
+      "43081200",
+      "42825857",
+      "42199149",
+      "42439704",
+      "42920780",
+      "43026970",
+      "42052577",
+      "41856309",
+      "42311669",
+      "43005901",
+      "41897402",
+      "42290999",
+      "41354928",
+      "43023314",
+      "42123406",
+      "42297231",
+      "39859006",
+      "41271362",
+      "42733868",
+      "33657370",
+      "41058939",
+      "27606391",
+      "41711373",
+      "42763006",
+      "42255489",
+      "41495521",
+      "43042021",
+      "42926025",
+      "40727303",
+      "42199119",
+      "42511535",
+      "42272755",
+      "27820426",
+      "42829724",
+      "42213794",
+      "42395913",
+      "43022453",
+      "42338912",
+      "42987165",
+      "43041972",
+      "41412287",
+      "42689994",
+      "41921154",
+      "42298891",
+      "42333285",
+      "42548718",
+      "42689707",
+      "42986055",
+      "42896675",
+      "39902262",
+      "42747551",
+      "41467441",
+      "42328080",
+      "38873396",
+      "42782912"
+    ],
+    "review": [
+      "43075015",
+      "42798200",
+      "36321557",
+      "41516001",
+      "40957302",
+      "42587733",
+      "42468381",
+      "42559365",
+      "41982329",
+      "42567241",
+      "42264448",
+      "41096677",
+      "42036282",
+      "42480912",
+      "41931258",
+      "42570810",
+      "42425423",
+      "42699780",
+      "42315813",
+      "42751945",
+      "42782748",
+      "41634808",
+      "42692228",
+      "43055974",
+      "42840907",
+      "40806513",
+      "26844322",
+      "41898703",
+      "42164816",
+      "43009024",
+      "21882439",
+      "42355420",
+      "41621105",
+      "43052845",
+      "41659011",
+      "42777603",
+      "41346706",
+      "43081200",
+      "42825857",
+      "42439704",
+      "42920780",
+      "43026970",
+      "42052577",
+      "41856309",
+      "42311669",
+      "43005901",
+      "41897402",
+      "42290999",
+      "41354928",
+      "42297231",
+      "39859006",
+      "41271362",
+      "42733868",
+      "41058939",
+      "27606391",
+      "42763006",
+      "41495521",
+      "43042021",
+      "42926025",
+      "40727303",
+      "42511535",
+      "42272755",
+      "42829724",
+      "42213794",
+      "42395913",
+      "43022453",
+      "42338912",
+      "42987165",
+      "43041972",
+      "41412287",
+      "42689994",
+      "42298891",
+      "42333285",
+      "42548718",
+      "42689707",
+      "42986055",
+      "42896675",
+      "39902262",
+      "42747551",
+      "42328080",
+      "38873396",
+      "42782912"
+    ],
+    "pmc": [
+      "13791137"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43075015/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-PTEN-4",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1360",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fbioe.2026.1984052",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

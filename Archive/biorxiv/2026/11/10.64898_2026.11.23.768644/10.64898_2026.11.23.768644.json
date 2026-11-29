@@ -1,0 +1,606 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.23.768644",
+  "title": "Inhibition of Bacteriophage Infection by Natural and Synthetic DNA-binding Compounds",
+  "doi": "10.64898/2026.11.23.768644",
+  "abstract": "The arms race between bacteria and phages involves a wide range of immune and anti-immune systems on both sides. One of the long-known mechanisms of antiphage defense involves DNA intercalators such as daunorubicin and its analogues. Daunorubicin was also shown to inhibit bacterial growth as well as eukaryotic cell division, underlying its use in chemotherapy. Other DNA intercalators and minor groove binding dyes are widely used for nucleic acids staining, but have not been studied for their effects on viral infection. Here, we systematically investigate the effects of known intercalator and DNA-binding agents, including daunorubicin and Hoechst derivatives, on phage infection in Escherichia coli . Using a diverse panel of phages with various replication mechanisms we identify phylogenetic groups sensitive to DNA-binding dyes and determined which stage of the viral life cycle was inhibited. Our data suggest that the active antiviral compounds block early steps of infection without cells killing, arguing against an abortive infection mechanism and lethal membrane permeabilization suggested recently. Together, our results expand the list of small molecules that affect phage infection and reveal DNA binders that inhibit viral DNA entry and/or replication without affecting cell physiology.",
+  "authors": [
+    "Vladimir Panteleev",
+    "Nika F. Petrova",
+    "Ivan Moldon",
+    "Alena I. Sidorova",
+    "Artem Isaev",
+    "Aleksandr Andriianov",
+    "Albert Arutyunyan",
+    "Andrey Moiseenko",
+    "Pavel N. Solyev",
+    "Andrey Kulbachinskiy",
+    "Daria Gelfenbein"
+  ],
+  "published_date": "2026-11-25",
+  "updated_date": "2026-11-25T12:10:24Z",
+  "journal": "bioRxiv",
+  "category": "Microbiology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768644",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768644.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Microbiology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Microbiology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T20:09:02Z",
+        "timestamp": 1795896542556,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "group-title": "Microbiology",
+      "reference-count": 29,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                25
+              ]
+            ],
+            "date-time": "2026-11-25T00:00:00Z",
+            "timestamp": 1795564800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.biorxiv.org/about/FAQ#license"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Ministry of Science and Higher Education of the Russian Federation",
+          "award": [
+            "FFEW-2024-0009"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "FFEW-2024-0009"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/03vqfqr42",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Russian Science Foundation",
+          "award": [
+            "24-44-00107"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "24-44-00107"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/03y2gwe85",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  The arms race between bacteria and phages involves a wide range of immune and anti-immune systems on both sides. One of the long-known mechanisms of antiphage defense involves DNA intercalators such as daunorubicin and its analogues. Daunorubicin was also shown to inhibit bacterial growth as well as eukaryotic cell division, underlying its use in chemotherapy. Other DNA intercalators and minor groove binding dyes are widely used for nucleic acids staining, but have not been studied for their effects on viral infection. Here, we systematically investigate the effects of known intercalator and DNA-binding agents, including daunorubicin and Hoechst derivatives, on phage infection in\n                  <jats:italic>Escherichia coli</jats:italic>\n                  . Using a diverse panel of phages with various replication mechanisms we identify phylogenetic groups sensitive to DNA-binding dyes and determined which stage of the viral life cycle was inhibited. Our data suggest that the active antiviral compounds block early steps of infection without cells killing, arguing against an abortive infection mechanism and lethal membrane permeabilization suggested recently. Together, our results expand the list of small molecules that affect phage infection and reveal DNA binders that inhibit viral DNA entry and/or replication without affecting cell physiology.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.23.768644",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T12:10:24Z",
+        "timestamp": 1795608624000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Inhibition of Bacteriophage Infection by Natural and Synthetic DNA-binding Compounds"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Vladimir",
+          "family": "Panteleev",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Gene Biology, Russian Academy of Sciences, Moscow 119334, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nika F.",
+          "family": "Petrova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Gene Biology, Russian Academy of Sciences, Moscow 119334, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ivan",
+          "family": "Moldon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Gene Biology, Russian Academy of Sciences, Moscow 119334, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alena I.",
+          "family": "Sidorova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Engelhardt Institute of Molecular Biology, Russian Academy of Sciences, Moscow 119991, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Artem",
+          "family": "Isaev",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Bio- and Medical Technologies, Moscow, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aleksandr",
+          "family": "Andriianov",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Bio- and Medical Technologies, Moscow, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Albert",
+          "family": "Arutyunyan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Engelhardt Institute of Molecular Biology, Russian Academy of Sciences, Moscow 119991, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey",
+          "family": "Moiseenko",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Biology, Lomonosov Moscow State University, Moscow, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pavel N.",
+          "family": "Solyev",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Engelhardt Institute of Molecular Biology, Russian Academy of Sciences, Moscow 119991, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey",
+          "family": "Kulbachinskiy",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Gene Biology, Russian Academy of Sciences, Moscow 119334, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Daria",
+          "family": "Gelfenbein",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Gene Biology, Russian Academy of Sciences, Moscow 119334, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.1",
+          "doi-asserted-by": "crossref",
+          "first-page": "e2602073123",
+          "DOI": "10.1073/pnas.2602073123",
+          "article-title": "DNA-intercalating antiphage molecules trigger abortive infection through mutual destruction and synergize with bacterial immunity",
+          "volume": "123",
+          "year": "2026",
+          "journal-title": "Proc Natl Acad Sci U S A"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-018-0767-x"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tim.2022.08.001"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.4",
+          "first-page": "175",
+          "article-title": "Antibiotics active against bacterial viruses",
+          "volume": "30",
+          "year": "1949",
+          "journal-title": "Br J Exp Pathol"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.5",
+          "doi-asserted-by": "crossref",
+          "first-page": "9",
+          "DOI": "10.2307/2481726",
+          "article-title": "The Production of Antiphage Agents by Actinomycetes",
+          "volume": "74",
+          "year": "1947",
+          "journal-title": "Bulletin of the Torrey Botanical Club"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.6",
+          "first-page": "366",
+          "article-title": "Phagolessin A58: a new antibiotic active against bacterial viruses",
+          "volume": "2",
+          "year": "1952",
+          "journal-title": "Antibiot Chemother (Northfield)"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.7",
+          "first-page": "74",
+          "article-title": "Studies on antiviral antibiotics from Streptomyces. VII. Phagostatin, a new antiphage antibiotic",
+          "volume": "10",
+          "year": "1957",
+          "journal-title": "J Antibiot (Tokyo)"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.8",
+          "first-page": "152",
+          "article-title": "Studies on antiviral antibiotics from Streptomyces. II. Phagocidin, a new antiviral antibiotic",
+          "volume": "9",
+          "year": "1956",
+          "journal-title": "J Antibiot (Tokyo)"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.9",
+          "doi-asserted-by": "crossref",
+          "first-page": "90",
+          "DOI": "10.1128/jb.72.1.90-94.1956",
+          "article-title": "Aklavin, an antibiotic substance with antiphage activity",
+          "volume": "72",
+          "year": "1956",
+          "journal-title": "J Bacteriol"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1042/bj0810101"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.11",
+          "first-page": "380",
+          "article-title": "A survey of actinomycetes for antiphage activity",
+          "volume": "4",
+          "year": "1954",
+          "journal-title": "Antibiot Chemother (Northfield)"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.12",
+          "first-page": "339",
+          "article-title": "Inhibition of HIV-1 replication by daunorubicin",
+          "volume": "16",
+          "year": "1993",
+          "journal-title": "Clin Invest Med"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.bbrc.2018.08.195"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.14",
+          "first-page": "3",
+          "article-title": "Inactivation of Phage ϕX174 by Anthracycline Antibiotics, Aclacinomycin A, Doxorubicin and Daunorubicin",
+          "volume": "43",
+          "year": "1979",
+          "journal-title": "Agricultural and Biological Chemistry"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.15",
+          "first-page": "183",
+          "article-title": "Studies on the antiphage activity of daunomycin",
+          "volume": "12",
+          "year": "1964",
+          "journal-title": "Giornale di Microbiologia"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.16",
+          "doi-asserted-by": "crossref",
+          "first-page": "197",
+          "DOI": "10.1016/0165-1218(80)90051-8",
+          "article-title": "Induction of prophage lambda by daunorubicin and derivatives correlation with antineoplastic activity",
+          "volume": "77",
+          "year": "1980",
+          "journal-title": "Mutat Res"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0165-1218(83)90125-8"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.18",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Teklemariam, A.D. , Al-Hindi, R.R. , Qadri, I. , Alharbi, M.G. , Ramadan, W.S. , Ayubu, J. , Al-Hejin, A.M. , Hakim, R.F. , Hakim, F.F. , Hakim, R.F. et al. (2023) The Battle between Bacteria and Bacteriophages: A Conundrum to Their Immune System. Antibiotics (Basel), 12.",
+          "DOI": "10.3390/antibiotics12020381"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.19",
+          "doi-asserted-by": "crossref",
+          "first-page": "31",
+          "DOI": "10.1039/D5CB00120J",
+          "article-title": "A novel class of small-molecule inhibitors targeting bacteriophage infection",
+          "volume": "7",
+          "year": "2026",
+          "journal-title": "RSC Chem Biol"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.20",
+          "doi-asserted-by": "crossref",
+          "first-page": "7449",
+          "DOI": "10.1038/s41467-026-74307-2",
+          "article-title": "Lethal permeabilization of host bacteria to small-molecule compounds during phage penetration",
+          "volume": "17",
+          "year": "2026",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.21",
+          "doi-asserted-by": "crossref",
+          "first-page": "158",
+          "DOI": "10.1016/0167-4781(88)90079-6",
+          "article-title": "Assignment of DNA binding sites for 4’,6-diamidine-2-phenylindole and bisbenzimide (Hoechst 33258). A comparative footprinting study",
+          "volume": "949",
+          "year": "1988",
+          "journal-title": "Biochim Biophys Acta"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-1-61779-197-0_10"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1471-2105-13-134"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0022-2836(87)90123-9"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.25",
+          "first-page": "8",
+          "article-title": "DNA sequence-specific ligands: XV. Synthesis and spectral characteristics of a new series of dimeric bisbenzimidazoles DB(1, 2, 6, 8, 9, 10, 12)",
+          "volume": "42",
+          "year": "2016",
+          "journal-title": "Russian Journal of Bioorganic Chemistry"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.26",
+          "first-page": "7",
+          "article-title": "DNA sequence-specific ligands: XVI. Series of the DBP(n) fluorescent dimeric bisbenzimidazoles with 1,4-piperazine-containing linkers",
+          "volume": "43",
+          "year": "2017",
+          "journal-title": "Russian Journal of Bioorganic Chemistry"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fmicb.2025.1659093"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.28",
+          "doi-asserted-by": "crossref",
+          "first-page": "uqad044",
+          "DOI": "10.1093/femsml/uqad044",
+          "article-title": "T5-like phage BF23 evades host-mediated DNA restriction and methylation",
+          "volume": "4",
+          "year": "2023",
+          "journal-title": "Microlife"
+        },
+        {
+          "key": "2026112811100702000_2026.11.23.768644v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/mbio.00783-22"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.23.768644",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T19:10:13Z",
+        "timestamp": 1795893013000
+      },
+      "score": 109.68735,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.23.768644"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "references-count": 29,
+      "URL": "https://doi.org/10.64898/2026.11.23.768644",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}
